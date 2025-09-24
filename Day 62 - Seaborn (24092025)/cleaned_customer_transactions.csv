@@ -1,0 +1,1932 @@
+CustomerID,ProductCategory,PurchaseAmount,PaymentMethod,OrderDate,Age,HadDiscount,Month,MonthName,Season,AgeGroup,TotalSpent,SpenderSegment
+1685,Groceries,103.91,Debit Card,2024-08-07,44,0,8,Aug,Summer,36-45,124.94,Low
+1327,Groceries,66.73,UPI,2024-06-11,51,1,6,Jun,Summer,46-55,339.04,High
+1775,Electronics,28.44,UPI,2024-08-07,25,1,8,Aug,Summer,18-25,273.35,Medium
+1314,Clothing,228.4,UPI,2024-09-26,36,0,9,Sep,Autumn,36-45,414.55,High
+1473,Home,110.65,Debit Card,2025-09-23,58,0,9,Sep,Autumn,56-65,276.64,Medium
+1110,Clothing,156.12,Cash,2025-02-03,43,0,2,Feb,Winter,36-45,554.99,High
+1698,Beauty,78.37,Debit Card,2024-06-30,45,0,6,Jun,Summer,36-45,178.41,Medium
+1780,Electronics,48.22,UPI,2025-09-09,21,1,9,Sep,Autumn,18-25,202.57999999999998,Medium
+1228,Home,207.25,Cash,2024-07-23,48,0,7,Jul,Summer,46-55,571.72,High
+1496,Groceries,49.08,Debit Card,2025-08-04,33,1,8,Aug,Summer,26-35,49.08,Low
+1155,Clothing,73.32,Credit Card,2025-07-09,68,0,7,Jul,Summer,66+,184.32,Medium
+1472,Groceries,84.13,Credit Card,2024-08-15,27,1,8,Aug,Summer,26-35,84.13,Low
+1700,Beauty,47.25,Debit Card,2025-09-10,55,1,9,Sep,Autumn,46-55,97.05,Low
+1001,Beauty,165.93,Credit Card,2024-09-06,27,0,9,Sep,Autumn,26-35,261.06,Medium
+1757,Home,78.14,Credit Card,2025-03-16,62,0,3,Mar,Spring,56-65,508.69,High
+1721,Clothing,38.47,Credit Card,2025-06-16,26,0,6,Jun,Summer,26-35,454.08,High
+1510,Home,20.17,UPI,2024-07-14,56,0,7,Jul,Summer,56-65,257.75,Medium
+1285,Clothing,70.07,Debit Card,2025-06-02,53,0,6,Jun,Summer,46-55,145.83999999999997,Low
+1012,Groceries,169.17,Credit Card,2024-03-10,68,0,3,Mar,Spring,66+,342.89,High
+1607,Groceries,67.02,Debit Card,2025-02-02,53,0,2,Feb,Winter,46-55,370.13,High
+1497,Beauty,177.48,Cash,2024-07-21,36,0,7,Jul,Summer,36-45,488.90999999999997,High
+1732,Sports,271.33,Debit Card,2024-05-27,36,0,5,May,Spring,36-45,629.21,High
+1237,Groceries,166.9,Cash,2025-04-16,29,0,4,Apr,Spring,26-35,166.9,Medium
+1093,Groceries,59.98,Credit Card,2024-07-17,30,0,7,Jul,Summer,26-35,266.29999999999995,Medium
+1337,Clothing,30.42,Debit Card,2025-03-01,42,1,3,Mar,Spring,36-45,101.93,Low
+1780,Home,90.23,Credit Card,2025-05-06,53,0,5,May,Spring,46-55,202.57999999999998,Medium
+1170,Electronics,299.66,Credit Card,2024-05-21,42,0,5,May,Spring,36-45,691.4,High
+1605,Groceries,64.49,Debit Card,2024-11-08,45,0,11,Nov,Autumn,36-45,226.10999999999999,Medium
+1660,Home,9.18,Credit Card,2024-06-13,59,0,6,Jun,Summer,56-65,684.1,High
+1623,Electronics,54.77,Cash,2024-11-09,56,0,11,Nov,Autumn,56-65,161.8,Medium
+1566,Electronics,184.7,Credit Card,2024-01-21,47,0,1,Jan,Winter,46-55,422.63,High
+1466,Home,201.87,Credit Card,2024-03-22,22,0,3,Mar,Spring,18-25,662.4300000000001,High
+1627,Groceries,32.74,UPI,2025-08-03,34,1,8,Aug,Summer,26-35,151.0,Low
+1142,Home,32.21,Debit Card,2024-05-10,35,1,5,May,Spring,26-35,493.8,High
+1200,Groceries,139.34,Cash,2025-08-21,60,1,8,Aug,Summer,56-65,445.19,High
+1179,Home,27.92,UPI,2024-10-31,64,0,10,Oct,Autumn,56-65,275.07000000000005,Medium
+1713,Groceries,36.84,Debit Card,2025-01-05,38,0,1,Jan,Winter,36-45,79.73,Low
+1363,Clothing,229.27,UPI,2025-01-18,39,0,1,Jan,Winter,36-45,545.8,High
+1478,Electronics,104.18,Debit Card,2025-03-20,56,0,3,Mar,Spring,56-65,200.31,Medium
+1564,Groceries,46.77,Credit Card,2025-02-28,67,0,2,Feb,Winter,66+,46.77,Low
+1470,Home,109.13,Credit Card,2024-06-09,23,0,6,Jun,Summer,18-25,400.03999999999996,High
+1383,Electronics,29.34,Debit Card,2024-06-26,67,0,6,Jun,Summer,66+,392.65,High
+1691,Home,141.75,Credit Card,2025-09-20,33,1,9,Sep,Autumn,26-35,432.65,High
+1416,Electronics,39.64,Credit Card,2025-05-04,19,0,5,May,Spring,18-25,39.64,Low
+1307,Home,42.03,Credit Card,2024-11-22,68,0,11,Nov,Autumn,66+,202.65,Medium
+1648,Home,236.83,Credit Card,2025-08-20,18,0,8,Aug,Summer,18-25,713.6,High
+1693,Groceries,142.48,Credit Card,2024-10-15,47,0,10,Oct,Autumn,46-55,544.4,High
+1366,Groceries,23.31,Credit Card,2025-08-15,60,0,8,Aug,Summer,56-65,531.27,High
+1000,Clothing,128.44,Credit Card,2025-07-26,69,0,7,Jul,Summer,66+,625.81,High
+1043,Sports,18.03,Credit Card,2025-07-26,54,1,7,Jul,Summer,46-55,229.42000000000002,Medium
+1738,Home,169.1,Debit Card,2024-12-19,65,1,12,Dec,Winter,56-65,286.75,Medium
+1097,Groceries,135.42,Credit Card,2024-01-28,40,1,1,Jan,Winter,36-45,205.63,Medium
+1719,Groceries,193.61,UPI,2024-02-12,18,1,2,Feb,Winter,18-25,918.44,High
+1264,Groceries,71.08,UPI,2025-02-26,36,0,2,Feb,Winter,36-45,240.31,Medium
+1799,Home,66.59,Debit Card,2025-08-20,63,1,8,Aug,Summer,56-65,300.33,Medium
+1782,Home,13.93,Cash,2024-06-25,20,0,6,Jun,Summer,18-25,286.66,Medium
+1139,Electronics,7.73,Debit Card,2025-06-12,19,0,6,Jun,Summer,18-25,61.040000000000006,Low
+1480,Electronics,191.09,Credit Card,2025-09-01,54,0,9,Sep,Autumn,46-55,452.98,High
+1236,Clothing,54.93,UPI,2025-05-08,34,0,5,May,Spring,26-35,753.09,High
+1071,Clothing,14.45,Credit Card,2024-07-16,45,0,7,Jul,Summer,36-45,406.54999999999995,High
+1666,Home,30.72,UPI,2025-09-01,35,0,9,Sep,Autumn,26-35,90.07,Low
+1189,Electronics,17.1,Debit Card,2025-07-30,50,1,7,Jul,Summer,46-55,690.53,High
+1267,Groceries,64.16,Credit Card,2025-05-31,32,0,5,May,Spring,26-35,165.48999999999998,Medium
+1320,Beauty,84.27,Debit Card,2025-05-28,39,0,5,May,Spring,36-45,378.39,High
+1106,Sports,132.22,Debit Card,2024-01-22,58,0,1,Jan,Winter,56-65,288.4,Medium
+1231,Home,50.89,Credit Card,2024-04-21,44,0,4,Apr,Spring,36-45,374.02,High
+1041,Groceries,96.52,Debit Card,2024-02-26,54,1,2,Feb,Winter,46-55,182.8,Medium
+1701,Beauty,168.44,Cash,2024-03-06,49,0,3,Mar,Spring,46-55,431.51,High
+1138,Home,34.18,Debit Card,2024-04-07,62,1,4,Apr,Spring,56-65,58.78,Low
+1614,Clothing,5.35,Credit Card,2024-05-23,36,1,5,May,Spring,36-45,356.86,High
+1682,Sports,134.57,Credit Card,2025-03-10,45,0,3,Mar,Spring,36-45,199.76,Medium
+1272,Home,371.81,UPI,2024-03-26,45,0,3,Mar,Spring,36-45,1043.89,High
+1480,Home,82.86,Debit Card,2025-08-10,27,1,8,Aug,Summer,26-35,452.98,High
+1415,Electronics,97.06,Debit Card,2024-12-09,37,1,12,Dec,Winter,36-45,261.63,Medium
+1505,Electronics,78.41,Netbanking,2024-10-20,42,1,10,Oct,Autumn,36-45,162.85999999999999,Medium
+1732,Beauty,71.86,Credit Card,2025-07-24,38,1,7,Jul,Summer,36-45,629.21,High
+1724,Groceries,24.87,Debit Card,2025-09-02,31,0,9,Sep,Autumn,26-35,24.87,Low
+1423,Clothing,154.25,UPI,2024-08-30,39,0,8,Aug,Summer,36-45,534.35,High
+1406,Clothing,50.68,UPI,2025-07-14,43,0,7,Jul,Summer,36-45,120.35,Low
+1567,Home,34.89,Credit Card,2024-02-01,61,1,2,Feb,Winter,56-65,197.73000000000002,Medium
+1389,Groceries,119.48,Credit Card,2025-01-25,28,0,1,Jan,Winter,26-35,346.94,High
+1341,Clothing,85.25,Cash,2024-10-03,24,0,10,Oct,Autumn,18-25,96.89,Low
+1613,Beauty,105.33,Credit Card,2025-06-15,34,0,6,Jun,Summer,26-35,191.5,Medium
+1492,Electronics,47.61,UPI,2024-06-02,35,0,6,Jun,Summer,26-35,260.03000000000003,Medium
+1191,Clothing,30.44,Credit Card,2025-01-17,24,0,1,Jan,Winter,18-25,180.18,Medium
+1498,Groceries,27.22,Credit Card,2024-03-08,37,1,3,Mar,Spring,36-45,200.2,Medium
+1711,Clothing,102.01,Credit Card,2024-08-01,55,0,8,Aug,Summer,46-55,202.04000000000002,Medium
+1232,Beauty,60.99,Cash,2025-01-10,28,1,1,Jan,Winter,26-35,164.69,Medium
+1226,Groceries,42.23,UPI,2024-07-31,61,0,7,Jul,Summer,56-65,42.23,Low
+1370,Groceries,93.94,Cash,2024-03-19,33,0,3,Mar,Spring,26-35,314.75,High
+1138,Electronics,24.6,UPI,2025-09-19,68,1,9,Sep,Autumn,66+,58.78,Low
+1148,Electronics,78.02,Credit Card,2025-08-26,44,1,8,Aug,Summer,36-45,208.37,Medium
+1114,Clothing,198.89,Credit Card,2025-01-15,68,0,1,Jan,Winter,66+,225.52999999999997,Medium
+1449,Home,388.59,UPI,2024-02-27,28,1,2,Feb,Winter,26-35,684.77,High
+1062,Groceries,134.62,UPI,2024-01-26,33,0,1,Jan,Winter,26-35,177.86,Medium
+1103,Beauty,184.93,UPI,2025-03-22,40,0,3,Mar,Spring,36-45,331.53,High
+1667,Groceries,92.05,UPI,2024-03-06,29,0,3,Mar,Spring,26-35,92.05,Low
+1272,Beauty,56.13,Debit Card,2024-09-10,57,0,9,Sep,Autumn,56-65,1043.89,High
+1005,Groceries,40.88,Credit Card,2024-02-13,20,0,2,Feb,Winter,18-25,497.01,High
+1146,Clothing,84.04,UPI,2024-04-06,19,0,4,Apr,Spring,18-25,477.19000000000005,High
+1183,Clothing,41.73,Credit Card,2025-07-07,55,0,7,Jul,Summer,46-55,147.95,Low
+1027,Groceries,35.92,Debit Card,2024-08-14,65,0,8,Aug,Summer,56-65,78.78999999999999,Low
+1549,Clothing,9.28,Cash,2025-03-11,69,0,3,Mar,Spring,66+,321.45,High
+1118,Electronics,89.58,Credit Card,2025-08-23,41,1,8,Aug,Summer,36-45,89.58,Low
+1292,Home,68.95,UPI,2025-01-13,46,0,1,Jan,Winter,46-55,97.95,Low
+1370,Beauty,92.06,Credit Card,2024-06-26,64,0,6,Jun,Summer,56-65,314.75,High
+1243,Electronics,297.85,UPI,2025-03-02,63,1,3,Mar,Spring,56-65,483.38,High
+1579,Groceries,29.45,Cash,2024-11-02,51,0,11,Nov,Autumn,46-55,91.07000000000001,Low
+1725,Beauty,40.96,Debit Card,2025-05-18,37,0,5,May,Spring,36-45,358.05,High
+1217,Home,159.29,Debit Card,2024-09-24,35,0,9,Sep,Autumn,26-35,159.29,Low
+1176,Electronics,175.79,Credit Card,2025-08-08,31,0,8,Aug,Summer,26-35,292.38,Medium
+1298,Electronics,52.8,Debit Card,2024-01-08,35,1,1,Jan,Winter,26-35,112.52,Low
+1675,Groceries,90.23,Debit Card,2025-05-22,19,1,5,May,Spring,18-25,123.88,Low
+1057,Groceries,105.35,Debit Card,2025-04-20,18,0,4,Apr,Spring,18-25,583.9399999999999,High
+1268,Beauty,59.88,Credit Card,2024-10-23,37,1,10,Oct,Autumn,36-45,347.99,High
+1307,Groceries,41.75,Credit Card,2024-06-12,51,1,6,Jun,Summer,46-55,202.65,Medium
+1569,Electronics,24.28,Credit Card,2025-04-29,58,0,4,Apr,Spring,56-65,61.01,Low
+1287,Electronics,76.11,Cash,2025-08-19,58,1,8,Aug,Summer,56-65,480.0,High
+1104,Groceries,146.05,Credit Card,2024-03-12,65,0,3,Mar,Spring,56-65,252.4,Medium
+1227,Clothing,146.01,UPI,2025-07-20,28,1,7,Jul,Summer,26-35,326.06,High
+1246,Clothing,39.37,Cash,2025-07-12,44,1,7,Jul,Summer,36-45,341.69,High
+1699,Home,44.24,UPI,2024-08-25,40,0,8,Aug,Summer,36-45,876.0500000000001,High
+1493,Electronics,145.04,UPI,2024-04-13,55,0,4,Apr,Spring,46-55,571.49,High
+1082,Clothing,204.89,Credit Card,2024-07-28,61,0,7,Jul,Summer,56-65,437.88,High
+1185,Home,68.51,UPI,2025-07-07,20,0,7,Jul,Summer,18-25,164.97,Medium
+1251,Clothing,119.27,Debit Card,2025-04-12,29,1,4,Apr,Spring,26-35,119.27,Low
+1354,Electronics,57.21,UPI,2025-03-29,47,1,3,Mar,Spring,46-55,633.5600000000001,High
+1749,Groceries,221.4,UPI,2024-09-24,48,0,9,Sep,Autumn,46-55,342.05,High
+1695,Beauty,111.36,Credit Card,2025-01-20,40,0,1,Jan,Winter,36-45,370.91,High
+1795,Clothing,119.48,Debit Card,2025-01-21,18,0,1,Jan,Winter,18-25,374.13,High
+1209,Groceries,115.27,Debit Card,2024-09-15,58,0,9,Sep,Autumn,56-65,115.27,Low
+1608,Home,86.3,Cash,2024-10-09,37,0,10,Oct,Autumn,36-45,553.55,High
+1446,Home,93.13,Credit Card,2025-09-17,23,0,9,Sep,Autumn,18-25,332.82,High
+1459,Beauty,179.6,Credit Card,2024-02-09,28,1,2,Feb,Winter,26-35,183.41,Medium
+1471,Groceries,43.22,Debit Card,2025-04-30,52,0,4,Apr,Spring,46-55,235.9,Medium
+1719,Groceries,90.62,Debit Card,2024-08-07,21,0,8,Aug,Summer,18-25,918.44,High
+1369,Electronics,66.07,Netbanking,2024-05-08,46,1,5,May,Spring,46-55,180.47,Medium
+1491,Electronics,150.72,UPI,2025-06-03,27,0,6,Jun,Summer,26-35,419.97,High
+1136,Beauty,120.11,Debit Card,2025-09-04,68,1,9,Sep,Autumn,66+,496.61,High
+1366,Home,47.42,Credit Card,2025-09-10,46,1,9,Sep,Autumn,46-55,531.27,High
+1183,Clothing,87.54,Credit Card,2025-09-04,55,0,9,Sep,Autumn,46-55,147.95,Low
+1587,Groceries,65.07,Debit Card,2024-09-16,18,0,9,Sep,Autumn,18-25,216.39,Medium
+1286,Beauty,81.37,UPI,2024-12-31,57,0,12,Dec,Winter,56-65,555.04,High
+1374,Clothing,48.82,Debit Card,2025-06-07,55,0,6,Jun,Summer,46-55,219.77999999999997,Medium
+1653,Beauty,23.59,UPI,2024-01-16,34,0,1,Jan,Winter,26-35,102.31,Low
+1748,Electronics,47.58,UPI,2024-05-08,36,0,5,May,Spring,36-45,182.72,Medium
+1536,Electronics,174.52,Credit Card,2025-07-28,50,0,7,Jul,Summer,46-55,535.8,High
+1510,Groceries,183.66,Credit Card,2024-04-18,32,0,4,Apr,Spring,26-35,257.75,Medium
+1578,Electronics,40.59,Credit Card,2025-06-16,62,1,6,Jun,Summer,56-65,72.54,Low
+1249,Clothing,10.96,Cash,2024-09-25,48,0,9,Sep,Autumn,46-55,280.87,Medium
+1509,Groceries,41.27,Netbanking,2024-06-10,38,0,6,Jun,Summer,36-45,41.27,Low
+1629,Clothing,59.54,Credit Card,2024-09-16,20,0,9,Sep,Autumn,18-25,743.11,High
+1072,Electronics,93.06,Credit Card,2024-04-11,19,1,4,Apr,Spring,18-25,431.39,High
+1281,Clothing,198.95,UPI,2025-05-20,52,0,5,May,Spring,46-55,287.43,Medium
+1359,Home,90.66,Cash,2025-07-24,58,0,7,Jul,Summer,56-65,116.47999999999999,Low
+1009,Home,88.33,Netbanking,2024-09-03,33,1,9,Sep,Autumn,26-35,212.94,Medium
+1210,Groceries,130.33,Debit Card,2025-06-20,62,0,6,Jun,Summer,56-65,693.2,High
+1151,Groceries,44.9,Debit Card,2024-05-10,68,1,5,May,Spring,66+,282.26,Medium
+1004,Home,88.5,Credit Card,2024-12-18,67,0,12,Dec,Winter,66+,276.86,Medium
+1194,Beauty,103.66,Credit Card,2024-07-14,38,0,7,Jul,Summer,36-45,572.02,High
+1282,Electronics,142.2,Debit Card,2025-01-16,29,0,1,Jan,Winter,26-35,660.31,High
+1463,Clothing,121.13,Debit Card,2024-08-14,45,0,8,Aug,Summer,36-45,226.62,Medium
+1112,Beauty,186.09,Credit Card,2025-04-20,29,0,4,Apr,Spring,26-35,661.0500000000001,High
+1270,Home,53.45,UPI,2025-04-21,50,1,4,Apr,Spring,46-55,427.41999999999996,High
+1162,Sports,97.76,Credit Card,2024-09-21,37,0,9,Sep,Autumn,36-45,150.3,Low
+1459,Home,3.81,Cash,2025-01-06,57,0,1,Jan,Winter,56-65,183.41,Medium
+1104,Groceries,54.58,Credit Card,2025-04-30,66,0,4,Apr,Spring,66+,252.4,Medium
+1692,Home,43.44,UPI,2025-03-09,38,0,3,Mar,Spring,36-45,320.46,High
+1555,Home,152.79,Credit Card,2024-07-29,69,0,7,Jul,Summer,66+,643.73,High
+1281,Home,88.48,UPI,2025-07-25,56,0,7,Jul,Summer,56-65,287.43,Medium
+1686,Groceries,107.69,Credit Card,2025-01-11,58,0,1,Jan,Winter,56-65,380.99,High
+1161,Home,62.03,Debit Card,2025-01-29,66,0,1,Jan,Winter,66+,146.7,Low
+1350,Sports,119.86,Cash,2025-03-25,59,0,3,Mar,Spring,56-65,119.86,Low
+1433,Clothing,126.22,Credit Card,2024-12-29,53,0,12,Dec,Winter,46-55,296.36,Medium
+1139,Electronics,53.31,Credit Card,2025-04-01,39,0,4,Apr,Spring,36-45,61.040000000000006,Low
+1470,Home,63.78,UPI,2024-08-13,43,0,8,Aug,Summer,36-45,400.03999999999996,High
+1131,Groceries,70.12,UPI,2024-05-10,24,1,5,May,Spring,18-25,523.3199999999999,High
+1086,Beauty,85.25,Credit Card,2025-08-10,24,0,8,Aug,Summer,18-25,166.95,Medium
+1687,Clothing,28.7,Credit Card,2025-04-20,25,0,4,Apr,Spring,18-25,207.73000000000002,Medium
+1182,Groceries,32.95,Credit Card,2024-10-03,43,0,10,Oct,Autumn,36-45,259.0,Medium
+1367,Clothing,70.6,Credit Card,2024-06-04,41,1,6,Jun,Summer,36-45,821.62,High
+1128,Groceries,176.03,Netbanking,2024-08-05,41,1,8,Aug,Summer,36-45,581.66,High
+1245,Beauty,136.63,Debit Card,2024-07-08,57,0,7,Jul,Summer,56-65,353.18,High
+1600,Clothing,35.42,Debit Card,2025-02-20,65,0,2,Feb,Winter,56-65,860.02,High
+1577,Home,122.47,Netbanking,2025-06-29,29,1,6,Jun,Summer,26-35,160.76999999999998,Medium
+1669,Sports,42.57,Debit Card,2024-02-10,64,0,2,Feb,Winter,56-65,316.99,High
+1377,Beauty,37.83,Cash,2024-11-02,25,0,11,Nov,Autumn,18-25,84.49,Low
+1148,Groceries,130.35,Credit Card,2024-12-03,26,0,12,Dec,Winter,26-35,208.37,Medium
+1432,Home,40.77,Debit Card,2024-11-09,20,0,11,Nov,Autumn,18-25,119.13,Low
+1627,Clothing,35.0,Debit Card,2024-03-15,38,1,3,Mar,Spring,36-45,151.0,Low
+1468,Beauty,47.77,Credit Card,2024-06-24,65,0,6,Jun,Summer,56-65,47.77,Low
+1445,Groceries,14.53,Credit Card,2024-09-29,64,0,9,Sep,Autumn,56-65,250.96,Medium
+1480,Clothing,58.7,Credit Card,2025-09-11,41,0,9,Sep,Autumn,36-45,452.98,High
+1293,Clothing,32.39,Debit Card,2024-10-15,21,1,10,Oct,Autumn,18-25,197.01999999999998,Medium
+1764,Clothing,84.63,Debit Card,2024-09-28,37,1,9,Sep,Autumn,36-45,235.57999999999998,Medium
+1142,Electronics,290.6,Debit Card,2024-03-06,33,1,3,Mar,Spring,26-35,493.8,High
+1249,Electronics,269.91,Credit Card,2025-04-27,27,1,4,Apr,Spring,26-35,280.87,Medium
+1301,Home,192.37,Cash,2024-09-04,60,0,9,Sep,Autumn,56-65,323.9,High
+1024,Electronics,81.88,Credit Card,2024-06-04,43,0,6,Jun,Summer,36-45,356.37,High
+1788,Electronics,78.81,Debit Card,2024-02-16,46,0,2,Feb,Winter,46-55,335.79,High
+1069,Home,108.09,UPI,2025-03-29,22,1,3,Mar,Spring,18-25,284.18,Medium
+1624,Electronics,26.05,Credit Card,2024-07-19,28,0,7,Jul,Summer,26-35,220.97,Medium
+1111,Electronics,67.5,UPI,2024-05-03,46,0,5,May,Spring,46-55,453.52,High
+1363,Clothing,98.44,UPI,2024-01-01,62,0,1,Jan,Winter,56-65,545.8,High
+1302,Clothing,158.97,Credit Card,2024-07-09,32,0,7,Jul,Summer,26-35,294.13,Medium
+1470,Home,19.99,Credit Card,2025-08-01,23,0,8,Aug,Summer,18-25,400.03999999999996,High
+1090,Electronics,399.41,Netbanking,2025-05-30,65,0,5,May,Spring,56-65,399.41,High
+1529,Groceries,92.58,Credit Card,2025-03-17,32,0,3,Mar,Spring,26-35,885.73,High
+1660,Beauty,53.3,UPI,2024-05-22,60,0,5,May,Spring,56-65,684.1,High
+1738,Groceries,70.55,Debit Card,2024-07-09,37,0,7,Jul,Summer,36-45,286.75,Medium
+1725,Home,100.34,Credit Card,2025-06-16,51,0,6,Jun,Summer,46-55,358.05,High
+1662,Beauty,6.59,Credit Card,2024-08-14,19,1,8,Aug,Summer,18-25,622.22,High
+1191,Groceries,59.3,Debit Card,2024-11-08,61,0,11,Nov,Autumn,56-65,180.18,Medium
+1551,Electronics,141.87,Debit Card,2025-09-20,33,0,9,Sep,Autumn,26-35,177.41,Medium
+1241,Home,33.59,Cash,2024-10-28,36,1,10,Oct,Autumn,36-45,33.59,Low
+1137,Beauty,305.0,UPI,2025-04-04,51,0,4,Apr,Spring,46-55,376.27,High
+1344,Clothing,95.37,UPI,2025-02-04,66,1,2,Feb,Winter,66+,253.78,Medium
+1179,Electronics,28.85,Credit Card,2025-07-04,31,0,7,Jul,Summer,26-35,275.07000000000005,Medium
+1711,Groceries,34.89,UPI,2025-01-27,41,0,1,Jan,Winter,36-45,202.04000000000002,Medium
+1502,Groceries,136.96,UPI,2024-07-25,45,0,7,Jul,Summer,36-45,500.3,High
+1202,Electronics,110.43,UPI,2024-07-28,65,0,7,Jul,Summer,56-65,346.43,High
+1572,Home,108.25,Debit Card,2024-04-24,49,0,4,Apr,Spring,46-55,123.38,Low
+1191,Clothing,90.44,UPI,2024-09-07,54,0,9,Sep,Autumn,46-55,180.18,Medium
+1004,Groceries,94.1,Debit Card,2024-08-06,27,1,8,Aug,Summer,26-35,276.86,Medium
+1236,Clothing,117.46,Credit Card,2025-02-10,66,0,2,Feb,Winter,66+,753.09,High
+1692,Clothing,129.82,Netbanking,2025-03-18,62,1,3,Mar,Spring,56-65,320.46,High
+1310,Beauty,91.36,Credit Card,2025-08-25,65,0,8,Aug,Summer,56-65,111.96000000000001,Low
+1548,Home,77.43,Credit Card,2024-12-19,26,1,12,Dec,Winter,26-35,118.24000000000001,Low
+1055,Groceries,37.22,UPI,2025-07-11,41,0,7,Jul,Summer,36-45,310.14,High
+1442,Home,82.93,Credit Card,2025-07-03,53,0,7,Jul,Summer,46-55,365.87,High
+1236,Clothing,78.48,UPI,2024-05-21,46,0,5,May,Spring,46-55,753.09,High
+1196,Groceries,96.7,Cash,2025-09-03,46,0,9,Sep,Autumn,46-55,443.75,High
+1584,Electronics,57.16,Credit Card,2025-05-15,65,1,5,May,Spring,56-65,57.16,Low
+1570,Home,90.66,Debit Card,2025-06-30,40,0,6,Jun,Summer,36-45,129.87,Low
+1751,Clothing,89.48,UPI,2025-06-25,44,0,6,Jun,Summer,36-45,286.19,Medium
+1513,Groceries,90.12,Debit Card,2025-05-21,48,0,5,May,Spring,46-55,90.12,Low
+1448,Sports,34.6,UPI,2025-08-18,60,0,8,Aug,Summer,56-65,34.6,Low
+1359,Sports,25.82,UPI,2024-10-07,24,1,10,Oct,Autumn,18-25,116.47999999999999,Low
+1699,Home,247.68,Credit Card,2025-02-27,66,1,2,Feb,Winter,66+,876.0500000000001,High
+1029,Clothing,137.54,Credit Card,2024-09-26,62,1,9,Sep,Autumn,56-65,560.35,High
+1778,Home,69.96,UPI,2024-06-02,21,0,6,Jun,Summer,18-25,204.62,Medium
+1107,Beauty,84.61,Debit Card,2025-09-05,31,0,9,Sep,Autumn,26-35,324.37,High
+1601,Clothing,60.48,Credit Card,2024-03-23,59,1,3,Mar,Spring,56-65,137.27,Low
+1716,Sports,97.73,UPI,2025-09-13,59,0,9,Sep,Autumn,56-65,97.73,Low
+1444,Clothing,95.18,UPI,2025-03-01,27,1,3,Mar,Spring,26-35,355.48,High
+1437,Sports,97.75,Cash,2024-10-01,61,1,10,Oct,Autumn,56-65,351.83000000000004,High
+1731,Beauty,37.92,Debit Card,2024-10-10,51,1,10,Oct,Autumn,46-55,665.28,High
+1605,Groceries,121.96,Cash,2024-06-21,43,0,6,Jun,Summer,36-45,226.10999999999999,Medium
+1456,Clothing,89.12,Cash,2024-11-22,40,0,11,Nov,Autumn,36-45,241.92000000000002,Medium
+1614,Electronics,94.9,UPI,2024-03-03,26,1,3,Mar,Spring,26-35,356.86,High
+1734,Home,3.18,Netbanking,2024-03-13,54,0,3,Mar,Spring,46-55,241.8,Medium
+1697,Clothing,48.36,Debit Card,2025-01-09,25,0,1,Jan,Winter,18-25,165.45999999999998,Medium
+1695,Electronics,135.72,UPI,2025-05-22,31,0,5,May,Spring,26-35,370.91,High
+1494,Home,94.01,Netbanking,2025-02-01,24,1,2,Feb,Winter,18-25,384.05,High
+1673,Home,165.1,Credit Card,2024-04-29,24,0,4,Apr,Spring,18-25,218.45999999999998,Medium
+1246,Groceries,125.38,Credit Card,2025-03-12,26,0,3,Mar,Spring,26-35,341.69,High
+1542,Groceries,82.85,UPI,2025-04-09,20,0,4,Apr,Spring,18-25,225.73999999999998,Medium
+1563,Electronics,128.73,Credit Card,2024-10-12,31,0,10,Oct,Autumn,26-35,128.73,Low
+1587,Sports,9.58,Credit Card,2024-09-21,34,1,9,Sep,Autumn,26-35,216.39,Medium
+1438,Clothing,185.61,Credit Card,2024-11-15,67,0,11,Nov,Autumn,66+,1020.01,High
+1277,Home,36.2,Debit Card,2025-01-10,61,0,1,Jan,Winter,56-65,470.06000000000006,High
+1551,Home,35.54,Credit Card,2024-03-29,39,1,3,Mar,Spring,36-45,177.41,Medium
+1612,Beauty,160.6,Credit Card,2024-07-21,63,1,7,Jul,Summer,56-65,307.26,High
+1110,Electronics,43.99,Netbanking,2024-11-29,43,0,11,Nov,Autumn,36-45,554.99,High
+1384,Home,20.14,Cash,2024-08-09,45,1,8,Aug,Summer,36-45,20.14,Low
+1760,Groceries,53.39,Cash,2024-02-10,62,0,2,Feb,Winter,56-65,378.54999999999995,High
+1190,Clothing,0.76,Credit Card,2024-03-08,31,0,3,Mar,Spring,26-35,452.84000000000003,High
+1693,Beauty,110.27,Cash,2025-09-13,68,1,9,Sep,Autumn,66+,544.4,High
+1425,Sports,58.29,Cash,2025-08-20,43,1,8,Aug,Summer,36-45,411.68,High
+1404,Electronics,215.17,Credit Card,2025-09-23,19,1,9,Sep,Autumn,18-25,562.41,High
+1334,Clothing,17.4,Debit Card,2024-05-06,28,0,5,May,Spring,26-35,187.76000000000002,Medium
+1208,Clothing,68.38,UPI,2024-09-11,34,0,9,Sep,Autumn,26-35,230.70999999999998,Medium
+1021,Home,94.78,Cash,2024-01-16,51,1,1,Jan,Winter,46-55,698.42,High
+1677,Clothing,36.86,Cash,2025-04-21,36,0,4,Apr,Spring,36-45,152.05,Low
+1610,Clothing,15.38,Debit Card,2024-03-02,56,1,3,Mar,Spring,56-65,572.8,High
+1207,Sports,97.58,Debit Card,2025-03-07,35,1,3,Mar,Spring,26-35,277.07,Medium
+1007,Beauty,112.6,UPI,2024-09-24,30,1,9,Sep,Autumn,26-35,350.06,High
+1701,Electronics,19.61,Credit Card,2024-02-04,22,0,2,Feb,Winter,18-25,431.51,High
+1686,Clothing,20.48,Cash,2025-07-29,67,0,7,Jul,Summer,66+,380.99,High
+1784,Home,193.85,Netbanking,2025-05-08,40,0,5,May,Spring,36-45,544.5,High
+1528,Clothing,166.04,UPI,2025-07-15,41,0,7,Jul,Summer,36-45,333.95,High
+1601,Groceries,56.24,Credit Card,2025-04-13,46,0,4,Apr,Spring,46-55,137.27,Low
+1652,Groceries,219.26,Credit Card,2024-11-20,65,0,11,Nov,Autumn,56-65,380.03,High
+1656,Beauty,153.25,Cash,2024-10-30,64,0,10,Oct,Autumn,56-65,262.49,Medium
+1165,Groceries,338.26,UPI,2024-10-02,25,0,10,Oct,Autumn,18-25,769.87,High
+1495,Home,70.49,Debit Card,2024-07-19,43,0,7,Jul,Summer,36-45,410.79999999999995,High
+1589,Groceries,160.5,Debit Card,2025-03-20,32,0,3,Mar,Spring,26-35,183.56,Medium
+1428,Clothing,185.37,Credit Card,2024-11-19,18,0,11,Nov,Autumn,18-25,740.72,High
+1773,Groceries,24.13,Cash,2024-02-04,45,1,2,Feb,Winter,36-45,24.13,Low
+1162,Home,52.54,Cash,2025-04-26,66,0,4,Apr,Spring,66+,150.3,Low
+1365,Electronics,133.71,Netbanking,2025-04-24,64,0,4,Apr,Spring,56-65,214.52,Medium
+1525,Clothing,78.1,Credit Card,2024-03-05,63,0,3,Mar,Spring,56-65,216.82999999999998,Medium
+1238,Clothing,56.27,UPI,2024-01-08,31,1,1,Jan,Winter,26-35,139.2,Low
+1071,Beauty,184.35,Debit Card,2024-10-27,59,0,10,Oct,Autumn,56-65,406.54999999999995,High
+1444,Clothing,37.53,Debit Card,2024-12-08,51,0,12,Dec,Winter,46-55,355.48,High
+1654,Clothing,52.85,UPI,2025-03-06,48,0,3,Mar,Spring,46-55,52.85,Low
+1508,Home,114.74,Credit Card,2025-02-27,23,0,2,Feb,Winter,18-25,375.58,High
+1794,Groceries,124.77,Credit Card,2024-11-27,66,0,11,Nov,Autumn,66+,235.07,Medium
+1268,Electronics,17.25,UPI,2025-03-13,22,0,3,Mar,Spring,18-25,347.99,High
+1752,Sports,145.83,Debit Card,2025-08-10,48,0,8,Aug,Summer,46-55,191.3,Medium
+1414,Beauty,52.0,Credit Card,2024-06-22,54,1,6,Jun,Summer,46-55,228.67000000000002,Medium
+1244,Groceries,81.21,Debit Card,2025-07-12,32,1,7,Jul,Summer,26-35,550.5,High
+1674,Groceries,126.07,Debit Card,2025-06-10,32,0,6,Jun,Summer,26-35,389.99,High
+1059,Electronics,33.7,UPI,2024-01-26,69,0,1,Jan,Winter,66+,186.45999999999998,Medium
+1005,Clothing,201.05,Credit Card,2025-08-27,60,1,8,Aug,Summer,56-65,497.01,High
+1569,Electronics,36.73,Credit Card,2024-08-19,45,0,8,Aug,Summer,36-45,61.01,Low
+1406,Clothing,69.67,Credit Card,2025-06-16,50,0,6,Jun,Summer,46-55,120.35,Low
+1216,Groceries,166.81,Credit Card,2025-07-03,28,0,7,Jul,Summer,26-35,328.66999999999996,High
+1025,Clothing,88.02,UPI,2025-05-19,60,1,5,May,Spring,56-65,253.07999999999998,Medium
+1004,Sports,94.26,Credit Card,2024-06-27,23,1,6,Jun,Summer,18-25,276.86,Medium
+1531,Electronics,32.02,UPI,2024-05-11,40,0,5,May,Spring,36-45,198.79000000000002,Medium
+1389,Groceries,74.98,Debit Card,2025-03-30,57,0,3,Mar,Spring,56-65,346.94,High
+1709,Home,58.97,Netbanking,2024-12-13,19,0,12,Dec,Winter,18-25,154.85,Low
+1570,Groceries,39.21,UPI,2025-06-23,32,0,6,Jun,Summer,26-35,129.87,Low
+1447,Clothing,105.55,Cash,2025-02-09,40,0,2,Feb,Winter,36-45,539.03,High
+1753,Home,94.67,UPI,2024-03-16,39,0,3,Mar,Spring,36-45,274.75,Medium
+1145,Beauty,160.73,Cash,2025-08-01,26,1,8,Aug,Summer,26-35,390.32,High
+1387,Home,77.34,UPI,2025-05-06,64,0,5,May,Spring,56-65,509.65000000000003,High
+1784,Clothing,78.54,Credit Card,2024-07-12,57,0,7,Jul,Summer,56-65,544.5,High
+1248,Home,116.98,Credit Card,2024-06-10,47,1,6,Jun,Summer,46-55,303.12,Medium
+1525,Groceries,138.73,Cash,2024-12-12,33,1,12,Dec,Winter,26-35,216.82999999999998,Medium
+1012,Sports,26.97,Debit Card,2025-08-06,64,0,8,Aug,Summer,56-65,342.89,High
+1383,Clothing,65.6,Debit Card,2024-03-27,69,0,3,Mar,Spring,66+,392.65,High
+1555,Home,184.52,Debit Card,2024-09-18,47,0,9,Sep,Autumn,46-55,643.73,High
+1398,Groceries,83.89,Cash,2024-08-01,62,0,8,Aug,Summer,56-65,83.89,Low
+1574,Beauty,33.26,Netbanking,2024-09-18,18,0,9,Sep,Autumn,18-25,189.51,Medium
+1490,Sports,37.19,UPI,2024-10-09,55,0,10,Oct,Autumn,46-55,561.0699999999999,High
+1750,Home,218.12,UPI,2025-04-11,25,0,4,Apr,Spring,18-25,537.39,High
+1418,Electronics,305.73,Debit Card,2025-01-14,69,0,1,Jan,Winter,66+,404.90000000000003,High
+1418,Groceries,53.51,Netbanking,2025-03-24,44,1,3,Mar,Spring,36-45,404.90000000000003,High
+1611,Beauty,235.98,UPI,2025-03-16,35,0,3,Mar,Spring,26-35,400.19,High
+1674,Clothing,117.39,UPI,2024-04-02,49,0,4,Apr,Spring,46-55,389.99,High
+1121,Electronics,33.57,Debit Card,2025-09-12,66,0,9,Sep,Autumn,66+,207.46,Medium
+1431,Electronics,98.61,Debit Card,2025-02-27,49,0,2,Feb,Winter,46-55,430.87,High
+1043,Beauty,66.18,UPI,2024-05-21,65,0,5,May,Spring,56-65,229.42000000000002,Medium
+1316,Clothing,118.63,Credit Card,2024-10-17,62,0,10,Oct,Autumn,56-65,411.81,High
+1380,Home,87.5,Cash,2025-03-07,53,0,3,Mar,Spring,46-55,702.4399999999999,High
+1144,Home,55.52,UPI,2024-02-18,53,0,2,Feb,Winter,46-55,55.52,Low
+1326,Beauty,62.53,Cash,2024-10-28,38,0,10,Oct,Autumn,36-45,580.88,High
+1362,Groceries,82.37,Debit Card,2024-07-08,63,0,7,Jul,Summer,56-65,258.82,Medium
+1049,Groceries,14.75,Debit Card,2024-05-15,49,0,5,May,Spring,46-55,149.81,Low
+1064,Electronics,55.84,Netbanking,2025-07-08,48,0,7,Jul,Summer,46-55,553.64,High
+1354,Home,115.14,Cash,2025-02-07,54,0,2,Feb,Winter,46-55,633.5600000000001,High
+1799,Groceries,41.54,UPI,2025-08-24,33,1,8,Aug,Summer,26-35,300.33,Medium
+1163,Sports,75.5,Cash,2024-12-06,63,0,12,Dec,Winter,56-65,496.65,High
+1127,Electronics,141.37,Cash,2025-09-09,31,0,9,Sep,Autumn,26-35,391.81,High
+1397,Electronics,91.1,Debit Card,2024-12-28,41,0,12,Dec,Winter,36-45,124.88,Low
+1462,Home,63.86,Debit Card,2025-01-16,42,0,1,Jan,Winter,36-45,148.39,Low
+1750,Beauty,265.93,Debit Card,2024-08-20,63,0,8,Aug,Summer,56-65,537.39,High
+1186,Electronics,76.27,Credit Card,2024-12-09,68,1,12,Dec,Winter,66+,366.55,High
+1719,Home,115.95,Credit Card,2025-07-02,52,0,7,Jul,Summer,46-55,918.44,High
+1731,Clothing,138.06,Credit Card,2025-07-06,34,0,7,Jul,Summer,26-35,665.28,High
+1189,Electronics,417.97,UPI,2025-06-12,63,0,6,Jun,Summer,56-65,690.53,High
+1387,Home,118.4,Credit Card,2025-07-24,59,0,7,Jul,Summer,56-65,509.65000000000003,High
+1428,Clothing,36.49,Credit Card,2024-07-01,62,0,7,Jul,Summer,56-65,740.72,High
+1283,Clothing,50.48,Credit Card,2024-02-10,21,1,2,Feb,Winter,18-25,513.24,High
+1236,Groceries,78.74,Cash,2025-07-04,28,0,7,Jul,Summer,26-35,753.09,High
+1193,Home,73.74,Credit Card,2025-01-31,64,1,1,Jan,Winter,56-65,127.16999999999999,Low
+1286,Electronics,31.93,Debit Card,2025-05-08,32,1,5,May,Spring,26-35,555.04,High
+1770,Sports,408.93,Credit Card,2024-11-28,47,0,11,Nov,Autumn,46-55,542.77,High
+1757,Groceries,147.12,UPI,2024-05-06,41,0,5,May,Spring,36-45,508.69,High
+1135,Groceries,187.53,Netbanking,2025-07-11,19,0,7,Jul,Summer,18-25,219.3,Medium
+1791,Electronics,301.94,Netbanking,2025-07-10,60,0,7,Jul,Summer,56-65,497.55,High
+1782,Electronics,135.84,Debit Card,2024-01-01,51,0,1,Jan,Winter,46-55,286.66,Medium
+1170,Electronics,91.4,Cash,2024-06-16,40,0,6,Jun,Summer,36-45,691.4,High
+1158,Clothing,219.12,Debit Card,2025-09-11,48,0,9,Sep,Autumn,46-55,219.12,Medium
+1200,Home,92.86,Debit Card,2024-01-19,54,0,1,Jan,Winter,46-55,445.19,High
+1486,Sports,60.79,Debit Card,2024-11-27,30,1,11,Nov,Autumn,26-35,243.98999999999998,Medium
+1775,Clothing,137.41,UPI,2025-03-31,24,1,3,Mar,Spring,18-25,273.35,Medium
+1582,Groceries,203.52,Credit Card,2024-04-18,49,0,4,Apr,Spring,46-55,489.72,High
+1503,Electronics,95.86,Debit Card,2024-09-24,24,0,9,Sep,Autumn,18-25,181.03,Medium
+1370,Groceries,128.75,Debit Card,2025-03-20,59,0,3,Mar,Spring,56-65,314.75,High
+1102,Groceries,33.84,Debit Card,2024-08-27,55,0,8,Aug,Summer,46-55,98.77000000000001,Low
+1124,Groceries,32.68,UPI,2024-10-27,69,1,10,Oct,Autumn,66+,197.78,Medium
+1312,Sports,294.69,Cash,2025-08-24,61,1,8,Aug,Summer,56-65,659.3,High
+1457,Home,91.14,Debit Card,2024-09-06,41,0,9,Sep,Autumn,36-45,91.14,Low
+1229,Beauty,121.21,Credit Card,2025-03-28,45,0,3,Mar,Spring,36-45,140.82999999999998,Low
+1657,Groceries,34.56,Debit Card,2025-06-03,49,1,6,Jun,Summer,46-55,285.56,Medium
+1196,Home,125.68,Netbanking,2024-06-01,60,1,6,Jun,Summer,56-65,443.75,High
+1732,Sports,286.02,Netbanking,2024-06-22,35,1,6,Jun,Summer,26-35,629.21,High
+1422,Electronics,53.46,Cash,2024-12-08,51,0,12,Dec,Winter,46-55,297.11,Medium
+1571,Sports,189.57,Credit Card,2025-03-06,65,0,3,Mar,Spring,56-65,240.35,Medium
+1609,Electronics,84.82,Credit Card,2024-11-19,51,1,11,Nov,Autumn,46-55,624.48,High
+1170,Home,60.65,Debit Card,2025-02-23,68,0,2,Feb,Winter,66+,691.4,High
+1381,Beauty,350.95,UPI,2025-08-16,55,1,8,Aug,Summer,46-55,350.95,High
+1172,Clothing,260.89,Cash,2025-04-29,18,1,4,Apr,Spring,18-25,374.34999999999997,High
+1662,Home,192.75,UPI,2025-02-15,60,0,2,Feb,Winter,56-65,622.22,High
+1452,Clothing,116.93,Cash,2024-03-24,67,1,3,Mar,Spring,66+,158.69,Low
+1349,Sports,92.27,Credit Card,2024-04-22,59,1,4,Apr,Spring,56-65,92.27,Low
+1633,Beauty,180.22,Credit Card,2024-11-27,48,0,11,Nov,Autumn,46-55,356.13,High
+1493,Groceries,95.61,Credit Card,2025-01-12,67,1,1,Jan,Winter,66+,571.49,High
+1619,Groceries,8.94,Debit Card,2024-02-10,18,0,2,Feb,Winter,18-25,8.94,Low
+1003,Beauty,27.63,Credit Card,2024-04-14,68,1,4,Apr,Spring,66+,260.83,Medium
+1092,Home,302.37,Cash,2024-07-20,33,0,7,Jul,Summer,26-35,525.63,High
+1005,Home,108.98,Cash,2025-03-25,56,1,3,Mar,Spring,56-65,497.01,High
+1287,Groceries,76.69,Credit Card,2024-09-22,32,0,9,Sep,Autumn,26-35,480.0,High
+1617,Clothing,191.57,Credit Card,2024-07-28,50,0,7,Jul,Summer,46-55,850.11,High
+1145,Electronics,48.59,Credit Card,2025-07-16,40,1,7,Jul,Summer,36-45,390.32,High
+1782,Electronics,111.76,Cash,2024-04-27,58,0,4,Apr,Spring,56-65,286.66,Medium
+1423,Electronics,118.91,Debit Card,2025-01-11,51,0,1,Jan,Winter,46-55,534.35,High
+1607,Beauty,62.13,Credit Card,2025-07-04,34,1,7,Jul,Summer,26-35,370.13,High
+1456,Home,105.8,UPI,2025-06-23,42,1,6,Jun,Summer,36-45,241.92000000000002,Medium
+1740,Groceries,40.03,Debit Card,2024-03-24,59,0,3,Mar,Spring,56-65,40.03,Low
+1201,Home,29.88,Debit Card,2025-03-29,23,0,3,Mar,Spring,18-25,29.88,Low
+1211,Clothing,85.8,Cash,2025-09-20,48,0,9,Sep,Autumn,46-55,223.81,Medium
+1005,Clothing,146.1,UPI,2025-05-28,22,0,5,May,Spring,18-25,497.01,High
+1623,Groceries,107.03,Cash,2025-08-27,57,0,8,Aug,Summer,56-65,161.8,Medium
+1375,Groceries,85.98,Debit Card,2025-01-21,57,0,1,Jan,Winter,56-65,345.94,High
+1446,Sports,67.48,Debit Card,2024-12-15,47,1,12,Dec,Winter,46-55,332.82,High
+1105,Groceries,66.36,UPI,2024-10-22,22,1,10,Oct,Autumn,18-25,238.42000000000002,Medium
+1650,Groceries,24.91,Debit Card,2024-09-14,29,1,9,Sep,Autumn,26-35,24.91,Low
+1400,Groceries,206.9,Cash,2024-03-21,24,0,3,Mar,Spring,18-25,445.04,High
+1095,Sports,119.51,UPI,2024-09-24,62,0,9,Sep,Autumn,56-65,228.48000000000002,Medium
+1387,Groceries,162.71,UPI,2025-02-22,30,0,2,Feb,Winter,26-35,509.65000000000003,High
+1451,Electronics,103.41,Credit Card,2024-08-22,66,0,8,Aug,Summer,66+,299.9,Medium
+1415,Home,53.11,Credit Card,2024-11-06,21,0,11,Nov,Autumn,18-25,261.63,Medium
+1725,Groceries,23.4,Credit Card,2024-12-22,67,1,12,Dec,Winter,66+,358.05,High
+1503,Groceries,85.17,UPI,2024-07-31,59,0,7,Jul,Summer,56-65,181.03,Medium
+1453,Clothing,37.3,Debit Card,2025-07-27,20,0,7,Jul,Summer,18-25,132.59,Low
+1290,Beauty,44.71,Credit Card,2024-02-18,29,0,2,Feb,Winter,26-35,158.12,Low
+1533,Sports,216.17,Credit Card,2024-05-06,18,1,5,May,Spring,18-25,589.04,High
+1192,Clothing,192.25,Credit Card,2024-08-10,44,0,8,Aug,Summer,36-45,423.15,High
+1149,Beauty,102.17,Credit Card,2024-10-05,60,0,10,Oct,Autumn,56-65,476.88,High
+1758,Electronics,73.88,Credit Card,2025-02-11,67,0,2,Feb,Winter,66+,158.18,Low
+1778,Electronics,19.55,Cash,2025-05-19,30,1,5,May,Spring,26-35,204.62,Medium
+1762,Electronics,13.33,Credit Card,2024-10-20,34,0,10,Oct,Autumn,26-35,328.6,High
+1514,Electronics,137.18,Credit Card,2024-10-03,25,1,10,Oct,Autumn,18-25,243.12,Medium
+1392,Beauty,142.78,UPI,2025-03-13,49,1,3,Mar,Spring,46-55,142.78,Low
+1315,Electronics,30.05,UPI,2024-04-16,37,0,4,Apr,Spring,36-45,99.35,Low
+1075,Clothing,33.19,Credit Card,2025-02-23,68,0,2,Feb,Winter,66+,227.29,Medium
+1598,Electronics,126.65,Credit Card,2025-09-02,34,1,9,Sep,Autumn,26-35,436.03000000000003,High
+1269,Clothing,170.9,Cash,2025-03-04,51,0,3,Mar,Spring,46-55,239.79,Medium
+1224,Electronics,162.49,Debit Card,2025-01-09,52,0,1,Jan,Winter,46-55,499.92,High
+1529,Groceries,234.09,Credit Card,2024-03-13,52,1,3,Mar,Spring,46-55,885.73,High
+1112,Electronics,318.05,Credit Card,2024-01-30,55,1,1,Jan,Winter,46-55,661.0500000000001,High
+1250,Beauty,59.44,Credit Card,2024-07-06,59,1,7,Jul,Summer,56-65,420.67,High
+1232,Beauty,29.15,Debit Card,2024-12-29,41,1,12,Dec,Winter,36-45,164.69,Medium
+1790,Electronics,29.52,UPI,2025-03-26,35,0,3,Mar,Spring,26-35,520.51,High
+1713,Beauty,42.89,UPI,2024-07-13,67,0,7,Jul,Summer,66+,79.73,Low
+1124,Clothing,79.36,Debit Card,2024-06-20,65,0,6,Jun,Summer,56-65,197.78,Medium
+1174,Electronics,53.69,Cash,2024-02-10,56,0,2,Feb,Winter,56-65,486.29,High
+1068,Clothing,88.88,Debit Card,2024-03-03,50,1,3,Mar,Spring,46-55,111.91,Low
+1046,Home,50.27,Credit Card,2024-01-23,66,0,1,Jan,Winter,66+,50.27,Low
+1255,Groceries,130.74,Cash,2024-12-25,40,0,12,Dec,Winter,36-45,375.77,High
+1726,Clothing,177.66,UPI,2024-03-15,42,0,3,Mar,Spring,36-45,276.56,Medium
+1029,Groceries,99.11,Debit Card,2025-07-13,54,0,7,Jul,Summer,46-55,560.35,High
+1280,Clothing,54.95,UPI,2024-04-27,44,0,4,Apr,Spring,36-45,164.0,Medium
+1236,Groceries,118.26,Debit Card,2025-09-03,18,0,9,Sep,Autumn,18-25,753.09,High
+1247,Clothing,132.21,Debit Card,2025-01-14,38,0,1,Jan,Winter,36-45,269.03,Medium
+1367,Electronics,93.67,Credit Card,2024-10-16,66,0,10,Oct,Autumn,66+,821.62,High
+1494,Clothing,31.79,Cash,2025-03-15,27,1,3,Mar,Spring,26-35,384.05,High
+1024,Clothing,13.42,UPI,2024-01-07,48,0,1,Jan,Winter,46-55,356.37,High
+1585,Home,117.0,Cash,2024-07-14,61,1,7,Jul,Summer,56-65,349.34000000000003,High
+1717,Beauty,189.9,Credit Card,2025-02-24,42,0,2,Feb,Winter,36-45,236.36,Medium
+1489,Electronics,72.45,Credit Card,2025-07-21,37,0,7,Jul,Summer,36-45,120.46000000000001,Low
+1605,Beauty,25.08,Debit Card,2024-05-27,32,1,5,May,Spring,26-35,226.10999999999999,Medium
+1374,Clothing,97.02,Netbanking,2024-07-20,45,0,7,Jul,Summer,36-45,219.77999999999997,Medium
+1638,Home,143.26,Cash,2025-03-19,30,1,3,Mar,Spring,26-35,261.84999999999997,Medium
+1024,Beauty,22.27,Debit Card,2025-02-22,67,0,2,Feb,Winter,66+,356.37,High
+1333,Groceries,139.93,Credit Card,2025-03-02,69,1,3,Mar,Spring,66+,635.84,High
+1354,Home,37.84,Credit Card,2025-04-23,31,0,4,Apr,Spring,26-35,633.5600000000001,High
+1115,Electronics,173.61,Cash,2025-04-19,67,1,4,Apr,Spring,66+,546.14,High
+1047,Clothing,70.59,UPI,2024-05-05,19,0,5,May,Spring,18-25,285.9,Medium
+1737,Groceries,38.84,Cash,2025-01-29,51,0,1,Jan,Winter,46-55,468.06000000000006,High
+1777,Groceries,102.19,Debit Card,2025-07-29,52,1,7,Jul,Summer,46-55,277.46999999999997,Medium
+1458,Groceries,63.93,Netbanking,2025-01-26,42,0,1,Jan,Winter,36-45,86.00999999999999,Low
+1522,Home,177.52,Netbanking,2025-09-19,65,0,9,Sep,Autumn,56-65,388.51,High
+1404,Groceries,49.29,Credit Card,2024-07-22,29,0,7,Jul,Summer,26-35,562.41,High
+1213,Beauty,47.58,Debit Card,2025-04-30,26,0,4,Apr,Spring,26-35,167.93,Medium
+1684,Clothing,42.64,UPI,2024-01-31,48,1,1,Jan,Winter,46-55,213.26,Medium
+1502,Beauty,240.37,Cash,2025-01-22,31,0,1,Jan,Winter,26-35,500.3,High
+1720,Electronics,65.16,Cash,2025-09-16,46,0,9,Sep,Autumn,46-55,227.14,Medium
+1447,Electronics,129.66,Credit Card,2025-03-09,65,1,3,Mar,Spring,56-65,539.03,High
+1575,Clothing,122.33,Credit Card,2025-01-10,60,1,1,Jan,Winter,56-65,141.13,Low
+1257,Electronics,192.0,Credit Card,2024-12-09,55,0,12,Dec,Winter,46-55,192.0,Medium
+1120,Clothing,54.32,UPI,2025-03-18,59,0,3,Mar,Spring,56-65,54.32,Low
+1053,Electronics,44.48,Debit Card,2025-08-01,25,0,8,Aug,Summer,18-25,298.56,Medium
+1330,Beauty,153.8,UPI,2024-03-15,65,0,3,Mar,Spring,56-65,460.37,High
+1240,Groceries,47.98,UPI,2024-06-03,19,0,6,Jun,Summer,18-25,241.23,Medium
+1754,Electronics,102.36,UPI,2025-03-05,33,0,3,Mar,Spring,26-35,488.89,High
+1529,Sports,57.65,Credit Card,2024-12-28,36,0,12,Dec,Winter,36-45,885.73,High
+1482,Groceries,266.28,UPI,2025-03-23,47,1,3,Mar,Spring,46-55,455.06999999999994,High
+1186,Electronics,68.42,Credit Card,2024-08-21,58,1,8,Aug,Summer,56-65,366.55,High
+1655,Groceries,121.18,Credit Card,2025-07-16,33,0,7,Jul,Summer,26-35,267.87,Medium
+1363,Groceries,30.47,UPI,2024-05-04,45,0,5,May,Spring,36-45,545.8,High
+1490,Home,55.37,UPI,2024-09-01,21,1,9,Sep,Autumn,18-25,561.0699999999999,High
+1430,Groceries,24.91,Credit Card,2025-06-25,27,0,6,Jun,Summer,26-35,314.26,High
+1238,Groceries,54.47,Cash,2025-04-29,68,0,4,Apr,Spring,66+,139.2,Low
+1303,Home,125.29,Cash,2024-05-01,62,1,5,May,Spring,56-65,168.02,Medium
+1297,Electronics,62.96,UPI,2024-05-04,35,1,5,May,Spring,26-35,507.03999999999996,High
+1075,Beauty,94.99,Credit Card,2025-07-02,64,1,7,Jul,Summer,56-65,227.29,Medium
+1699,Home,245.74,Debit Card,2024-06-18,49,1,6,Jun,Summer,46-55,876.0500000000001,High
+1332,Home,112.1,Cash,2024-05-03,47,0,5,May,Spring,46-55,227.26,Medium
+1757,Electronics,74.6,Credit Card,2024-02-04,53,0,2,Feb,Winter,46-55,508.69,High
+1641,Home,116.46,Debit Card,2024-03-27,26,1,3,Mar,Spring,26-35,116.46,Low
+1473,Sports,75.43,Cash,2024-07-19,53,1,7,Jul,Summer,46-55,276.64,Medium
+1282,Clothing,161.47,Credit Card,2025-01-03,46,0,1,Jan,Winter,46-55,660.31,High
+1590,Home,58.7,Netbanking,2024-03-17,33,0,3,Mar,Spring,26-35,140.16,Low
+1071,Groceries,124.4,Credit Card,2024-02-28,45,0,2,Feb,Winter,36-45,406.54999999999995,High
+1262,Beauty,107.24,Netbanking,2025-03-06,38,1,3,Mar,Spring,36-45,415.67,High
+1702,Home,19.13,Credit Card,2025-05-14,64,1,5,May,Spring,56-65,68.8,Low
+1574,Clothing,72.54,Credit Card,2024-04-18,19,0,4,Apr,Spring,18-25,189.51,Medium
+1011,Sports,146.11,Credit Card,2024-10-04,63,0,10,Oct,Autumn,56-65,368.41,High
+1140,Groceries,140.75,UPI,2024-03-08,52,0,3,Mar,Spring,46-55,314.98,High
+1765,Electronics,49.96,UPI,2024-03-09,45,1,3,Mar,Spring,36-45,151.11,Low
+1554,Electronics,78.31,Credit Card,2024-06-13,53,1,6,Jun,Summer,46-55,281.58000000000004,Medium
+1016,Home,120.71,Credit Card,2025-05-03,48,1,5,May,Spring,46-55,120.71,Low
+1062,Clothing,43.24,Cash,2024-10-31,50,0,10,Oct,Autumn,46-55,177.86,Medium
+1252,Clothing,109.99,Debit Card,2024-12-30,40,0,12,Dec,Winter,36-45,282.99,Medium
+1464,Beauty,8.44,UPI,2025-01-13,58,0,1,Jan,Winter,56-65,110.69,Low
+1375,Electronics,70.42,Credit Card,2024-12-08,34,0,12,Dec,Winter,26-35,345.94,High
+1519,Groceries,107.73,Cash,2025-07-07,63,1,7,Jul,Summer,56-65,695.76,High
+1089,Clothing,186.3,Cash,2024-12-19,66,1,12,Dec,Winter,66+,651.62,High
+1719,Groceries,80.83,Netbanking,2025-02-19,18,1,2,Feb,Winter,18-25,918.44,High
+1795,Groceries,76.2,Cash,2024-04-18,59,1,4,Apr,Spring,56-65,374.13,High
+1629,Electronics,404.51,Credit Card,2025-07-16,40,0,7,Jul,Summer,36-45,743.11,High
+1174,Home,147.05,Credit Card,2025-05-11,65,1,5,May,Spring,56-65,486.29,High
+1075,Electronics,59.83,Cash,2024-12-06,44,1,12,Dec,Winter,36-45,227.29,Medium
+1612,Beauty,105.83,Debit Card,2025-01-17,42,1,1,Jan,Winter,36-45,307.26,High
+1662,Beauty,40.53,UPI,2025-06-16,49,0,6,Jun,Summer,46-55,622.22,High
+1399,Home,241.42,Cash,2024-10-26,36,0,10,Oct,Autumn,36-45,241.42,Medium
+1781,Home,57.36,Debit Card,2024-05-18,41,0,5,May,Spring,36-45,118.33,Low
+1070,Clothing,77.35,Debit Card,2024-12-24,20,1,12,Dec,Winter,18-25,405.85,High
+1179,Groceries,63.0,Debit Card,2025-05-13,29,0,5,May,Spring,26-35,275.07000000000005,Medium
+1123,Clothing,46.55,Credit Card,2025-01-19,52,0,1,Jan,Winter,46-55,46.55,Low
+1380,Clothing,143.16,Credit Card,2025-08-26,32,0,8,Aug,Summer,26-35,702.4399999999999,High
+1292,Home,29.0,Debit Card,2024-10-06,34,0,10,Oct,Autumn,26-35,97.95,Low
+1796,Electronics,105.45,Credit Card,2025-04-27,67,0,4,Apr,Spring,66+,271.34000000000003,Medium
+1194,Groceries,50.13,Credit Card,2024-04-20,49,0,4,Apr,Spring,46-55,572.02,High
+1227,Electronics,109.84,Credit Card,2024-05-18,24,0,5,May,Spring,18-25,326.06,High
+1430,Groceries,42.25,Credit Card,2025-03-10,36,0,3,Mar,Spring,36-45,314.26,High
+1435,Clothing,261.9,Credit Card,2025-05-23,24,1,5,May,Spring,18-25,261.9,Medium
+1786,Clothing,78.92,Cash,2024-09-29,22,0,9,Sep,Autumn,18-25,255.7,Medium
+1460,Groceries,226.62,Debit Card,2024-04-08,57,1,4,Apr,Spring,56-65,365.46000000000004,High
+1617,Sports,188.69,Debit Card,2024-04-13,38,0,4,Apr,Spring,36-45,850.11,High
+1020,Groceries,134.38,Cash,2024-08-01,65,0,8,Aug,Summer,56-65,295.3,Medium
+1063,Clothing,101.27,Netbanking,2024-06-13,65,1,6,Jun,Summer,56-65,145.32999999999998,Low
+1164,Electronics,59.98,Credit Card,2025-06-03,68,0,6,Jun,Summer,66+,208.16,Medium
+1026,Beauty,139.1,Debit Card,2024-10-10,64,0,10,Oct,Autumn,56-65,174.76,Medium
+1310,Home,20.6,Credit Card,2025-05-31,24,0,5,May,Spring,18-25,111.96000000000001,Low
+1284,Electronics,90.98,Debit Card,2025-09-04,54,1,9,Sep,Autumn,46-55,168.03,Medium
+1659,Beauty,45.53,UPI,2024-06-12,40,0,6,Jun,Summer,36-45,394.97999999999996,High
+1280,Beauty,109.05,Cash,2024-03-04,28,1,3,Mar,Spring,26-35,164.0,Medium
+1163,Sports,118.09,Cash,2024-03-31,27,0,3,Mar,Spring,26-35,496.65,High
+1223,Beauty,221.6,Debit Card,2024-04-26,38,0,4,Apr,Spring,36-45,560.12,High
+1783,Beauty,211.41,Cash,2024-09-23,58,0,9,Sep,Autumn,56-65,261.03,Medium
+1145,Electronics,55.66,Credit Card,2025-07-12,50,0,7,Jul,Summer,46-55,390.32,High
+1029,Electronics,172.41,Debit Card,2024-05-19,37,0,5,May,Spring,36-45,560.35,High
+1044,Groceries,77.55,Debit Card,2024-09-02,50,0,9,Sep,Autumn,46-55,522.38,High
+1786,Home,42.09,Credit Card,2025-01-29,57,0,1,Jan,Winter,56-65,255.7,Medium
+1470,Home,207.14,Credit Card,2025-05-01,52,1,5,May,Spring,46-55,400.03999999999996,High
+1033,Home,55.11,UPI,2025-04-20,51,0,4,Apr,Spring,46-55,55.11,Low
+1652,Home,47.14,Credit Card,2025-05-31,53,0,5,May,Spring,46-55,380.03,High
+1426,Groceries,109.81,Credit Card,2024-07-02,44,1,7,Jul,Summer,36-45,367.47,High
+1220,Electronics,87.54,Debit Card,2024-01-20,36,0,1,Jan,Winter,36-45,202.67000000000002,Medium
+1533,Clothing,9.27,Credit Card,2025-07-11,60,0,7,Jul,Summer,56-65,589.04,High
+1691,Home,104.7,Cash,2025-06-07,22,1,6,Jun,Summer,18-25,432.65,High
+1366,Groceries,109.14,Cash,2025-08-04,46,1,8,Aug,Summer,46-55,531.27,High
+1742,Electronics,69.94,UPI,2025-06-12,27,0,6,Jun,Summer,26-35,305.51,Medium
+1549,Home,192.53,Credit Card,2024-05-26,57,1,5,May,Spring,56-65,321.45,High
+1581,Groceries,152.86,Cash,2024-10-30,30,0,10,Oct,Autumn,26-35,681.0300000000001,High
+1115,Home,209.89,UPI,2025-09-11,46,0,9,Sep,Autumn,46-55,546.14,High
+1238,Electronics,28.46,Credit Card,2025-08-04,22,0,8,Aug,Summer,18-25,139.2,Low
+1334,Home,128.58,Credit Card,2024-08-15,29,1,8,Aug,Summer,26-35,187.76000000000002,Medium
+1440,Clothing,126.51,UPI,2024-04-11,30,0,4,Apr,Spring,26-35,366.29,High
+1147,Beauty,61.11,Credit Card,2025-08-09,39,0,8,Aug,Summer,36-45,313.52,High
+1008,Electronics,40.95,Debit Card,2025-02-20,57,0,2,Feb,Winter,56-65,70.26,Low
+1287,Groceries,159.06,Credit Card,2024-08-03,32,0,8,Aug,Summer,26-35,480.0,High
+1387,Electronics,79.79,Credit Card,2025-02-10,30,0,2,Feb,Winter,26-35,509.65000000000003,High
+1516,Home,224.85,Debit Card,2025-05-13,55,0,5,May,Spring,46-55,224.85,Medium
+1637,Clothing,30.07,Cash,2025-04-09,60,0,4,Apr,Spring,56-65,110.24000000000001,Low
+1586,Home,82.31,Credit Card,2024-03-22,62,0,3,Mar,Spring,56-65,216.37,Medium
+1676,Electronics,105.08,UPI,2025-08-26,69,0,8,Aug,Summer,66+,105.08,Low
+1277,Clothing,33.08,Debit Card,2024-12-30,18,0,12,Dec,Winter,18-25,470.06000000000006,High
+1299,Groceries,123.2,Netbanking,2024-06-11,28,0,6,Jun,Summer,26-35,123.2,Low
+1588,Clothing,125.26,Netbanking,2024-02-17,60,1,2,Feb,Winter,56-65,432.12,High
+1648,Beauty,136.69,UPI,2025-05-25,57,0,5,May,Spring,56-65,713.6,High
+1617,Groceries,104.31,UPI,2024-11-24,39,0,11,Nov,Autumn,36-45,850.11,High
+1606,Home,74.61,Cash,2024-04-25,52,0,4,Apr,Spring,46-55,491.37,High
+1134,Electronics,89.83,UPI,2024-12-02,68,0,12,Dec,Winter,66+,187.85,Medium
+1579,Home,34.88,Credit Card,2024-05-26,61,0,5,May,Spring,56-65,91.07000000000001,Low
+1146,Groceries,133.8,Credit Card,2025-07-28,23,0,7,Jul,Summer,18-25,477.19000000000005,High
+1489,Clothing,16.52,UPI,2024-11-18,45,0,11,Nov,Autumn,36-45,120.46000000000001,Low
+1477,Groceries,88.95,Debit Card,2025-03-18,48,0,3,Mar,Spring,46-55,338.08,High
+1383,Beauty,133.15,UPI,2025-05-08,22,0,5,May,Spring,18-25,392.65,High
+1440,Beauty,109.38,UPI,2024-04-23,65,0,4,Apr,Spring,56-65,366.29,High
+1188,Home,45.73,Credit Card,2025-04-24,61,0,4,Apr,Spring,56-65,307.28000000000003,High
+1414,Clothing,71.22,Credit Card,2024-01-22,34,0,1,Jan,Winter,26-35,228.67000000000002,Medium
+1338,Clothing,124.69,Debit Card,2024-12-14,55,0,12,Dec,Winter,46-55,163.19,Medium
+1606,Home,8.95,Credit Card,2025-07-19,26,0,7,Jul,Summer,26-35,491.37,High
+1180,Sports,188.26,Debit Card,2024-11-15,27,1,11,Nov,Autumn,26-35,478.55,High
+1287,Clothing,168.14,Debit Card,2024-05-05,37,0,5,May,Spring,36-45,480.0,High
+1186,Electronics,33.0,Credit Card,2024-10-03,31,0,10,Oct,Autumn,26-35,366.55,High
+1137,Groceries,71.27,UPI,2024-07-22,31,1,7,Jul,Summer,26-35,376.27,High
+1129,Home,40.93,Cash,2024-07-12,43,1,7,Jul,Summer,36-45,629.23,High
+1193,Home,53.43,Credit Card,2025-06-30,46,0,6,Jun,Summer,46-55,127.16999999999999,Low
+1315,Groceries,27.72,Credit Card,2024-10-12,66,0,10,Oct,Autumn,66+,99.35,Low
+1784,Clothing,101.86,UPI,2024-02-26,44,1,2,Feb,Winter,36-45,544.5,High
+1143,Beauty,121.64,UPI,2024-10-29,42,1,10,Oct,Autumn,36-45,394.76,High
+1015,Home,78.79,Credit Card,2024-06-11,33,0,6,Jun,Summer,26-35,375.79,High
+1301,Electronics,131.53,Credit Card,2024-01-19,53,0,1,Jan,Winter,46-55,323.9,High
+1422,Groceries,120.05,UPI,2025-01-04,51,0,1,Jan,Winter,46-55,297.11,Medium
+1244,Groceries,217.31,Cash,2024-09-20,33,0,9,Sep,Autumn,26-35,550.5,High
+1106,Clothing,156.18,Credit Card,2024-04-22,50,0,4,Apr,Spring,46-55,288.4,Medium
+1087,Groceries,73.69,Debit Card,2025-05-02,20,0,5,May,Spring,18-25,86.47999999999999,Low
+1128,Clothing,176.78,Debit Card,2024-11-22,40,0,11,Nov,Autumn,36-45,581.66,High
+1340,Home,156.17,UPI,2025-06-25,28,1,6,Jun,Summer,26-35,229.51999999999998,Medium
+1003,Beauty,233.2,Credit Card,2025-08-01,65,0,8,Aug,Summer,56-65,260.83,Medium
+1326,Electronics,32.73,Debit Card,2024-03-05,35,0,3,Mar,Spring,26-35,580.88,High
+1409,Home,35.45,Credit Card,2024-10-18,64,1,10,Oct,Autumn,56-65,535.0699999999999,High
+1305,Beauty,25.02,Netbanking,2024-01-25,58,1,1,Jan,Winter,56-65,548.36,High
+1606,Sports,28.7,UPI,2025-07-02,61,0,7,Jul,Summer,56-65,491.37,High
+1720,Home,99.43,Cash,2024-01-01,46,0,1,Jan,Winter,46-55,227.14,Medium
+1224,Home,191.87,Cash,2025-07-02,67,0,7,Jul,Summer,66+,499.92,High
+1347,Groceries,67.56,Debit Card,2024-05-20,22,0,5,May,Spring,18-25,264.34,Medium
+1320,Sports,12.03,UPI,2024-07-06,41,0,7,Jul,Summer,36-45,378.39,High
+1558,Beauty,11.64,Credit Card,2024-05-07,46,0,5,May,Spring,46-55,167.91,Medium
+1180,Electronics,167.8,UPI,2024-07-19,46,0,7,Jul,Summer,46-55,478.55,High
+1617,Home,20.64,Credit Card,2024-05-06,43,0,5,May,Spring,36-45,850.11,High
+1710,Home,32.37,Credit Card,2024-09-13,57,0,9,Sep,Autumn,56-65,227.65,Medium
+1385,Groceries,170.37,Debit Card,2025-06-30,20,0,6,Jun,Summer,18-25,301.19,Medium
+1617,Groceries,57.51,UPI,2024-07-12,19,0,7,Jul,Summer,18-25,850.11,High
+1791,Groceries,105.55,UPI,2024-04-13,42,0,4,Apr,Spring,36-45,497.55,High
+1771,Sports,63.57,Debit Card,2025-06-18,36,0,6,Jun,Summer,36-45,502.9,High
+1107,Electronics,138.33,Debit Card,2024-09-21,57,1,9,Sep,Autumn,56-65,324.37,High
+1530,Clothing,54.69,UPI,2025-01-18,19,0,1,Jan,Winter,18-25,102.5,Low
+1409,Home,210.13,Credit Card,2024-09-16,36,0,9,Sep,Autumn,36-45,535.0699999999999,High
+1295,Clothing,60.12,UPI,2025-02-17,18,1,2,Feb,Winter,18-25,193.20000000000002,Medium
+1170,Electronics,2.29,Cash,2024-12-23,44,0,12,Dec,Winter,36-45,691.4,High
+1330,Electronics,77.38,Debit Card,2024-03-15,62,0,3,Mar,Spring,56-65,460.37,High
+1492,Groceries,155.79,Credit Card,2024-12-20,69,0,12,Dec,Winter,66+,260.03000000000003,Medium
+1194,Beauty,188.19,Debit Card,2025-08-06,66,0,8,Aug,Summer,66+,572.02,High
+1011,Home,87.45,Credit Card,2024-07-06,52,1,7,Jul,Summer,46-55,368.41,High
+1194,Home,47.89,Credit Card,2024-10-16,58,0,10,Oct,Autumn,56-65,572.02,High
+1489,Clothing,31.49,Credit Card,2024-02-14,22,0,2,Feb,Winter,18-25,120.46000000000001,Low
+1794,Groceries,41.98,Credit Card,2025-07-26,55,0,7,Jul,Summer,46-55,235.07,Medium
+1181,Groceries,205.6,Cash,2024-03-23,21,0,3,Mar,Spring,18-25,321.97,High
+1655,Groceries,146.69,UPI,2024-05-02,34,0,5,May,Spring,26-35,267.87,Medium
+1315,Clothing,41.58,Credit Card,2024-12-23,38,0,12,Dec,Winter,36-45,99.35,Low
+1693,Electronics,131.28,Debit Card,2025-06-11,65,0,6,Jun,Summer,56-65,544.4,High
+1029,Electronics,151.29,Debit Card,2024-03-06,48,1,3,Mar,Spring,46-55,560.35,High
+1595,Groceries,177.98,Debit Card,2025-01-09,65,0,1,Jan,Winter,56-65,177.98,Medium
+1677,Beauty,115.19,UPI,2024-06-10,39,0,6,Jun,Summer,36-45,152.05,Low
+1795,Beauty,92.36,Debit Card,2025-01-14,28,0,1,Jan,Winter,26-35,374.13,High
+1792,Home,113.48,UPI,2024-12-23,51,0,12,Dec,Winter,46-55,113.48,Low
+1095,Groceries,90.01,Debit Card,2024-07-06,66,0,7,Jul,Summer,66+,228.48000000000002,Medium
+1380,Sports,101.33,Cash,2024-11-17,32,0,11,Nov,Autumn,26-35,702.4399999999999,High
+1777,Clothing,118.38,Debit Card,2025-03-25,67,0,3,Mar,Spring,66+,277.46999999999997,Medium
+1443,Home,53.69,UPI,2025-04-18,27,0,4,Apr,Spring,26-35,261.87,Medium
+1297,Sports,114.47,UPI,2024-01-13,55,0,1,Jan,Winter,46-55,507.03999999999996,High
+1736,Clothing,71.46,Cash,2024-07-02,49,1,7,Jul,Summer,46-55,71.46,Low
+1360,Beauty,36.32,UPI,2024-04-20,65,0,4,Apr,Spring,56-65,124.63999999999999,Low
+1373,Sports,110.77,Credit Card,2025-05-22,48,0,5,May,Spring,46-55,163.78,Medium
+1553,Groceries,53.58,UPI,2024-10-16,54,0,10,Oct,Autumn,46-55,473.76,High
+1302,Beauty,59.82,Credit Card,2024-10-21,61,1,10,Oct,Autumn,56-65,294.13,Medium
+1420,Groceries,137.24,Credit Card,2025-03-26,45,0,3,Mar,Spring,36-45,394.83000000000004,High
+1245,Groceries,93.89,Credit Card,2024-08-02,48,0,8,Aug,Summer,46-55,353.18,High
+1719,Clothing,173.33,Netbanking,2025-09-23,23,1,9,Sep,Autumn,18-25,918.44,High
+1236,Electronics,192.94,UPI,2025-07-20,31,1,7,Jul,Summer,26-35,753.09,High
+1533,Clothing,174.51,UPI,2024-01-27,40,1,1,Jan,Winter,36-45,589.04,High
+1184,Groceries,103.52,UPI,2025-09-21,33,0,9,Sep,Autumn,26-35,239.48,Medium
+1467,Electronics,77.86,Debit Card,2024-08-18,42,0,8,Aug,Summer,36-45,161.19,Medium
+1753,Electronics,180.08,UPI,2025-07-18,56,0,7,Jul,Summer,56-65,274.75,Medium
+1362,Electronics,73.89,Netbanking,2024-11-16,19,1,11,Nov,Autumn,18-25,258.82,Medium
+1282,Groceries,55.03,Debit Card,2024-08-20,55,0,8,Aug,Summer,46-55,660.31,High
+1552,Sports,3.02,Credit Card,2025-03-12,58,0,3,Mar,Spring,56-65,115.03999999999999,Low
+1335,Sports,80.75,Cash,2025-06-16,56,0,6,Jun,Summer,56-65,80.75,Low
+1161,Home,25.78,Netbanking,2025-02-06,51,1,2,Feb,Winter,46-55,146.7,Low
+1159,Beauty,81.34,UPI,2024-02-22,68,0,2,Feb,Winter,66+,81.34,Low
+1473,Groceries,34.59,UPI,2024-11-08,57,0,11,Nov,Autumn,56-65,276.64,Medium
+1600,Home,232.9,UPI,2024-10-07,60,0,10,Oct,Autumn,56-65,860.02,High
+1321,Groceries,21.53,UPI,2024-01-31,42,0,1,Jan,Winter,36-45,21.53,Low
+1011,Electronics,20.58,UPI,2024-12-02,53,0,12,Dec,Winter,46-55,368.41,High
+1423,Sports,14.73,Cash,2024-07-01,33,0,7,Jul,Summer,26-35,534.35,High
+1072,Clothing,52.32,Credit Card,2024-01-23,35,0,1,Jan,Winter,26-35,431.39,High
+1587,Home,40.07,Cash,2025-06-27,30,0,6,Jun,Summer,26-35,216.39,Medium
+1200,Groceries,170.01,Debit Card,2025-03-21,54,0,3,Mar,Spring,46-55,445.19,High
+1521,Clothing,122.45,UPI,2024-03-14,44,0,3,Mar,Spring,36-45,197.19,Medium
+1504,Clothing,14.62,Debit Card,2024-01-10,51,0,1,Jan,Winter,46-55,14.62,Low
+1737,Groceries,164.12,Credit Card,2025-04-28,28,0,4,Apr,Spring,26-35,468.06000000000006,High
+1687,Electronics,51.67,Credit Card,2025-03-31,18,0,3,Mar,Spring,18-25,207.73000000000002,Medium
+1787,Groceries,71.82,Cash,2025-07-19,30,0,7,Jul,Summer,26-35,478.60999999999996,High
+1038,Home,9.84,Debit Card,2025-07-17,47,0,7,Jul,Summer,46-55,149.38,Low
+1059,Groceries,152.76,Credit Card,2024-06-08,22,0,6,Jun,Summer,18-25,186.45999999999998,Medium
+1577,Groceries,38.3,Credit Card,2024-01-14,35,1,1,Jan,Winter,26-35,160.76999999999998,Medium
+1320,Home,261.94,Debit Card,2024-06-26,31,0,6,Jun,Summer,26-35,378.39,High
+1434,Groceries,47.19,Credit Card,2025-02-15,30,1,2,Feb,Winter,26-35,219.18,Medium
+1635,Groceries,160.15,Credit Card,2024-02-22,49,0,2,Feb,Winter,46-55,160.15,Medium
+1675,Groceries,33.65,Debit Card,2025-02-11,24,0,2,Feb,Winter,18-25,123.88,Low
+1407,Groceries,48.98,Debit Card,2024-01-22,25,1,1,Jan,Winter,18-25,106.25999999999999,Low
+1385,Beauty,56.48,Debit Card,2024-01-30,67,0,1,Jan,Winter,66+,301.19,Medium
+1670,Clothing,54.64,Credit Card,2024-09-16,24,0,9,Sep,Autumn,18-25,54.64,Low
+1568,Home,38.41,UPI,2024-07-23,69,0,7,Jul,Summer,66+,267.86,Medium
+1077,Sports,27.58,Debit Card,2024-02-28,66,0,2,Feb,Winter,66+,99.28,Low
+1284,Electronics,58.02,Credit Card,2025-04-10,60,1,4,Apr,Spring,56-65,168.03,Medium
+1523,Electronics,55.69,Credit Card,2025-09-22,68,0,9,Sep,Autumn,66+,98.41999999999999,Low
+1612,Clothing,40.83,Credit Card,2024-10-16,44,1,10,Oct,Autumn,36-45,307.26,High
+1155,Sports,58.06,Cash,2024-12-19,50,1,12,Dec,Winter,46-55,184.32,Medium
+1339,Home,26.11,Cash,2024-03-15,46,0,3,Mar,Spring,46-55,200.86,Medium
+1124,Clothing,14.7,Debit Card,2025-07-14,25,0,7,Jul,Summer,18-25,197.78,Medium
+1279,Sports,137.19,UPI,2025-08-13,50,1,8,Aug,Summer,46-55,137.19,Low
+1621,Sports,123.91,Credit Card,2025-03-16,58,0,3,Mar,Spring,56-65,183.28,Medium
+1657,Home,46.65,UPI,2024-08-28,36,1,8,Aug,Summer,36-45,285.56,Medium
+1727,Clothing,97.75,Credit Card,2024-06-02,38,0,6,Jun,Summer,36-45,323.34000000000003,High
+1673,Beauty,20.12,Cash,2024-04-05,58,1,4,Apr,Spring,56-65,218.45999999999998,Medium
+1127,Groceries,30.06,Credit Card,2024-10-20,38,0,10,Oct,Autumn,36-45,391.81,High
+1313,Groceries,70.12,UPI,2024-07-27,42,0,7,Jul,Summer,36-45,162.95,Medium
+1331,Beauty,148.95,Debit Card,2024-12-08,59,0,12,Dec,Winter,56-65,148.95,Low
+1149,Groceries,324.68,Credit Card,2024-03-28,40,1,3,Mar,Spring,36-45,476.88,High
+1453,Clothing,95.29,Cash,2025-01-24,28,0,1,Jan,Winter,26-35,132.59,Low
+1035,Groceries,99.38,Credit Card,2024-11-20,50,0,11,Nov,Autumn,46-55,99.38,Low
+1684,Clothing,85.92,UPI,2024-06-05,37,0,6,Jun,Summer,36-45,213.26,Medium
+1419,Groceries,51.45,Cash,2025-07-30,42,1,7,Jul,Summer,36-45,169.51,Medium
+1021,Groceries,178.07,Credit Card,2025-09-10,43,0,9,Sep,Autumn,36-45,698.42,High
+1205,Electronics,16.95,Debit Card,2024-05-16,57,1,5,May,Spring,56-65,361.02,High
+1638,Home,71.02,Credit Card,2025-03-03,69,0,3,Mar,Spring,66+,261.84999999999997,Medium
+1355,Clothing,131.92,Cash,2025-03-27,29,0,3,Mar,Spring,26-35,131.92,Low
+1439,Clothing,88.59,Credit Card,2025-09-03,49,0,9,Sep,Autumn,46-55,296.36,Medium
+1728,Groceries,24.71,Debit Card,2024-05-20,50,0,5,May,Spring,46-55,24.71,Low
+1095,Clothing,18.96,Netbanking,2024-03-23,27,1,3,Mar,Spring,26-35,228.48000000000002,Medium
+1163,Groceries,71.04,Credit Card,2024-06-25,21,0,6,Jun,Summer,18-25,496.65,High
+1147,Electronics,15.04,Netbanking,2024-07-16,32,0,7,Jul,Summer,26-35,313.52,High
+1529,Groceries,237.4,Cash,2025-09-15,68,1,9,Sep,Autumn,66+,885.73,High
+1293,Groceries,83.3,Credit Card,2025-07-21,23,0,7,Jul,Summer,18-25,197.01999999999998,Medium
+1194,Groceries,125.98,Debit Card,2025-02-24,44,0,2,Feb,Winter,36-45,572.02,High
+1662,Home,161.56,Cash,2025-02-04,22,1,2,Feb,Winter,18-25,622.22,High
+1479,Sports,80.11,Debit Card,2025-04-15,22,0,4,Apr,Spring,18-25,147.32999999999998,Low
+1122,Clothing,116.84,Credit Card,2024-08-05,35,0,8,Aug,Summer,26-35,414.96,High
+1698,Home,77.5,UPI,2024-06-23,52,0,6,Jun,Summer,46-55,178.41,Medium
+1451,Electronics,85.28,Cash,2024-01-23,39,0,1,Jan,Winter,36-45,299.9,Medium
+1660,Sports,457.8,Debit Card,2024-08-22,51,0,8,Aug,Summer,46-55,684.1,High
+1103,Clothing,146.6,Credit Card,2024-01-13,21,1,1,Jan,Winter,18-25,331.53,High
+1754,Groceries,386.53,UPI,2024-04-10,35,0,4,Apr,Spring,26-35,488.89,High
+1461,Groceries,82.81,Netbanking,2025-06-19,58,0,6,Jun,Summer,56-65,82.81,Low
+1742,Clothing,235.57,Credit Card,2025-06-06,68,1,6,Jun,Summer,66+,305.51,Medium
+1395,Home,17.05,UPI,2025-08-28,39,0,8,Aug,Summer,36-45,182.73000000000002,Medium
+1336,Electronics,50.41,Cash,2025-06-16,64,0,6,Jun,Summer,56-65,145.88,Low
+1598,Beauty,72.87,UPI,2024-10-19,50,1,10,Oct,Autumn,46-55,436.03000000000003,High
+1141,Sports,8.18,Cash,2024-04-10,60,0,4,Apr,Spring,56-65,8.18,Low
+1316,Clothing,52.02,Credit Card,2025-05-16,31,0,5,May,Spring,26-35,411.81,High
+1710,Clothing,195.28,Cash,2024-10-30,48,1,10,Oct,Autumn,46-55,227.65,Medium
+1557,Groceries,142.54,Cash,2025-06-23,27,1,6,Jun,Summer,26-35,186.64,Medium
+1799,Clothing,31.13,Netbanking,2025-07-06,68,0,7,Jul,Summer,66+,300.33,Medium
+1526,Beauty,133.69,Credit Card,2024-12-20,41,1,12,Dec,Winter,36-45,261.12,Medium
+1555,Groceries,146.58,Debit Card,2024-10-29,38,0,10,Oct,Autumn,36-45,643.73,High
+1400,Clothing,121.89,UPI,2025-05-10,65,1,5,May,Spring,56-65,445.04,High
+1680,Beauty,115.23,Credit Card,2024-08-14,25,0,8,Aug,Summer,18-25,261.28000000000003,Medium
+1309,Home,67.3,Debit Card,2024-08-23,49,0,8,Aug,Summer,46-55,197.79,Medium
+1494,Beauty,172.23,UPI,2025-03-30,48,1,3,Mar,Spring,46-55,384.05,High
+1555,Beauty,159.84,Debit Card,2024-01-13,51,0,1,Jan,Winter,46-55,643.73,High
+1609,Electronics,223.5,Cash,2024-07-28,40,0,7,Jul,Summer,36-45,624.48,High
+1772,Electronics,178.86,UPI,2025-01-31,42,1,1,Jan,Winter,36-45,178.86,Medium
+1108,Sports,29.18,Credit Card,2024-04-09,24,1,4,Apr,Spring,18-25,141.06,Low
+1794,Beauty,68.32,Netbanking,2024-01-31,36,0,1,Jan,Winter,36-45,235.07,Medium
+1371,Electronics,1.87,Cash,2025-06-11,24,0,6,Jun,Summer,18-25,66.98,Low
+1615,Beauty,32.85,Debit Card,2024-11-24,64,0,11,Nov,Autumn,56-65,97.91,Low
+1767,Home,41.7,Debit Card,2024-06-14,25,0,6,Jun,Summer,18-25,319.57,High
+1205,Clothing,55.09,Netbanking,2025-04-03,31,0,4,Apr,Spring,26-35,361.02,High
+1042,Beauty,205.94,Credit Card,2024-04-09,18,0,4,Apr,Spring,18-25,287.33,Medium
+1244,Clothing,129.61,Credit Card,2025-09-12,30,1,9,Sep,Autumn,26-35,550.5,High
+1286,Sports,167.12,Credit Card,2024-06-21,20,0,6,Jun,Summer,18-25,555.04,High
+1354,Clothing,150.91,Credit Card,2024-06-10,45,0,6,Jun,Summer,36-45,633.5600000000001,High
+1784,Groceries,57.93,Debit Card,2024-09-19,55,0,9,Sep,Autumn,46-55,544.5,High
+1475,Clothing,172.0,Netbanking,2024-09-30,68,1,9,Sep,Autumn,66+,172.0,Medium
+1082,Home,53.3,UPI,2024-01-03,32,0,1,Jan,Winter,26-35,437.88,High
+1109,Groceries,229.96,Credit Card,2024-01-28,53,0,1,Jan,Winter,46-55,297.19,Medium
+1189,Clothing,49.57,Debit Card,2024-11-21,20,0,11,Nov,Autumn,18-25,690.53,High
+1799,Home,142.96,Cash,2024-05-28,21,0,5,May,Spring,18-25,300.33,Medium
+1250,Home,101.86,Credit Card,2025-06-23,22,0,6,Jun,Summer,18-25,420.67,High
+1723,Electronics,15.07,UPI,2025-05-02,67,1,5,May,Spring,66+,285.23,Medium
+1290,Beauty,52.44,UPI,2025-03-13,43,1,3,Mar,Spring,36-45,158.12,Low
+1644,Clothing,82.6,UPI,2024-03-05,42,0,3,Mar,Spring,36-45,82.6,Low
+1200,Groceries,42.98,Debit Card,2024-12-21,27,0,12,Dec,Winter,26-35,445.19,High
+1796,Home,64.49,Debit Card,2025-06-16,25,1,6,Jun,Summer,18-25,271.34000000000003,Medium
+1325,Home,176.09,Credit Card,2024-09-08,29,1,9,Sep,Autumn,26-35,247.53,Medium
+1510,Electronics,53.92,Debit Card,2024-08-22,20,0,8,Aug,Summer,18-25,257.75,Medium
+1408,Home,16.49,Debit Card,2024-08-14,44,0,8,Aug,Summer,36-45,16.49,Low
+1606,Home,7.05,UPI,2025-06-08,67,0,6,Jun,Summer,66+,491.37,High
+1789,Groceries,78.12,UPI,2024-11-08,40,0,11,Nov,Autumn,36-45,188.96,Medium
+1507,Beauty,79.06,Netbanking,2024-02-18,57,1,2,Feb,Winter,56-65,470.81,High
+1730,Home,342.24,UPI,2024-04-27,50,1,4,Apr,Spring,46-55,372.43,High
+1600,Electronics,94.68,Credit Card,2024-02-23,31,1,2,Feb,Winter,26-35,860.02,High
+1071,Clothing,83.35,Cash,2025-07-18,40,0,7,Jul,Summer,36-45,406.54999999999995,High
+1246,Electronics,58.27,Credit Card,2024-02-13,48,0,2,Feb,Winter,46-55,341.69,High
+1640,Electronics,80.51,Credit Card,2024-02-22,30,1,2,Feb,Winter,26-35,279.43,Medium
+1723,Home,234.6,Debit Card,2025-08-08,29,1,8,Aug,Summer,26-35,285.23,Medium
+1607,Clothing,234.2,Cash,2025-07-11,52,0,7,Jul,Summer,46-55,370.13,High
+1586,Clothing,106.39,Cash,2025-06-08,35,1,6,Jun,Summer,26-35,216.37,Medium
+1565,Electronics,26.96,Credit Card,2024-04-11,38,1,4,Apr,Spring,36-45,166.44,Medium
+1343,Electronics,88.42,Credit Card,2025-02-01,62,0,2,Feb,Winter,56-65,406.73,High
+1053,Electronics,19.5,Credit Card,2024-05-17,64,0,5,May,Spring,56-65,298.56,Medium
+1729,Electronics,152.97,Credit Card,2025-01-21,59,0,1,Jan,Winter,56-65,259.09000000000003,Medium
+1527,Home,59.19,Credit Card,2024-04-20,18,0,4,Apr,Spring,18-25,303.79,Medium
+1610,Home,10.67,Cash,2025-09-05,55,0,9,Sep,Autumn,46-55,572.8,High
+1531,Electronics,43.77,UPI,2024-01-17,58,1,1,Jan,Winter,56-65,198.79000000000002,Medium
+1192,Clothing,189.35,Cash,2025-06-19,64,0,6,Jun,Summer,56-65,423.15,High
+1057,Clothing,91.46,Credit Card,2025-06-24,26,0,6,Jun,Summer,26-35,583.9399999999999,High
+1436,Electronics,134.45,Netbanking,2024-06-19,40,0,6,Jun,Summer,36-45,134.45,Low
+1110,Home,179.06,Credit Card,2025-02-12,31,1,2,Feb,Winter,26-35,554.99,High
+1128,Groceries,129.09,UPI,2025-01-12,28,0,1,Jan,Winter,26-35,581.66,High
+1705,Clothing,131.88,UPI,2024-07-06,24,0,7,Jul,Summer,18-25,131.88,Low
+1325,Electronics,71.44,UPI,2024-08-17,48,1,8,Aug,Summer,46-55,247.53,Medium
+1007,Beauty,84.86,Credit Card,2024-04-28,41,0,4,Apr,Spring,36-45,350.06,High
+1028,Clothing,86.73,Cash,2024-06-04,43,0,6,Jun,Summer,36-45,144.41,Low
+1111,Clothing,22.78,Credit Card,2025-04-09,47,0,4,Apr,Spring,46-55,453.52,High
+1672,Beauty,86.06,Credit Card,2024-04-13,51,0,4,Apr,Spring,46-55,145.49,Low
+1130,Beauty,45.07,Credit Card,2025-08-26,63,0,8,Aug,Summer,56-65,45.07,Low
+1187,Home,76.25,UPI,2025-05-16,55,0,5,May,Spring,46-55,144.1,Low
+1674,Home,146.53,UPI,2024-06-23,22,0,6,Jun,Summer,18-25,389.99,High
+1708,Clothing,39.2,Credit Card,2025-02-24,22,1,2,Feb,Winter,18-25,255.94,Medium
+1474,Electronics,99.45,Debit Card,2024-05-13,36,0,5,May,Spring,36-45,99.45,Low
+1363,Groceries,116.99,Netbanking,2025-01-25,68,0,1,Jan,Winter,66+,545.8,High
+1203,Electronics,123.95,Debit Card,2025-05-15,55,0,5,May,Spring,46-55,123.95,Low
+1211,Home,57.74,Debit Card,2024-02-02,45,0,2,Feb,Winter,36-45,223.81,Medium
+1620,Sports,119.6,Debit Card,2024-02-24,43,0,2,Feb,Winter,36-45,411.18,High
+1275,Sports,207.95,UPI,2025-06-02,59,0,6,Jun,Summer,56-65,207.95,Medium
+1072,Clothing,153.68,Debit Card,2024-01-12,40,1,1,Jan,Winter,36-45,431.39,High
+1678,Groceries,91.21,UPI,2025-06-11,63,0,6,Jun,Summer,56-65,106.44999999999999,Low
+1771,Home,148.28,Debit Card,2025-07-08,66,0,7,Jul,Summer,66+,502.9,High
+1242,Beauty,8.24,Credit Card,2025-01-07,47,0,1,Jan,Winter,46-55,8.24,Low
+1786,Clothing,134.69,Credit Card,2025-04-28,20,1,4,Apr,Spring,18-25,255.7,Medium
+1101,Electronics,10.48,Credit Card,2024-08-15,45,0,8,Aug,Summer,36-45,10.48,Low
+1684,Electronics,22.6,Debit Card,2025-09-14,50,0,9,Sep,Autumn,46-55,213.26,Medium
+1170,Clothing,105.56,Credit Card,2024-11-02,59,0,11,Nov,Autumn,56-65,691.4,High
+1652,Clothing,65.64,UPI,2025-04-01,20,1,4,Apr,Spring,18-25,380.03,High
+1187,Groceries,47.49,Debit Card,2024-06-08,22,0,6,Jun,Summer,18-25,144.1,Low
+1440,Groceries,83.6,UPI,2024-11-26,36,1,11,Nov,Autumn,36-45,366.29,High
+1085,Clothing,37.14,Netbanking,2024-08-12,59,0,8,Aug,Summer,56-65,37.14,Low
+1051,Electronics,120.56,Netbanking,2025-03-31,18,0,3,Mar,Spring,18-25,387.33,High
+1110,Beauty,6.73,Debit Card,2024-02-14,55,0,2,Feb,Winter,46-55,554.99,High
+1042,Sports,23.49,Credit Card,2024-08-01,26,0,8,Aug,Summer,26-35,287.33,Medium
+1199,Beauty,221.59,UPI,2025-09-07,63,1,9,Sep,Autumn,56-65,268.56,Medium
+1751,Electronics,133.59,UPI,2024-07-13,59,0,7,Jul,Summer,56-65,286.19,Medium
+1626,Electronics,115.64,Cash,2025-05-03,51,0,5,May,Spring,46-55,123.19,Low
+1025,Groceries,165.06,Cash,2024-06-05,54,0,6,Jun,Summer,46-55,253.07999999999998,Medium
+1298,Beauty,59.72,Credit Card,2025-09-01,50,0,9,Sep,Autumn,46-55,112.52,Low
+1076,Electronics,164.82,Cash,2024-08-13,42,0,8,Aug,Summer,36-45,164.82,Medium
+1136,Electronics,53.11,Credit Card,2025-02-15,59,0,2,Feb,Winter,56-65,496.61,High
+1019,Groceries,105.16,Credit Card,2024-07-23,46,0,7,Jul,Summer,46-55,105.16,Low
+1439,Electronics,33.05,Debit Card,2024-03-19,42,1,3,Mar,Spring,36-45,296.36,Medium
+1210,Home,214.57,Debit Card,2024-05-03,26,1,5,May,Spring,26-35,693.2,High
+1751,Groceries,63.12,Credit Card,2025-04-15,20,0,4,Apr,Spring,18-25,286.19,Medium
+1550,Clothing,45.33,UPI,2024-08-05,32,0,8,Aug,Summer,26-35,281.22,Medium
+1434,Electronics,126.08,UPI,2025-05-30,21,0,5,May,Spring,18-25,219.18,Medium
+1779,Groceries,54.96,Cash,2025-08-24,62,0,8,Aug,Summer,56-65,54.96,Low
+1206,Groceries,45.65,Debit Card,2024-04-13,55,0,4,Apr,Spring,46-55,256.23,Medium
+1438,Sports,18.2,Netbanking,2025-01-27,37,0,1,Jan,Winter,36-45,1020.01,High
+1778,Clothing,115.11,Credit Card,2025-09-22,66,1,9,Sep,Autumn,66+,204.62,Medium
+1665,Electronics,105.82,Cash,2025-08-30,40,0,8,Aug,Summer,36-45,180.51999999999998,Medium
+1041,Groceries,48.75,Credit Card,2025-03-09,54,0,3,Mar,Spring,46-55,182.8,Medium
+1410,Home,29.33,Debit Card,2024-11-26,64,0,11,Nov,Autumn,56-65,176.62,Medium
+1609,Groceries,192.99,Cash,2025-06-23,54,0,6,Jun,Summer,46-55,624.48,High
+1426,Clothing,93.08,Credit Card,2024-10-04,62,0,10,Oct,Autumn,56-65,367.47,High
+1274,Clothing,209.98,Credit Card,2024-08-20,50,0,8,Aug,Summer,46-55,241.51999999999998,Medium
+1447,Electronics,278.99,Debit Card,2025-06-12,50,1,6,Jun,Summer,46-55,539.03,High
+1741,Home,122.67,Debit Card,2025-07-24,24,0,7,Jul,Summer,18-25,182.99,Medium
+1368,Home,43.97,Cash,2024-03-30,39,0,3,Mar,Spring,36-45,313.46,High
+1219,Home,53.79,Credit Card,2025-05-06,22,0,5,May,Spring,18-25,112.17,Low
+1576,Groceries,33.99,Debit Card,2024-07-17,63,0,7,Jul,Summer,56-65,33.99,Low
+1231,Beauty,218.91,Credit Card,2024-12-27,32,0,12,Dec,Winter,26-35,374.02,High
+1327,Electronics,68.45,Credit Card,2025-03-16,38,1,3,Mar,Spring,36-45,339.04,High
+1442,Electronics,224.51,Debit Card,2024-01-26,42,1,1,Jan,Winter,36-45,365.87,High
+1051,Electronics,150.78,Cash,2024-01-25,34,1,1,Jan,Winter,26-35,387.33,High
+1375,Electronics,120.71,Credit Card,2025-01-28,67,0,1,Jan,Winter,66+,345.94,High
+1262,Groceries,308.43,Credit Card,2025-05-21,24,0,5,May,Spring,18-25,415.67,High
+1266,Groceries,49.59,Debit Card,2024-10-27,67,0,10,Oct,Autumn,66+,156.34,Low
+1358,Groceries,42.24,Credit Card,2024-12-04,36,0,12,Dec,Winter,36-45,42.24,Low
+1316,Clothing,100.03,Debit Card,2024-09-23,69,1,9,Sep,Autumn,66+,411.81,High
+1323,Clothing,166.38,Debit Card,2025-04-05,24,0,4,Apr,Spring,18-25,217.57999999999998,Medium
+1665,Home,9.2,Credit Card,2025-03-31,57,0,3,Mar,Spring,56-65,180.51999999999998,Medium
+1651,Electronics,149.07,Credit Card,2024-12-25,62,0,12,Dec,Winter,56-65,181.59,Medium
+1562,Groceries,30.97,UPI,2024-03-08,67,0,3,Mar,Spring,66+,107.78999999999999,Low
+1628,Sports,4.69,Cash,2025-02-15,41,0,2,Feb,Winter,36-45,98.28999999999999,Low
+1420,Home,145.05,Cash,2025-05-05,28,0,5,May,Spring,26-35,394.83000000000004,High
+1045,Groceries,296.3,Debit Card,2024-02-18,58,0,2,Feb,Winter,56-65,296.3,Medium
+1599,Home,53.43,Cash,2025-07-17,18,1,7,Jul,Summer,18-25,118.96000000000001,Low
+1719,Electronics,126.38,UPI,2024-04-11,49,1,4,Apr,Spring,46-55,918.44,High
+1268,Groceries,202.66,Cash,2024-08-03,57,0,8,Aug,Summer,56-65,347.99,High
+1600,Clothing,168.42,Credit Card,2025-03-13,61,0,3,Mar,Spring,56-65,860.02,High
+1380,Electronics,131.73,Debit Card,2025-07-22,19,0,7,Jul,Summer,18-25,702.4399999999999,High
+1117,Groceries,209.28,Debit Card,2025-07-12,32,0,7,Jul,Summer,26-35,394.91999999999996,High
+1565,Beauty,85.58,Debit Card,2024-06-07,38,0,6,Jun,Summer,36-45,166.44,Medium
+1115,Clothing,109.45,Debit Card,2025-05-03,41,0,5,May,Spring,36-45,546.14,High
+1629,Home,17.72,UPI,2024-08-29,67,0,8,Aug,Summer,66+,743.11,High
+1074,Beauty,11.44,Credit Card,2025-08-18,64,0,8,Aug,Summer,56-65,226.52999999999997,Medium
+1479,Groceries,12.1,Credit Card,2024-12-26,69,0,12,Dec,Winter,66+,147.32999999999998,Low
+1304,Clothing,14.37,Debit Card,2025-04-03,69,1,4,Apr,Spring,66+,81.24000000000001,Low
+1006,Beauty,485.26,Credit Card,2024-09-04,26,1,9,Sep,Autumn,26-35,519.02,High
+1365,Electronics,70.6,Credit Card,2025-07-19,52,0,7,Jul,Summer,46-55,214.52,Medium
+1633,Groceries,116.93,Debit Card,2025-02-25,37,1,2,Feb,Winter,36-45,356.13,High
+1522,Electronics,121.66,Debit Card,2024-01-15,36,0,1,Jan,Winter,36-45,388.51,High
+1347,Groceries,72.97,Netbanking,2025-07-26,35,1,7,Jul,Summer,26-35,264.34,Medium
+1437,Clothing,130.8,Credit Card,2024-05-01,37,1,5,May,Spring,36-45,351.83000000000004,High
+1214,Home,90.95,Credit Card,2024-10-03,47,0,10,Oct,Autumn,46-55,436.37,High
+1428,Clothing,43.2,Credit Card,2025-07-11,57,0,7,Jul,Summer,56-65,740.72,High
+1790,Electronics,125.02,Debit Card,2025-03-28,18,0,3,Mar,Spring,18-25,520.51,High
+1497,Groceries,71.52,Credit Card,2025-01-24,41,0,1,Jan,Winter,36-45,488.90999999999997,High
+1539,Beauty,129.38,Cash,2024-10-20,41,0,10,Oct,Autumn,36-45,329.13,High
+1746,Sports,34.78,Credit Card,2025-07-27,64,0,7,Jul,Summer,56-65,89.6,Low
+1366,Clothing,85.69,Debit Card,2025-08-20,36,0,8,Aug,Summer,36-45,531.27,High
+1312,Groceries,96.35,UPI,2025-03-21,47,1,3,Mar,Spring,46-55,659.3,High
+1537,Groceries,262.38,Credit Card,2024-07-28,43,1,7,Jul,Summer,36-45,348.40999999999997,High
+1053,Clothing,168.41,Debit Card,2025-08-12,59,0,8,Aug,Summer,56-65,298.56,Medium
+1540,Electronics,151.66,Debit Card,2024-10-28,61,0,10,Oct,Autumn,56-65,232.54,Medium
+1466,Groceries,242.59,UPI,2024-08-10,55,0,8,Aug,Summer,46-55,662.4300000000001,High
+1163,Sports,59.18,Debit Card,2024-01-03,46,0,1,Jan,Winter,46-55,496.65,High
+1781,Groceries,60.97,Debit Card,2025-06-01,30,1,6,Jun,Summer,26-35,118.33,Low
+1333,Home,77.06,UPI,2024-04-02,21,0,4,Apr,Spring,18-25,635.84,High
+1546,Home,152.47,Debit Card,2025-06-03,62,0,6,Jun,Summer,56-65,451.03999999999996,High
+1797,Clothing,76.87,Debit Card,2025-03-03,34,0,3,Mar,Spring,26-35,80.0,Low
+1347,Groceries,91.99,Credit Card,2025-05-07,50,0,5,May,Spring,46-55,264.34,Medium
+1272,Groceries,229.11,Cash,2024-08-22,22,0,8,Aug,Summer,18-25,1043.89,High
+1719,Electronics,53.84,UPI,2025-09-11,45,1,9,Sep,Autumn,36-45,918.44,High
+1749,Beauty,30.68,Netbanking,2024-06-09,41,0,6,Jun,Summer,36-45,342.05,High
+1413,Clothing,65.98,UPI,2024-11-26,34,0,11,Nov,Autumn,26-35,65.98,Low
+1092,Home,138.65,Cash,2024-02-19,56,1,2,Feb,Winter,56-65,525.63,High
+1684,Electronics,8.88,UPI,2025-06-06,65,1,6,Jun,Summer,56-65,213.26,Medium
+1078,Clothing,198.66,Debit Card,2025-05-06,57,0,5,May,Spring,56-65,575.07,High
+1621,Home,50.46,Debit Card,2025-08-04,61,0,8,Aug,Summer,56-65,183.28,Medium
+1216,Electronics,20.29,Credit Card,2024-09-28,63,0,9,Sep,Autumn,56-65,328.66999999999996,High
+1357,Groceries,130.81,Credit Card,2025-08-02,68,0,8,Aug,Summer,66+,130.81,Low
+1617,Groceries,237.73,UPI,2024-09-08,28,1,9,Sep,Autumn,26-35,850.11,High
+1506,Groceries,99.08,Debit Card,2025-07-13,29,0,7,Jul,Summer,26-35,99.08,Low
+1558,Electronics,16.03,Credit Card,2024-03-30,30,0,3,Mar,Spring,26-35,167.91,Medium
+1180,Home,122.49,Credit Card,2025-03-21,25,0,3,Mar,Spring,18-25,478.55,High
+1575,Electronics,18.8,UPI,2024-11-27,18,0,11,Nov,Autumn,18-25,141.13,Low
+1243,Electronics,185.53,Debit Card,2024-12-22,45,1,12,Dec,Winter,36-45,483.38,High
+1505,Beauty,59.46,Debit Card,2025-08-23,19,0,8,Aug,Summer,18-25,162.85999999999999,Medium
+1421,Groceries,88.9,Debit Card,2024-09-30,31,0,9,Sep,Autumn,26-35,331.04,High
+1319,Home,102.29,Credit Card,2024-01-19,30,0,1,Jan,Winter,26-35,102.29,Low
+1086,Home,50.22,Debit Card,2024-11-06,65,0,11,Nov,Autumn,56-65,166.95,Medium
+1216,Electronics,123.6,UPI,2024-06-02,19,0,6,Jun,Summer,18-25,328.66999999999996,High
+1518,Beauty,169.36,Debit Card,2024-09-16,29,1,9,Sep,Autumn,26-35,435.48,High
+1277,Beauty,30.39,Credit Card,2025-09-11,65,0,9,Sep,Autumn,56-65,470.06000000000006,High
+1721,Electronics,42.72,Debit Card,2025-07-24,27,0,7,Jul,Summer,26-35,454.08,High
+1168,Groceries,71.34,Credit Card,2024-05-04,20,0,5,May,Spring,18-25,132.25,Low
+1329,Groceries,120.69,Debit Card,2024-12-19,21,0,12,Dec,Winter,18-25,190.76,Medium
+1649,Groceries,102.43,Debit Card,2024-09-29,23,1,9,Sep,Autumn,18-25,102.43,Low
+1440,Electronics,13.49,UPI,2025-09-10,40,1,9,Sep,Autumn,36-45,366.29,High
+1390,Clothing,58.38,Debit Card,2024-09-01,22,0,9,Sep,Autumn,18-25,204.18,Medium
+1495,Clothing,15.81,Credit Card,2025-03-25,67,0,3,Mar,Spring,66+,410.79999999999995,High
+1380,Beauty,206.87,Debit Card,2024-09-03,20,0,9,Sep,Autumn,18-25,702.4399999999999,High
+1305,Home,241.4,Cash,2025-06-03,27,0,6,Jun,Summer,26-35,548.36,High
+1741,Home,60.32,Credit Card,2024-05-20,60,0,5,May,Spring,56-65,182.99,Medium
+1672,Sports,59.43,Cash,2024-12-27,36,0,12,Dec,Winter,36-45,145.49,Low
+1512,Groceries,76.1,UPI,2024-01-08,31,0,1,Jan,Winter,26-35,263.74,Medium
+1747,Beauty,195.04,Credit Card,2025-04-22,38,0,4,Apr,Spring,36-45,379.34000000000003,High
+1187,Home,20.36,Cash,2024-12-17,60,1,12,Dec,Winter,56-65,144.1,Low
+1515,Electronics,77.42,UPI,2025-05-09,45,0,5,May,Spring,36-45,148.97,Low
+1643,Beauty,84.6,Debit Card,2025-08-28,38,0,8,Aug,Summer,36-45,176.04,Medium
+1426,Home,27.13,Cash,2025-03-02,53,1,3,Mar,Spring,46-55,367.47,High
+1501,Clothing,3.36,Credit Card,2024-02-08,41,0,2,Feb,Winter,36-45,254.03,Medium
+1729,Clothing,106.12,Credit Card,2025-08-15,55,0,8,Aug,Summer,46-55,259.09000000000003,Medium
+1259,Electronics,71.54,Cash,2024-07-05,34,0,7,Jul,Summer,26-35,306.32,High
+1512,Home,133.41,Cash,2025-08-18,39,0,8,Aug,Summer,36-45,263.74,Medium
+1070,Beauty,193.27,UPI,2025-08-22,36,1,8,Aug,Summer,36-45,405.85,High
+1477,Sports,249.13,Credit Card,2024-04-02,62,1,4,Apr,Spring,56-65,338.08,High
+1177,Sports,143.68,Debit Card,2024-03-26,27,0,3,Mar,Spring,26-35,143.68,Low
+1456,Electronics,47.0,Credit Card,2024-02-13,28,0,2,Feb,Winter,26-35,241.92000000000002,Medium
+1188,Home,18.07,Credit Card,2024-05-16,55,0,5,May,Spring,46-55,307.28000000000003,High
+1290,Electronics,41.76,Debit Card,2025-02-24,19,0,2,Feb,Winter,18-25,158.12,Low
+1519,Beauty,588.03,Debit Card,2024-03-14,50,0,3,Mar,Spring,46-55,695.76,High
+1764,Clothing,100.32,Credit Card,2025-07-01,60,1,7,Jul,Summer,56-65,235.57999999999998,Medium
+1291,Groceries,42.66,Credit Card,2025-09-04,48,0,9,Sep,Autumn,46-55,180.88,Medium
+1755,Groceries,139.13,Debit Card,2025-05-26,65,1,5,May,Spring,56-65,290.37,Medium
+1634,Home,110.11,Netbanking,2024-06-04,52,0,6,Jun,Summer,46-55,110.11,Low
+1282,Clothing,32.55,UPI,2024-09-11,54,0,9,Sep,Autumn,46-55,660.31,High
+1543,Sports,68.82,Credit Card,2024-06-19,64,0,6,Jun,Summer,56-65,511.79,High
+1376,Sports,80.64,UPI,2024-06-18,64,1,6,Jun,Summer,56-65,80.64,Low
+1657,Clothing,60.29,Cash,2024-11-17,53,1,11,Nov,Autumn,46-55,285.56,Medium
+1155,Home,52.94,UPI,2025-07-20,40,1,7,Jul,Summer,36-45,184.32,Medium
+1507,Sports,100.99,Credit Card,2025-03-31,53,0,3,Mar,Spring,46-55,470.81,High
+1412,Electronics,14.23,Debit Card,2025-08-25,57,0,8,Aug,Summer,56-65,271.39,Medium
+1527,Home,132.58,UPI,2025-09-04,56,1,9,Sep,Autumn,56-65,303.79,Medium
+1354,Electronics,109.84,Credit Card,2024-06-03,43,0,6,Jun,Summer,36-45,633.5600000000001,High
+1558,Home,45.52,UPI,2024-12-14,42,0,12,Dec,Winter,36-45,167.91,Medium
+1762,Electronics,195.35,UPI,2025-03-26,34,0,3,Mar,Spring,26-35,328.6,High
+1186,Home,149.08,Netbanking,2024-06-21,32,1,6,Jun,Summer,26-35,366.55,High
+1030,Clothing,43.85,Credit Card,2024-01-10,54,1,1,Jan,Winter,46-55,43.85,Low
+1259,Home,123.57,Credit Card,2024-09-21,62,0,9,Sep,Autumn,56-65,306.32,High
+1420,Sports,47.66,Credit Card,2025-03-13,21,1,3,Mar,Spring,18-25,394.83000000000004,High
+1528,Groceries,77.47,Netbanking,2024-09-03,39,1,9,Sep,Autumn,36-45,333.95,High
+1550,Beauty,99.37,Credit Card,2025-06-29,34,0,6,Jun,Summer,26-35,281.22,Medium
+1303,Groceries,42.73,Debit Card,2025-05-13,39,0,5,May,Spring,36-45,168.02,Medium
+1038,Electronics,139.54,Debit Card,2024-05-08,34,1,5,May,Spring,26-35,149.38,Low
+1488,Clothing,85.74,Debit Card,2025-08-23,31,0,8,Aug,Summer,26-35,135.97,Low
+1643,Beauty,91.44,Credit Card,2025-08-27,31,0,8,Aug,Summer,26-35,176.04,Medium
+1541,Home,85.5,Debit Card,2024-11-22,34,0,11,Nov,Autumn,26-35,136.05,Low
+1669,Electronics,163.78,UPI,2025-02-07,25,1,2,Feb,Winter,18-25,316.99,High
+1277,Groceries,189.74,Credit Card,2025-09-20,51,1,9,Sep,Autumn,46-55,470.06000000000006,High
+1202,Clothing,236.0,UPI,2025-08-28,43,1,8,Aug,Summer,36-45,346.43,High
+1107,Sports,30.69,Cash,2025-09-16,47,1,9,Sep,Autumn,46-55,324.37,High
+1267,Beauty,78.96,Cash,2024-12-24,39,1,12,Dec,Winter,36-45,165.48999999999998,Medium
+1221,Home,84.54,Credit Card,2025-08-25,33,0,8,Aug,Summer,26-35,251.97,Medium
+1529,Sports,41.01,Debit Card,2024-01-17,47,1,1,Jan,Winter,46-55,885.73,High
+1089,Groceries,26.33,UPI,2024-09-30,33,0,9,Sep,Autumn,26-35,651.62,High
+1692,Groceries,80.86,Credit Card,2024-04-25,55,0,4,Apr,Spring,46-55,320.46,High
+1254,Electronics,233.85,Debit Card,2024-03-31,41,0,3,Mar,Spring,36-45,233.85,Medium
+1454,Electronics,39.8,Credit Card,2024-03-22,53,0,3,Mar,Spring,46-55,39.8,Low
+1252,Groceries,24.91,Cash,2024-11-19,52,0,11,Nov,Autumn,46-55,282.99,Medium
+1256,Beauty,97.56,Debit Card,2024-04-23,23,0,4,Apr,Spring,18-25,97.56,Low
+1382,Groceries,148.89,Debit Card,2024-02-27,21,0,2,Feb,Winter,18-25,376.38,High
+1441,Electronics,73.9,Credit Card,2024-06-02,35,1,6,Jun,Summer,26-35,178.4,Medium
+1598,Electronics,117.67,Netbanking,2025-02-07,23,0,2,Feb,Winter,18-25,436.03000000000003,High
+1089,Beauty,103.92,Credit Card,2025-09-19,43,0,9,Sep,Autumn,36-45,651.62,High
+1748,Electronics,83.29,Cash,2024-09-22,54,0,9,Sep,Autumn,46-55,182.72,Medium
+1389,Home,28.47,Debit Card,2024-11-10,44,1,11,Nov,Autumn,36-45,346.94,High
+1581,Electronics,18.9,UPI,2024-02-10,58,0,2,Feb,Winter,56-65,681.0300000000001,High
+1043,Electronics,62.87,Credit Card,2024-04-14,28,0,4,Apr,Spring,26-35,229.42000000000002,Medium
+1711,Groceries,35.43,UPI,2024-07-11,55,1,7,Jul,Summer,46-55,202.04000000000002,Medium
+1663,Groceries,243.95,Debit Card,2025-02-04,33,0,2,Feb,Winter,26-35,257.42,Medium
+1597,Clothing,143.62,Debit Card,2024-10-04,36,0,10,Oct,Autumn,36-45,143.62,Low
+1018,Clothing,78.65,Cash,2024-12-19,60,0,12,Dec,Winter,56-65,78.65,Low
+1100,Beauty,167.9,UPI,2025-08-02,32,1,8,Aug,Summer,26-35,455.70000000000005,High
+1606,Clothing,160.13,Cash,2024-09-12,43,0,9,Sep,Autumn,36-45,491.37,High
+1765,Home,101.15,UPI,2024-04-08,58,1,4,Apr,Spring,56-65,151.11,Low
+1356,Sports,202.89,Credit Card,2025-08-10,48,0,8,Aug,Summer,46-55,312.31,High
+1541,Electronics,8.64,UPI,2024-10-08,36,1,10,Oct,Autumn,36-45,136.05,Low
+1760,Sports,170.84,Credit Card,2025-02-06,68,1,2,Feb,Winter,66+,378.54999999999995,High
+1032,Clothing,32.54,Cash,2024-04-18,41,1,4,Apr,Spring,36-45,32.54,Low
+1228,Groceries,125.56,Debit Card,2024-07-17,26,0,7,Jul,Summer,26-35,571.72,High
+1523,Home,42.73,Debit Card,2024-10-29,40,1,10,Oct,Autumn,36-45,98.41999999999999,Low
+1629,Sports,261.34,Credit Card,2024-11-22,21,0,11,Nov,Autumn,18-25,743.11,High
+1154,Clothing,111.96,Debit Card,2024-06-02,27,0,6,Jun,Summer,26-35,489.64,High
+1422,Home,123.6,Credit Card,2025-07-05,26,0,7,Jul,Summer,26-35,297.11,Medium
+1245,Sports,122.66,Debit Card,2025-02-08,36,1,2,Feb,Winter,36-45,353.18,High
+1404,Home,297.95,Credit Card,2025-04-06,32,1,4,Apr,Spring,26-35,562.41,High
+1758,Home,38.56,Debit Card,2024-05-11,68,1,5,May,Spring,66+,158.18,Low
+1540,Clothing,80.88,Credit Card,2024-03-24,51,0,3,Mar,Spring,46-55,232.54,Medium
+1160,Groceries,226.43,Credit Card,2025-02-02,59,0,2,Feb,Winter,56-65,350.44,High
+1746,Electronics,54.82,Credit Card,2025-09-19,36,1,9,Sep,Autumn,36-45,89.6,Low
+1701,Electronics,91.85,Debit Card,2024-04-18,66,0,4,Apr,Spring,66+,431.51,High
+1116,Groceries,26.48,UPI,2024-08-08,69,0,8,Aug,Summer,66+,102.94,Low
+1270,Clothing,194.01,UPI,2025-07-06,38,0,7,Jul,Summer,36-45,427.41999999999996,High
+1769,Sports,55.12,Credit Card,2025-01-02,51,0,1,Jan,Winter,46-55,195.98000000000002,Medium
+1691,Beauty,101.99,Cash,2024-05-26,68,0,5,May,Spring,66+,432.65,High
+1486,Groceries,99.42,Cash,2024-04-21,34,0,4,Apr,Spring,26-35,243.98999999999998,Medium
+1171,Beauty,230.76,Debit Card,2025-09-06,35,0,9,Sep,Autumn,26-35,414.48,High
+1273,Groceries,27.46,Cash,2025-07-11,34,0,7,Jul,Summer,26-35,144.0,Low
+1258,Electronics,60.57,Credit Card,2025-05-08,19,1,5,May,Spring,18-25,60.57,Low
+1134,Groceries,66.26,Debit Card,2025-05-19,68,0,5,May,Spring,66+,187.85,Medium
+1682,Clothing,51.82,Debit Card,2025-04-19,18,0,4,Apr,Spring,18-25,199.76,Medium
+1721,Clothing,100.84,Credit Card,2024-09-27,60,0,9,Sep,Autumn,56-65,454.08,High
+1747,Beauty,54.04,Cash,2025-02-24,27,0,2,Feb,Winter,26-35,379.34000000000003,High
+1421,Home,131.12,Debit Card,2025-01-01,54,1,1,Jan,Winter,46-55,331.04,High
+1420,Beauty,64.88,Credit Card,2024-10-06,65,1,10,Oct,Autumn,56-65,394.83000000000004,High
+1185,Clothing,96.46,Debit Card,2024-10-09,22,0,10,Oct,Autumn,18-25,164.97,Medium
+1363,Groceries,70.63,UPI,2024-02-09,29,0,2,Feb,Winter,26-35,545.8,High
+1606,Electronics,211.93,UPI,2024-07-07,53,1,7,Jul,Summer,46-55,491.37,High
+1377,Groceries,46.66,Cash,2024-06-12,48,1,6,Jun,Summer,46-55,84.49,Low
+1522,Groceries,89.33,Debit Card,2025-06-19,55,0,6,Jun,Summer,46-55,388.51,High
+1579,Groceries,26.74,Debit Card,2025-06-19,68,0,6,Jun,Summer,66+,91.07000000000001,Low
+1721,Clothing,252.85,Debit Card,2024-01-04,26,0,1,Jan,Winter,26-35,454.08,High
+1195,Electronics,134.63,Credit Card,2024-10-16,61,1,10,Oct,Autumn,56-65,134.63,Low
+1097,Electronics,6.52,Debit Card,2025-03-08,43,0,3,Mar,Spring,36-45,205.63,Medium
+1604,Groceries,39.7,Debit Card,2025-04-15,32,1,4,Apr,Spring,26-35,120.60000000000001,Low
+1021,Sports,193.95,Debit Card,2024-06-29,33,0,6,Jun,Summer,26-35,698.42,High
+1449,Clothing,296.18,UPI,2024-09-04,30,0,9,Sep,Autumn,26-35,684.77,High
+1171,Groceries,102.17,UPI,2025-09-19,42,0,9,Sep,Autumn,36-45,414.48,High
+1382,Beauty,97.32,Credit Card,2024-10-05,47,0,10,Oct,Autumn,46-55,376.38,High
+1133,Home,50.03,Credit Card,2025-08-03,24,0,8,Aug,Summer,18-25,431.49,High
+1425,Groceries,70.76,Credit Card,2024-09-10,69,0,9,Sep,Autumn,66+,411.68,High
+1024,Beauty,98.47,Cash,2024-06-29,21,0,6,Jun,Summer,18-25,356.37,High
+1502,Clothing,51.18,Cash,2025-05-23,60,1,5,May,Spring,56-65,500.3,High
+1184,Clothing,15.47,Netbanking,2025-07-19,57,0,7,Jul,Summer,56-65,239.48,Medium
+1084,Electronics,65.87,Debit Card,2024-11-21,55,0,11,Nov,Autumn,46-55,202.46,Medium
+1566,Sports,145.78,UPI,2024-12-22,47,1,12,Dec,Winter,46-55,422.63,High
+1762,Beauty,54.31,Debit Card,2025-01-25,27,1,1,Jan,Winter,26-35,328.6,High
+1143,Groceries,151.45,UPI,2025-09-06,47,1,9,Sep,Autumn,46-55,394.76,High
+1678,Electronics,15.24,Cash,2024-03-25,56,1,3,Mar,Spring,56-65,106.44999999999999,Low
+1411,Home,70.86,Cash,2024-11-12,24,0,11,Nov,Autumn,18-25,70.86,Low
+1223,Electronics,46.65,Debit Card,2024-07-30,53,0,7,Jul,Summer,46-55,560.12,High
+1219,Electronics,58.38,Cash,2025-05-29,52,1,5,May,Spring,46-55,112.17,Low
+1178,Groceries,102.63,Debit Card,2025-01-18,41,0,1,Jan,Winter,36-45,408.34,High
+1630,Sports,92.49,Credit Card,2024-12-07,56,0,12,Dec,Winter,56-65,181.04,Medium
+1432,Beauty,1.64,Credit Card,2024-02-07,53,1,2,Feb,Winter,46-55,119.13,Low
+1428,Electronics,122.43,Debit Card,2025-02-23,37,0,2,Feb,Winter,36-45,740.72,High
+1661,Clothing,22.66,Credit Card,2024-06-17,66,0,6,Jun,Summer,66+,48.42,Low
+1415,Clothing,111.46,Credit Card,2024-12-08,49,0,12,Dec,Winter,46-55,261.63,Medium
+1452,Groceries,41.76,Credit Card,2024-11-01,56,0,11,Nov,Autumn,56-65,158.69,Low
+1726,Groceries,98.9,Debit Card,2025-06-25,66,0,6,Jun,Summer,66+,276.56,Medium
+1196,Home,130.94,Credit Card,2025-06-20,43,1,6,Jun,Summer,36-45,443.75,High
+1553,Home,87.51,Credit Card,2024-04-21,43,0,4,Apr,Spring,36-45,473.76,High
+1052,Electronics,89.6,Credit Card,2025-02-14,53,0,2,Feb,Winter,46-55,89.6,Low
+1479,Clothing,55.12,Credit Card,2024-07-24,60,1,7,Jul,Summer,56-65,147.32999999999998,Low
+1442,Home,58.43,UPI,2024-07-03,52,1,7,Jul,Summer,46-55,365.87,High
+1329,Electronics,41.93,Credit Card,2025-01-16,60,1,1,Jan,Winter,56-65,190.76,Medium
+1250,Home,137.75,Cash,2025-05-10,52,1,5,May,Spring,46-55,420.67,High
+1782,Beauty,25.13,Debit Card,2025-01-13,29,0,1,Jan,Winter,26-35,286.66,Medium
+1122,Groceries,79.27,Netbanking,2024-02-16,50,0,2,Feb,Winter,46-55,414.96,High
+1386,Electronics,15.06,Credit Card,2025-07-04,53,0,7,Jul,Summer,46-55,150.57,Low
+1338,Clothing,38.5,Credit Card,2025-06-11,31,0,6,Jun,Summer,26-35,163.19,Medium
+1777,Home,56.9,Credit Card,2025-05-18,50,0,5,May,Spring,46-55,277.46999999999997,Medium
+1347,Home,31.82,Credit Card,2024-01-22,63,0,1,Jan,Winter,56-65,264.34,Medium
+1028,Clothing,57.68,Cash,2024-07-31,62,1,7,Jul,Summer,56-65,144.41,Low
+1034,Home,51.94,Credit Card,2024-11-05,62,0,11,Nov,Autumn,56-65,545.13,High
+1517,Groceries,239.65,Credit Card,2024-09-28,41,0,9,Sep,Autumn,36-45,633.1,High
+1395,Groceries,165.68,UPI,2025-07-24,32,0,7,Jul,Summer,26-35,182.73000000000002,Medium
+1622,Clothing,160.35,Debit Card,2024-07-20,48,0,7,Jul,Summer,46-55,160.35,Medium
+1293,Groceries,46.21,Credit Card,2024-02-01,34,0,2,Feb,Winter,26-35,197.01999999999998,Medium
+1588,Clothing,21.25,Credit Card,2025-03-18,29,1,3,Mar,Spring,26-35,432.12,High
+1348,Electronics,12.84,Credit Card,2024-06-10,39,0,6,Jun,Summer,36-45,65.51,Low
+1146,Home,103.59,UPI,2024-09-10,40,0,9,Sep,Autumn,36-45,477.19000000000005,High
+1066,Groceries,51.49,UPI,2025-06-04,43,0,6,Jun,Summer,36-45,254.04000000000002,Medium
+1121,Groceries,151.12,UPI,2024-01-10,29,0,1,Jan,Winter,26-35,207.46,Medium
+1339,Beauty,18.74,Debit Card,2025-05-19,67,0,5,May,Spring,66+,200.86,Medium
+1174,Beauty,119.67,Credit Card,2025-07-13,21,0,7,Jul,Summer,18-25,486.29,High
+1690,Groceries,81.47,Debit Card,2025-03-11,63,0,3,Mar,Spring,56-65,133.06,Low
+1596,Home,69.1,Cash,2024-04-20,68,1,4,Apr,Spring,66+,260.8,Medium
+1450,Home,142.68,UPI,2024-06-01,30,1,6,Jun,Summer,26-35,142.68,Low
+1556,Sports,60.83,Debit Card,2024-04-11,35,0,4,Apr,Spring,26-35,343.33,High
+1135,Groceries,31.77,Debit Card,2024-07-09,60,1,7,Jul,Summer,56-65,219.3,Medium
+1015,Electronics,204.6,UPI,2025-07-16,45,1,7,Jul,Summer,36-45,375.79,High
+1332,Groceries,47.51,Credit Card,2024-03-21,55,1,3,Mar,Spring,46-55,227.26,Medium
+1194,Electronics,56.17,UPI,2025-05-03,58,1,5,May,Spring,56-65,572.02,High
+1495,Home,67.7,Credit Card,2024-03-28,61,0,3,Mar,Spring,56-65,410.79999999999995,High
+1008,Clothing,29.31,Debit Card,2024-07-12,36,0,7,Jul,Summer,36-45,70.26,Low
+1333,Groceries,227.99,Credit Card,2024-04-13,63,0,4,Apr,Spring,56-65,635.84,High
+1332,Beauty,67.65,Cash,2024-04-05,64,1,4,Apr,Spring,56-65,227.26,Medium
+1326,Clothing,140.71,Debit Card,2025-02-26,60,0,2,Feb,Winter,56-65,580.88,High
+1014,Electronics,37.82,Debit Card,2024-07-16,55,1,7,Jul,Summer,46-55,202.9,Medium
+1613,Clothing,86.17,UPI,2024-01-01,63,1,1,Jan,Winter,56-65,191.5,Medium
+1225,Groceries,155.01,Cash,2025-02-10,20,0,2,Feb,Winter,18-25,275.65999999999997,Medium
+1424,Clothing,73.76,Cash,2025-01-12,36,1,1,Jan,Winter,36-45,136.12,Low
+1789,Clothing,49.51,Credit Card,2024-06-15,37,0,6,Jun,Summer,36-45,188.96,Medium
+1407,Clothing,57.28,UPI,2025-05-23,42,0,5,May,Spring,36-45,106.25999999999999,Low
+1112,Home,28.83,Credit Card,2024-11-08,28,1,11,Nov,Autumn,26-35,661.0500000000001,High
+1427,Clothing,32.68,Credit Card,2025-08-15,34,0,8,Aug,Summer,26-35,236.18,Medium
+1000,Groceries,168.29,Credit Card,2025-02-21,66,1,2,Feb,Winter,66+,625.81,High
+1265,Electronics,15.86,Debit Card,2025-04-21,52,1,4,Apr,Spring,46-55,15.86,Low
+1490,Groceries,51.6,UPI,2024-03-13,31,0,3,Mar,Spring,26-35,561.0699999999999,High
+1207,Clothing,179.49,Credit Card,2024-05-20,56,0,5,May,Spring,56-65,277.07,Medium
+1621,Home,8.91,Debit Card,2025-08-04,36,0,8,Aug,Summer,36-45,183.28,Medium
+1711,Clothing,29.71,UPI,2024-09-18,20,0,9,Sep,Autumn,18-25,202.04000000000002,Medium
+1368,Groceries,169.57,Cash,2024-12-05,51,1,12,Dec,Winter,46-55,313.46,High
+1305,Sports,194.52,UPI,2024-11-03,66,0,11,Nov,Autumn,66+,548.36,High
+1011,Beauty,114.27,Credit Card,2024-09-01,58,0,9,Sep,Autumn,56-65,368.41,High
+1344,Groceries,47.5,Cash,2025-05-29,39,0,5,May,Spring,36-45,253.78,Medium
+1464,Home,102.25,Credit Card,2024-12-02,55,0,12,Dec,Winter,46-55,110.69,Low
+1699,Beauty,186.09,Netbanking,2025-07-28,44,1,7,Jul,Summer,36-45,876.0500000000001,High
+1665,Groceries,65.5,Debit Card,2025-07-14,38,0,7,Jul,Summer,36-45,180.51999999999998,Medium
+1493,Clothing,175.74,Cash,2024-03-16,58,1,3,Mar,Spring,56-65,571.49,High
+1367,Beauty,484.96,Credit Card,2024-06-23,48,0,6,Jun,Summer,46-55,821.62,High
+1419,Home,118.06,Credit Card,2024-04-18,44,1,4,Apr,Spring,36-45,169.51,Medium
+1790,Clothing,98.72,Credit Card,2024-07-01,54,0,7,Jul,Summer,46-55,520.51,High
+1170,Clothing,47.47,Debit Card,2024-07-10,19,0,7,Jul,Summer,18-25,691.4,High
+1133,Clothing,18.54,Credit Card,2024-03-05,64,1,3,Mar,Spring,56-65,431.49,High
+1426,Home,36.2,Cash,2025-04-18,26,0,4,Apr,Spring,26-35,367.47,High
+1024,Clothing,100.29,Credit Card,2024-04-09,36,1,4,Apr,Spring,36-45,356.37,High
+1529,Electronics,11.82,UPI,2025-06-27,59,0,6,Jun,Summer,56-65,885.73,High
+1189,Electronics,205.89,Credit Card,2024-05-07,53,0,5,May,Spring,46-55,690.53,High
+1140,Groceries,174.23,Credit Card,2025-03-27,27,0,3,Mar,Spring,26-35,314.98,High
+1554,Groceries,203.27,UPI,2025-01-03,57,1,1,Jan,Winter,56-65,281.58000000000004,Medium
+1795,Clothing,86.09,Cash,2024-02-12,62,0,2,Feb,Winter,56-65,374.13,High
+1657,Electronics,29.02,Debit Card,2025-02-22,56,0,2,Feb,Winter,56-65,285.56,Medium
+1314,Electronics,186.15,Credit Card,2025-05-02,24,0,5,May,Spring,18-25,414.55,High
+1443,Beauty,36.35,Cash,2024-03-18,21,0,3,Mar,Spring,18-25,261.87,Medium
+1318,Home,4.91,Debit Card,2024-09-26,32,0,9,Sep,Autumn,26-35,4.91,Low
+1440,Home,33.31,Credit Card,2024-11-10,29,1,11,Nov,Autumn,26-35,366.29,High
+1091,Electronics,52.29,Cash,2024-06-16,65,1,6,Jun,Summer,56-65,52.29,Low
+1178,Groceries,64.27,Debit Card,2024-12-04,23,1,12,Dec,Winter,18-25,408.34,High
+1055,Home,45.33,Credit Card,2024-07-11,26,1,7,Jul,Summer,26-35,310.14,High
+1154,Clothing,132.6,UPI,2025-03-28,52,0,3,Mar,Spring,46-55,489.64,High
+1671,Electronics,68.9,UPI,2024-10-09,25,1,10,Oct,Autumn,18-25,68.9,Low
+1110,Home,36.75,Credit Card,2024-12-01,24,0,12,Dec,Winter,18-25,554.99,High
+1136,Beauty,300.26,Debit Card,2025-01-24,21,0,1,Jan,Winter,18-25,496.61,High
+1231,Beauty,88.37,Credit Card,2025-06-08,30,0,6,Jun,Summer,26-35,374.02,High
+1467,Groceries,83.33,UPI,2024-08-27,36,0,8,Aug,Summer,36-45,161.19,Medium
+1731,Groceries,178.73,Cash,2025-04-27,24,1,4,Apr,Spring,18-25,665.28,High
+1480,Electronics,34.72,Credit Card,2025-08-14,27,0,8,Aug,Summer,26-35,452.98,High
+1067,Groceries,268.88,Credit Card,2025-07-08,42,0,7,Jul,Summer,36-45,453.91999999999996,High
+1248,Groceries,96.7,Credit Card,2025-04-02,61,0,4,Apr,Spring,56-65,303.12,Medium
+1322,Clothing,48.02,Debit Card,2024-03-29,52,1,3,Mar,Spring,46-55,48.02,Low
+1517,Beauty,225.12,Cash,2024-04-04,42,0,4,Apr,Spring,36-45,633.1,High
+1791,Clothing,90.06,Credit Card,2025-03-27,46,0,3,Mar,Spring,46-55,497.55,High
+1431,Clothing,133.29,Credit Card,2025-03-03,29,0,3,Mar,Spring,26-35,430.87,High
+1486,Groceries,10.07,Credit Card,2024-05-30,68,1,5,May,Spring,66+,243.98999999999998,Medium
+1605,Groceries,14.58,Credit Card,2025-05-28,64,0,5,May,Spring,56-65,226.10999999999999,Medium
+1428,Groceries,64.74,Debit Card,2025-01-10,57,0,1,Jan,Winter,56-65,740.72,High
+1268,Electronics,68.2,Debit Card,2024-01-22,29,0,1,Jan,Winter,26-35,347.99,High
+1708,Beauty,185.8,Cash,2024-11-08,69,0,11,Nov,Autumn,66+,255.94,Medium
+1536,Home,22.03,Netbanking,2025-06-02,23,0,6,Jun,Summer,18-25,535.8,High
+1147,Home,237.37,UPI,2024-07-24,27,0,7,Jul,Summer,26-35,313.52,High
+1117,Sports,185.64,Debit Card,2025-01-09,19,1,1,Jan,Winter,18-25,394.91999999999996,High
+1366,Groceries,201.88,Cash,2025-03-26,62,0,3,Mar,Spring,56-65,531.27,High
+1065,Electronics,28.12,Netbanking,2025-09-17,42,0,9,Sep,Autumn,36-45,28.12,Low
+1369,Groceries,114.4,Credit Card,2025-08-17,24,1,8,Aug,Summer,18-25,180.47,Medium
+1174,Electronics,165.88,Credit Card,2024-06-27,57,0,6,Jun,Summer,56-65,486.29,High
+1587,Electronics,101.67,Credit Card,2024-07-28,40,0,7,Jul,Summer,36-45,216.39,Medium
+1494,Home,86.02,Debit Card,2025-05-14,65,0,5,May,Spring,56-65,384.05,High
+1113,Sports,96.64,UPI,2025-04-08,28,0,4,Apr,Spring,26-35,385.39,High
+1110,Electronics,50.2,Debit Card,2024-05-03,53,1,5,May,Spring,46-55,554.99,High
+1760,Groceries,154.32,Debit Card,2024-04-22,66,0,4,Apr,Spring,66+,378.54999999999995,High
+1438,Electronics,195.05,Debit Card,2024-01-12,65,1,1,Jan,Winter,56-65,1020.01,High
+1714,Groceries,40.87,Credit Card,2024-05-05,68,0,5,May,Spring,66+,217.23000000000002,Medium
+1146,Home,155.76,Credit Card,2025-07-18,40,0,7,Jul,Summer,36-45,477.19000000000005,High
+1034,Groceries,41.2,Credit Card,2024-11-26,60,0,11,Nov,Autumn,56-65,545.13,High
+1308,Clothing,50.82,Credit Card,2024-10-09,24,0,10,Oct,Autumn,18-25,50.82,Low
+1537,Groceries,14.87,UPI,2024-05-19,44,0,5,May,Spring,36-45,348.40999999999997,High
+1749,Sports,89.97,UPI,2025-02-04,30,1,2,Feb,Winter,26-35,342.05,High
+1013,Groceries,78.23,UPI,2024-04-06,68,0,4,Apr,Spring,66+,115.92,Low
+1373,Home,53.01,Cash,2025-05-31,34,1,5,May,Spring,26-35,163.78,Medium
+1556,Beauty,192.09,UPI,2025-07-22,49,0,7,Jul,Summer,46-55,343.33,High
+1427,Electronics,203.5,Cash,2024-03-09,43,1,3,Mar,Spring,36-45,236.18,Medium
+1727,Groceries,89.15,Cash,2024-04-27,39,1,4,Apr,Spring,36-45,323.34000000000003,High
+1232,Beauty,74.55,Cash,2024-02-28,30,1,2,Feb,Winter,26-35,164.69,Medium
+1704,Electronics,268.57,Debit Card,2024-02-02,29,1,2,Feb,Winter,26-35,268.57,Medium
+1562,Home,76.82,Debit Card,2024-11-13,24,1,11,Nov,Autumn,18-25,107.78999999999999,Low
+1725,Clothing,40.04,Cash,2024-02-19,18,0,2,Feb,Winter,18-25,358.05,High
+1662,Groceries,60.2,Credit Card,2025-05-03,50,0,5,May,Spring,46-55,622.22,High
+1439,Groceries,81.18,Debit Card,2024-01-19,69,0,1,Jan,Winter,66+,296.36,Medium
+1501,Clothing,117.74,Debit Card,2024-07-15,31,1,7,Jul,Summer,26-35,254.03,Medium
+1274,Home,31.54,Credit Card,2025-03-25,64,0,3,Mar,Spring,56-65,241.51999999999998,Medium
+1075,Clothing,39.28,Netbanking,2025-07-12,60,1,7,Jul,Summer,56-65,227.29,Medium
+1438,Home,148.61,Credit Card,2025-03-27,58,0,3,Mar,Spring,56-65,1020.01,High
+1731,Electronics,26.57,Credit Card,2024-10-15,34,0,10,Oct,Autumn,26-35,665.28,High
+1288,Electronics,61.61,UPI,2024-03-24,69,0,3,Mar,Spring,66+,61.61,Low
+1539,Beauty,13.05,Debit Card,2025-01-25,68,0,1,Jan,Winter,66+,329.13,High
+1691,Groceries,84.21,Cash,2025-08-13,56,0,8,Aug,Summer,56-65,432.65,High
+1252,Clothing,78.51,UPI,2024-08-02,18,0,8,Aug,Summer,18-25,282.99,Medium
+1125,Groceries,179.17,Credit Card,2025-06-09,58,0,6,Jun,Summer,56-65,672.89,High
+1176,Home,96.37,Credit Card,2024-08-02,62,0,8,Aug,Summer,56-65,292.38,Medium
+1036,Home,164.07,Credit Card,2025-02-06,41,0,2,Feb,Winter,36-45,164.07,Medium
+1409,Electronics,139.81,Cash,2024-05-07,51,1,5,May,Spring,46-55,535.0699999999999,High
+1610,Home,227.42,Cash,2025-04-21,51,0,4,Apr,Spring,46-55,572.8,High
+1609,Clothing,113.28,Credit Card,2025-02-07,41,0,2,Feb,Winter,36-45,624.48,High
+1126,Electronics,55.18,Credit Card,2024-01-29,32,0,1,Jan,Winter,26-35,55.18,Low
+1482,Home,188.79,Credit Card,2024-12-03,34,0,12,Dec,Winter,26-35,455.06999999999994,High
+1167,Electronics,63.12,Cash,2024-12-26,30,0,12,Dec,Winter,26-35,278.65,Medium
+1591,Clothing,250.15,Credit Card,2025-07-22,24,0,7,Jul,Summer,18-25,352.46000000000004,High
+1637,Electronics,80.17,Debit Card,2024-08-05,61,0,8,Aug,Summer,56-65,110.24000000000001,Low
+1342,Clothing,176.17,Cash,2025-07-27,52,0,7,Jul,Summer,46-55,401.83,High
+1309,Sports,15.13,Cash,2024-07-20,40,1,7,Jul,Summer,36-45,197.79,Medium
+1661,Electronics,25.76,Debit Card,2024-01-17,64,1,1,Jan,Winter,56-65,48.42,Low
+1527,Groceries,22.47,Cash,2024-11-17,56,0,11,Nov,Autumn,56-65,303.79,Medium
+1539,Electronics,186.7,Debit Card,2025-06-01,40,0,6,Jun,Summer,36-45,329.13,High
+1418,Beauty,45.66,Netbanking,2025-07-23,43,0,7,Jul,Summer,36-45,404.90000000000003,High
+1443,Electronics,131.93,Credit Card,2024-11-20,18,0,11,Nov,Autumn,18-25,261.87,Medium
+1684,Sports,53.22,Cash,2025-02-15,31,1,2,Feb,Winter,26-35,213.26,Medium
+1557,Groceries,44.1,Debit Card,2024-11-13,49,0,11,Nov,Autumn,46-55,186.64,Medium
+1235,Electronics,139.47,Credit Card,2024-03-22,68,0,3,Mar,Spring,66+,139.47,Low
+1438,Beauty,152.28,Cash,2025-04-18,65,0,4,Apr,Spring,56-65,1020.01,High
+1213,Home,120.35,Credit Card,2025-04-12,27,1,4,Apr,Spring,26-35,167.93,Medium
+1084,Clothing,87.81,Debit Card,2025-02-28,18,0,2,Feb,Winter,18-25,202.46,Medium
+1793,Groceries,21.47,Debit Card,2024-07-22,22,0,7,Jul,Summer,18-25,169.91,Medium
+1743,Beauty,40.47,Credit Card,2025-08-05,20,0,8,Aug,Summer,18-25,40.47,Low
+1084,Home,48.78,Debit Card,2025-01-21,66,0,1,Jan,Winter,66+,202.46,Medium
+1488,Clothing,50.23,Debit Card,2024-04-07,67,0,4,Apr,Spring,66+,135.97,Low
+1064,Groceries,144.67,Cash,2024-12-10,44,0,12,Dec,Winter,36-45,553.64,High
+1645,Groceries,133.62,UPI,2024-07-26,68,0,7,Jul,Summer,66+,480.8,High
+1662,Beauty,117.57,Credit Card,2025-05-28,39,0,5,May,Spring,36-45,622.22,High
+1063,Clothing,44.06,UPI,2024-06-14,33,0,6,Jun,Summer,26-35,145.32999999999998,Low
+1342,Sports,180.22,Credit Card,2024-01-22,19,0,1,Jan,Winter,18-25,401.83,High
+1351,Electronics,269.82,Debit Card,2024-06-02,64,0,6,Jun,Summer,56-65,718.1600000000001,High
+1157,Clothing,109.0,UPI,2025-03-14,30,1,3,Mar,Spring,26-35,257.06,Medium
+1588,Home,53.54,Cash,2024-10-21,62,0,10,Oct,Autumn,56-65,432.12,High
+1490,Groceries,141.3,Credit Card,2024-08-06,33,0,8,Aug,Summer,26-35,561.0699999999999,High
+1657,Electronics,68.62,Debit Card,2025-05-09,25,0,5,May,Spring,18-25,285.56,Medium
+1462,Groceries,84.53,Debit Card,2024-08-17,60,0,8,Aug,Summer,56-65,148.39,Low
+1224,Home,59.91,Netbanking,2024-01-20,25,1,1,Jan,Winter,18-25,499.92,High
+1312,Home,268.26,Credit Card,2025-07-06,27,0,7,Jul,Summer,26-35,659.3,High
+1614,Groceries,164.96,Netbanking,2024-05-27,50,1,5,May,Spring,46-55,356.86,High
+1465,Home,132.41,Debit Card,2024-04-17,48,0,4,Apr,Spring,46-55,132.41,Low
+1087,Electronics,12.79,Credit Card,2025-02-06,29,0,2,Feb,Winter,26-35,86.47999999999999,Low
+1302,Electronics,75.34,Debit Card,2025-08-18,26,1,8,Aug,Summer,26-35,294.13,Medium
+1679,Sports,120.67,Cash,2025-04-27,54,1,4,Apr,Spring,46-55,335.17,High
+1434,Electronics,32.88,Credit Card,2025-01-01,26,1,1,Jan,Winter,26-35,219.18,Medium
+1681,Clothing,129.0,Credit Card,2025-02-17,65,1,2,Feb,Winter,56-65,254.36,Medium
+1134,Home,31.76,UPI,2024-11-04,35,0,11,Nov,Autumn,26-35,187.85,Medium
+1049,Home,70.4,Netbanking,2024-05-13,47,1,5,May,Spring,46-55,149.81,Low
+1431,Electronics,141.26,Credit Card,2024-10-09,49,0,10,Oct,Autumn,46-55,430.87,High
+1339,Home,91.34,Credit Card,2024-03-13,57,1,3,Mar,Spring,56-65,200.86,Medium
+1346,Home,67.22,UPI,2025-04-25,40,0,4,Apr,Spring,36-45,305.99,Medium
+1645,Sports,209.33,Cash,2024-12-17,28,1,12,Dec,Winter,26-35,480.8,High
+1346,Electronics,126.84,Credit Card,2025-07-13,37,0,7,Jul,Summer,36-45,305.99,Medium
+1648,Clothing,128.54,UPI,2024-11-21,36,0,11,Nov,Autumn,36-45,713.6,High
+1244,Home,122.37,Credit Card,2025-03-18,53,0,3,Mar,Spring,46-55,550.5,High
+1108,Home,111.88,Cash,2024-04-09,69,1,4,Apr,Spring,66+,141.06,Low
+1798,Groceries,130.99,Debit Card,2024-02-28,43,0,2,Feb,Winter,36-45,172.33,Medium
+1532,Clothing,222.68,Debit Card,2025-05-22,27,0,5,May,Spring,26-35,222.68,Medium
+1089,Clothing,144.76,Credit Card,2024-09-14,41,0,9,Sep,Autumn,36-45,651.62,High
+1295,Groceries,133.08,Cash,2025-02-16,30,0,2,Feb,Winter,26-35,193.20000000000002,Medium
+1111,Home,118.07,Netbanking,2025-03-27,69,1,3,Mar,Spring,66+,453.52,High
+1588,Home,232.07,Debit Card,2024-03-05,63,0,3,Mar,Spring,56-65,432.12,High
+1176,Electronics,20.22,Debit Card,2025-08-17,51,1,8,Aug,Summer,46-55,292.38,Medium
+1342,Clothing,45.44,Credit Card,2024-06-02,46,0,6,Jun,Summer,46-55,401.83,High
+1659,Electronics,278.33,UPI,2024-09-22,53,0,9,Sep,Autumn,46-55,394.97999999999996,High
+1100,Electronics,76.28,Netbanking,2024-03-19,24,1,3,Mar,Spring,18-25,455.70000000000005,High
+1757,Home,18.8,UPI,2024-11-10,68,0,11,Nov,Autumn,66+,508.69,High
+1628,Beauty,93.6,Debit Card,2025-07-13,47,0,7,Jul,Summer,46-55,98.28999999999999,Low
+1603,Clothing,42.84,Netbanking,2024-09-04,34,0,9,Sep,Autumn,26-35,42.84,Low
+1400,Clothing,116.25,Credit Card,2025-09-01,65,1,9,Sep,Autumn,56-65,445.04,High
+1027,Electronics,42.87,Debit Card,2025-02-17,30,0,2,Feb,Winter,26-35,78.78999999999999,Low
+1536,Home,177.38,Debit Card,2024-01-25,41,1,1,Jan,Winter,36-45,535.8,High
+1057,Electronics,151.54,Debit Card,2024-10-10,48,1,10,Oct,Autumn,46-55,583.9399999999999,High
+1497,Beauty,112.73,UPI,2025-03-24,44,0,3,Mar,Spring,36-45,488.90999999999997,High
+1296,Groceries,72.78,Cash,2024-10-27,67,0,10,Oct,Autumn,66+,72.78,Low
+1133,Sports,144.67,Credit Card,2024-03-08,38,0,3,Mar,Spring,36-45,431.49,High
+1330,Beauty,167.03,Credit Card,2024-01-07,61,0,1,Jan,Winter,56-65,460.37,High
+1248,Home,89.44,Credit Card,2024-05-16,18,0,5,May,Spring,18-25,303.12,Medium
+1549,Home,62.88,Debit Card,2024-06-12,32,0,6,Jun,Summer,26-35,321.45,High
+1074,Clothing,118.32,Credit Card,2024-03-23,20,0,3,Mar,Spring,18-25,226.52999999999997,Medium
+1653,Home,78.72,Credit Card,2025-02-23,23,1,2,Feb,Winter,18-25,102.31,Low
+1167,Beauty,92.64,Cash,2024-03-13,31,1,3,Mar,Spring,26-35,278.65,Medium
+1770,Electronics,133.84,UPI,2024-08-24,55,1,8,Aug,Summer,46-55,542.77,High
+1502,Beauty,32.08,UPI,2024-02-15,50,0,2,Feb,Winter,46-55,500.3,High
+1354,Clothing,162.62,Netbanking,2025-09-09,69,0,9,Sep,Autumn,66+,633.5600000000001,High
+1224,Beauty,85.65,UPI,2024-09-18,55,0,9,Sep,Autumn,46-55,499.92,High
+1663,Sports,13.47,Credit Card,2024-06-24,25,1,6,Jun,Summer,18-25,257.42,Medium
+1530,Groceries,47.81,UPI,2024-06-14,43,0,6,Jun,Summer,36-45,102.5,Low
+1145,Groceries,33.58,Debit Card,2025-01-04,32,1,1,Jan,Winter,26-35,390.32,High
+1240,Home,98.85,Cash,2024-02-23,31,0,2,Feb,Winter,26-35,241.23,Medium
+1343,Beauty,83.91,Debit Card,2025-02-22,65,0,2,Feb,Winter,56-65,406.73,High
+1748,Sports,51.85,UPI,2025-05-21,37,1,5,May,Spring,36-45,182.72,Medium
+1034,Groceries,332.88,Debit Card,2024-12-06,65,0,12,Dec,Winter,56-65,545.13,High
+1701,Groceries,86.9,Credit Card,2024-05-06,36,1,5,May,Spring,36-45,431.51,High
+1000,Groceries,72.19,Debit Card,2025-02-12,50,1,2,Feb,Winter,46-55,625.81,High
+1152,Beauty,64.25,Credit Card,2025-01-01,53,0,1,Jan,Winter,46-55,64.25,Low
+1428,Home,272.31,Netbanking,2024-09-27,41,0,9,Sep,Autumn,36-45,740.72,High
+1507,Groceries,31.84,Debit Card,2025-08-27,27,0,8,Aug,Summer,26-35,470.81,High
+1125,Home,53.06,Debit Card,2025-01-13,69,1,1,Jan,Winter,66+,672.89,High
+1490,Electronics,253.14,UPI,2024-03-13,67,0,3,Mar,Spring,66+,561.0699999999999,High
+1481,Home,102.85,Cash,2024-09-04,51,0,9,Sep,Autumn,46-55,244.59,Medium
+1344,Home,58.82,Credit Card,2024-02-12,53,0,2,Feb,Winter,46-55,253.78,Medium
+1737,Electronics,265.1,Credit Card,2025-01-11,64,1,1,Jan,Winter,56-65,468.06000000000006,High
+1220,Electronics,115.13,Debit Card,2024-02-10,53,0,2,Feb,Winter,46-55,202.67000000000002,Medium
+1722,Home,101.83,UPI,2024-06-18,33,1,6,Jun,Summer,26-35,101.83,Low
+1024,Electronics,40.04,UPI,2024-07-30,32,1,7,Jul,Summer,26-35,356.37,High
+1527,Clothing,61.72,Netbanking,2025-05-07,35,0,5,May,Spring,26-35,303.79,Medium
+1181,Groceries,17.54,Credit Card,2024-02-08,24,0,2,Feb,Winter,18-25,321.97,High
+1498,Sports,120.8,Credit Card,2025-01-03,64,1,1,Jan,Winter,56-65,200.2,Medium
+1640,Groceries,198.92,Credit Card,2024-05-30,39,0,5,May,Spring,36-45,279.43,Medium
+1041,Sports,37.53,UPI,2024-04-20,49,1,4,Apr,Spring,46-55,182.8,Medium
+1480,Groceries,85.61,Credit Card,2025-04-24,60,0,4,Apr,Spring,56-65,452.98,High
+1747,Clothing,74.45,Credit Card,2025-03-11,36,0,3,Mar,Spring,36-45,379.34000000000003,High
+1438,Groceries,23.42,Debit Card,2024-02-16,57,1,2,Feb,Winter,56-65,1020.01,High
+1401,Groceries,173.3,Debit Card,2025-07-28,18,0,7,Jul,Summer,18-25,206.82000000000002,Medium
+1545,Home,17.46,Cash,2024-12-31,52,0,12,Dec,Winter,46-55,370.73999999999995,High
+1344,Electronics,52.09,Debit Card,2024-03-09,22,0,3,Mar,Spring,18-25,253.78,Medium
+1044,Groceries,344.8,Debit Card,2024-10-25,67,0,10,Oct,Autumn,66+,522.38,High
+1645,Electronics,137.85,Debit Card,2024-10-22,29,0,10,Oct,Autumn,26-35,480.8,High
+1020,Groceries,77.69,UPI,2024-07-21,29,0,7,Jul,Summer,26-35,295.3,Medium
+1633,Electronics,19.73,Debit Card,2024-03-01,38,1,3,Mar,Spring,36-45,356.13,High
+1069,Groceries,176.09,Credit Card,2024-11-09,36,0,11,Nov,Autumn,36-45,284.18,Medium
+1047,Home,215.31,Credit Card,2024-06-09,26,0,6,Jun,Summer,26-35,285.9,Medium
+1490,Electronics,22.47,Credit Card,2024-11-26,60,0,11,Nov,Autumn,56-65,561.0699999999999,High
+1550,Home,136.52,UPI,2025-06-11,66,1,6,Jun,Summer,66+,281.22,Medium
+1286,Groceries,174.26,Credit Card,2024-12-03,65,0,12,Dec,Winter,56-65,555.04,High
+1755,Home,70.35,UPI,2025-05-17,64,0,5,May,Spring,56-65,290.37,Medium
+1273,Groceries,22.54,UPI,2024-12-03,68,0,12,Dec,Winter,66+,144.0,Low
+1599,Clothing,65.53,Debit Card,2025-07-03,49,0,7,Jul,Summer,46-55,118.96000000000001,Low
+1755,Clothing,80.89,Cash,2024-10-01,52,0,10,Oct,Autumn,46-55,290.37,Medium
+1380,Clothing,31.85,Credit Card,2024-06-12,48,0,6,Jun,Summer,46-55,702.4399999999999,High
+1328,Groceries,57.05,Debit Card,2025-03-18,49,1,3,Mar,Spring,46-55,57.05,Low
+1478,Clothing,96.13,Credit Card,2024-11-14,54,0,11,Nov,Autumn,46-55,200.31,Medium
+1014,Electronics,48.75,Debit Card,2025-08-11,49,0,8,Aug,Summer,46-55,202.9,Medium
+1515,Groceries,71.55,UPI,2025-05-18,60,0,5,May,Spring,56-65,148.97,Low
+1190,Groceries,92.78,Credit Card,2025-01-21,54,1,1,Jan,Winter,46-55,452.84000000000003,High
+1167,Clothing,93.06,UPI,2025-08-25,56,0,8,Aug,Summer,56-65,278.65,Medium
+1520,Electronics,40.9,Debit Card,2025-05-08,55,0,5,May,Spring,46-55,103.06,Low
+1620,Home,43.98,Debit Card,2025-05-04,47,0,5,May,Spring,46-55,411.18,High
+1136,Home,23.13,UPI,2024-03-13,49,1,3,Mar,Spring,46-55,496.61,High
+1153,Groceries,204.59,Cash,2025-05-23,62,0,5,May,Spring,56-65,213.89000000000001,Medium
+1387,Clothing,71.41,Cash,2025-01-24,19,0,1,Jan,Winter,18-25,509.65000000000003,High
+1208,Groceries,53.86,Cash,2025-09-10,68,1,9,Sep,Autumn,66+,230.70999999999998,Medium
+1271,Beauty,84.71,UPI,2024-10-21,28,1,10,Oct,Autumn,26-35,84.71,Low
+1142,Clothing,170.99,Credit Card,2025-01-03,37,0,1,Jan,Winter,36-45,493.8,High
+1610,Sports,73.84,Cash,2025-07-02,54,1,7,Jul,Summer,46-55,572.8,High
+1246,Clothing,18.06,Credit Card,2024-07-05,55,0,7,Jul,Summer,46-55,341.69,High
+1260,Home,275.75,Credit Card,2025-03-20,66,0,3,Mar,Spring,66+,275.75,Medium
+1787,Electronics,113.63,Credit Card,2025-07-23,36,0,7,Jul,Summer,36-45,478.60999999999996,High
+1078,Electronics,7.39,Debit Card,2024-12-28,57,0,12,Dec,Winter,56-65,575.07,High
+1657,Home,24.6,UPI,2024-05-02,24,1,5,May,Spring,18-25,285.56,Medium
+1769,Beauty,140.86,Debit Card,2025-02-23,64,0,2,Feb,Winter,56-65,195.98000000000002,Medium
+1604,Groceries,80.9,Credit Card,2025-09-17,59,0,9,Sep,Autumn,56-65,120.60000000000001,Low
+1524,Electronics,68.76,Credit Card,2024-09-08,41,1,9,Sep,Autumn,36-45,68.76,Low
+1771,Groceries,291.05,Debit Card,2025-09-10,65,0,9,Sep,Autumn,56-65,502.9,High
+1620,Groceries,98.56,Cash,2025-07-02,58,0,7,Jul,Summer,56-65,411.18,High
+1329,Groceries,28.14,Credit Card,2024-11-30,24,0,11,Nov,Autumn,18-25,190.76,Medium
+1188,Beauty,143.62,Debit Card,2024-04-01,28,0,4,Apr,Spring,26-35,307.28000000000003,High
+1094,Beauty,118.23,UPI,2025-06-13,26,1,6,Jun,Summer,26-35,316.31,High
+1616,Home,60.45,Cash,2024-03-03,66,1,3,Mar,Spring,66+,193.65,Medium
+1007,Groceries,152.6,UPI,2025-05-26,47,0,5,May,Spring,46-55,350.06,High
+1066,Clothing,202.55,Cash,2024-05-18,58,1,5,May,Spring,56-65,254.04000000000002,Medium
+1495,Sports,185.98,Credit Card,2024-07-03,20,0,7,Jul,Summer,18-25,410.79999999999995,High
+1190,Electronics,84.48,Credit Card,2024-07-23,39,1,7,Jul,Summer,36-45,452.84000000000003,High
+1767,Electronics,277.87,Cash,2024-09-12,68,0,9,Sep,Autumn,66+,319.57,High
+1520,Groceries,33.03,Debit Card,2024-05-14,37,0,5,May,Spring,36-45,103.06,Low
+1116,Home,34.48,Credit Card,2025-07-26,49,0,7,Jul,Summer,46-55,102.94,Low
+1266,Home,106.75,Cash,2024-03-28,65,0,3,Mar,Spring,56-65,156.34,Low
+1610,Sports,159.57,Credit Card,2024-07-25,24,0,7,Jul,Summer,18-25,572.8,High
+1484,Beauty,21.47,Credit Card,2024-05-08,24,0,5,May,Spring,18-25,120.44,Low
+1508,Clothing,260.84,Credit Card,2024-01-03,37,1,1,Jan,Winter,36-45,375.58,High
+1297,Clothing,257.27,Debit Card,2024-04-30,42,0,4,Apr,Spring,36-45,507.03999999999996,High
+1163,Beauty,172.84,Credit Card,2025-01-19,62,0,1,Jan,Winter,56-65,496.65,High
+1375,Beauty,68.83,Credit Card,2025-09-05,52,1,9,Sep,Autumn,46-55,345.94,High
+1652,Home,47.99,Cash,2024-02-07,61,0,2,Feb,Winter,56-65,380.03,High
+1267,Groceries,22.37,Debit Card,2024-12-06,41,0,12,Dec,Winter,36-45,165.48999999999998,Medium
+1548,Clothing,40.81,Debit Card,2024-01-21,57,0,1,Jan,Winter,56-65,118.24000000000001,Low
+1073,Groceries,88.48,Debit Card,2024-08-29,30,1,8,Aug,Summer,26-35,513.8,High
+1507,Groceries,258.92,Netbanking,2025-03-30,69,0,3,Mar,Spring,66+,470.81,High
+1072,Home,71.06,Credit Card,2025-09-12,65,0,9,Sep,Autumn,56-65,431.39,High
+1307,Electronics,118.87,Credit Card,2024-10-29,56,1,10,Oct,Autumn,56-65,202.65,Medium
+1198,Beauty,98.91,Cash,2025-08-18,21,1,8,Aug,Summer,18-25,171.56,Medium
+1129,Groceries,126.51,Credit Card,2025-08-17,29,0,8,Aug,Summer,26-35,629.23,High
+1757,Clothing,53.31,Debit Card,2024-03-09,34,0,3,Mar,Spring,26-35,508.69,High
+1571,Groceries,50.78,Debit Card,2024-05-08,18,0,5,May,Spring,18-25,240.35,Medium
+1790,Groceries,267.25,Netbanking,2024-07-14,34,1,7,Jul,Summer,26-35,520.51,High
+1614,Home,91.65,UPI,2024-05-19,19,0,5,May,Spring,18-25,356.86,High
+1486,Groceries,73.71,UPI,2025-03-19,23,0,3,Mar,Spring,18-25,243.98999999999998,Medium
+1150,Groceries,55.25,Credit Card,2024-10-09,61,1,10,Oct,Autumn,56-65,55.25,Low
+1668,Sports,139.28,UPI,2024-11-07,28,0,11,Nov,Autumn,26-35,281.84000000000003,Medium
+1205,Electronics,158.1,Credit Card,2025-06-18,60,0,6,Jun,Summer,56-65,361.02,High
+1178,Electronics,51.53,Cash,2024-10-03,35,0,10,Oct,Autumn,26-35,408.34,High
+1196,Electronics,90.43,Cash,2024-03-01,57,0,3,Mar,Spring,56-65,443.75,High
+1734,Groceries,238.62,Credit Card,2024-11-14,42,0,11,Nov,Autumn,36-45,241.8,Medium
+1088,Groceries,66.06,Cash,2024-02-21,56,0,2,Feb,Winter,56-65,66.06,Low
+1798,Beauty,41.34,Credit Card,2024-06-01,45,0,6,Jun,Summer,36-45,172.33,Medium
+1433,Groceries,120.96,Credit Card,2024-11-06,63,0,11,Nov,Autumn,56-65,296.36,Medium
+1787,Home,95.02,UPI,2025-06-27,33,1,6,Jun,Summer,26-35,478.60999999999996,High
+1747,Sports,55.81,Credit Card,2025-07-20,29,0,7,Jul,Summer,26-35,379.34000000000003,High
+1182,Clothing,173.88,Credit Card,2025-01-23,58,1,1,Jan,Winter,56-65,259.0,Medium
+1208,Beauty,55.56,Debit Card,2025-07-01,69,0,7,Jul,Summer,66+,230.70999999999998,Medium
+1492,Home,56.63,UPI,2025-09-13,46,1,9,Sep,Autumn,46-55,260.03000000000003,Medium
+1129,Groceries,48.05,Credit Card,2024-06-25,40,1,6,Jun,Summer,36-45,629.23,High
+1664,Groceries,40.14,Debit Card,2024-12-27,38,0,12,Dec,Winter,36-45,40.14,Low
+1012,Groceries,21.71,UPI,2024-11-09,33,1,11,Nov,Autumn,26-35,342.89,High
+1633,Electronics,15.04,Credit Card,2024-04-06,68,1,4,Apr,Spring,66+,356.13,High
+1731,Home,46.38,Credit Card,2024-07-31,65,0,7,Jul,Summer,56-65,665.28,High
+1105,Groceries,128.6,UPI,2024-05-16,58,0,5,May,Spring,56-65,238.42000000000002,Medium
+1374,Beauty,73.94,Debit Card,2024-01-06,62,0,1,Jan,Winter,56-65,219.77999999999997,Medium
+1581,Home,202.97,UPI,2024-04-18,43,1,4,Apr,Spring,36-45,681.0300000000001,High
+1706,Beauty,63.05,Credit Card,2025-06-30,54,1,6,Jun,Summer,46-55,63.05,Low
+1697,Home,117.1,UPI,2024-02-08,39,1,2,Feb,Winter,36-45,165.45999999999998,Medium
+1098,Home,12.29,UPI,2025-02-28,68,0,2,Feb,Winter,66+,12.29,Low
+1593,Groceries,22.88,Credit Card,2025-09-21,27,1,9,Sep,Autumn,26-35,95.83,Low
+1586,Groceries,27.67,Credit Card,2024-09-17,24,0,9,Sep,Autumn,18-25,216.37,Medium
+1324,Groceries,160.14,Debit Card,2024-03-27,42,0,3,Mar,Spring,36-45,186.89999999999998,Medium
+1725,Home,80.36,Debit Card,2025-04-09,63,0,4,Apr,Spring,56-65,358.05,High
+1466,Electronics,119.13,Cash,2024-03-16,32,0,3,Mar,Spring,26-35,662.4300000000001,High
+1366,Home,63.83,UPI,2025-04-15,30,0,4,Apr,Spring,26-35,531.27,High
+1317,Clothing,115.95,UPI,2025-02-17,59,0,2,Feb,Winter,56-65,284.79,Medium
+1143,Groceries,21.18,Credit Card,2025-04-01,63,0,4,Apr,Spring,56-65,394.76,High
+1383,Clothing,93.33,Credit Card,2024-10-11,43,0,10,Oct,Autumn,36-45,392.65,High
+1215,Clothing,9.91,UPI,2024-08-26,38,0,8,Aug,Summer,36-45,100.42,Low
+1360,Clothing,64.36,UPI,2025-08-21,40,0,8,Aug,Summer,36-45,124.63999999999999,Low
+1323,Electronics,51.2,Cash,2025-07-11,61,0,7,Jul,Summer,56-65,217.57999999999998,Medium
+1014,Clothing,116.33,Netbanking,2025-01-06,45,0,1,Jan,Winter,36-45,202.9,Medium
+1216,Beauty,17.97,Cash,2025-05-09,68,0,5,May,Spring,66+,328.66999999999996,High
+1491,Groceries,31.63,Credit Card,2025-09-15,55,0,9,Sep,Autumn,46-55,419.97,High
+1546,Groceries,172.85,UPI,2024-02-14,29,0,2,Feb,Winter,26-35,451.03999999999996,High
+1182,Groceries,52.17,Debit Card,2025-02-04,41,0,2,Feb,Winter,36-45,259.0,Medium
+1269,Clothing,24.2,Credit Card,2024-09-03,30,0,9,Sep,Autumn,26-35,239.79,Medium
+1466,Beauty,98.84,Credit Card,2025-09-07,57,1,9,Sep,Autumn,56-65,662.4300000000001,High
+1611,Electronics,54.75,UPI,2025-08-19,65,0,8,Aug,Summer,56-65,400.19,High
+1518,Clothing,93.44,Netbanking,2025-03-25,19,0,3,Mar,Spring,18-25,435.48,High
+1541,Groceries,41.91,Credit Card,2025-04-29,56,0,4,Apr,Spring,56-65,136.05,Low
+1304,Groceries,66.87,Debit Card,2024-01-18,56,0,1,Jan,Winter,56-65,81.24000000000001,Low
+1143,Home,100.49,UPI,2025-08-28,68,0,8,Aug,Summer,66+,394.76,High
+1110,Groceries,82.14,Cash,2024-10-15,31,0,10,Oct,Autumn,26-35,554.99,High
+1231,Home,15.85,Debit Card,2025-02-17,47,0,2,Feb,Winter,46-55,374.02,High
+1690,Clothing,34.07,Cash,2024-08-22,58,0,8,Aug,Summer,56-65,133.06,Low
+1583,Groceries,15.41,Credit Card,2025-02-19,67,1,2,Feb,Winter,66+,15.41,Low
+1721,Clothing,19.2,Debit Card,2025-05-13,60,1,5,May,Spring,56-65,454.08,High
+1731,Home,237.62,Credit Card,2024-04-24,65,1,4,Apr,Spring,56-65,665.28,High
+1591,Electronics,102.31,UPI,2024-08-21,36,1,8,Aug,Summer,36-45,352.46000000000004,High
+1499,Groceries,196.72,Credit Card,2025-06-23,48,0,6,Jun,Summer,46-55,196.72,Medium
+1594,Groceries,95.93,Cash,2024-01-11,60,0,1,Jan,Winter,56-65,95.93,Low
+1553,Home,174.26,Credit Card,2024-07-24,67,0,7,Jul,Summer,66+,473.76,High
+1272,Sports,37.0,Debit Card,2024-09-03,60,0,9,Sep,Autumn,56-65,1043.89,High
+1702,Beauty,49.67,Credit Card,2025-07-12,42,1,7,Jul,Summer,36-45,68.8,Low
+1172,Groceries,113.46,Credit Card,2024-05-06,21,0,5,May,Spring,18-25,374.34999999999997,High
+1006,Groceries,33.76,Credit Card,2024-05-26,67,1,5,May,Spring,66+,519.02,High
+1154,Clothing,245.08,UPI,2024-04-27,68,0,4,Apr,Spring,66+,489.64,High
+1521,Groceries,74.74,Debit Card,2025-01-16,30,1,1,Jan,Winter,26-35,197.19,Medium
+1547,Electronics,42.47,Debit Card,2025-08-06,59,0,8,Aug,Summer,56-65,60.01,Low
+1517,Sports,63.64,Debit Card,2024-12-28,54,0,12,Dec,Winter,46-55,633.1,High
+1214,Groceries,45.87,Debit Card,2025-05-23,20,0,5,May,Spring,18-25,436.37,High
+1133,Home,218.25,Netbanking,2024-05-16,33,0,5,May,Spring,26-35,431.49,High
+1284,Clothing,19.03,Debit Card,2024-06-23,43,0,6,Jun,Summer,36-45,168.03,Medium
+1125,Groceries,186.04,Credit Card,2024-10-15,57,1,10,Oct,Autumn,56-65,672.89,High
+1438,Electronics,133.76,UPI,2025-04-25,56,0,4,Apr,Spring,56-65,1020.01,High
+1685,Electronics,21.03,Credit Card,2024-01-19,36,0,1,Jan,Winter,36-45,124.94,Low
+1151,Electronics,131.44,UPI,2024-07-13,63,0,7,Jul,Summer,56-65,282.26,Medium
+1330,Home,62.16,Credit Card,2024-11-25,32,1,11,Nov,Autumn,26-35,460.37,High
+1537,Groceries,46.51,Cash,2024-06-23,49,0,6,Jun,Summer,46-55,348.40999999999997,High
+1382,Electronics,57.83,Credit Card,2025-03-24,66,0,3,Mar,Spring,66+,376.38,High
+1114,Groceries,26.64,UPI,2024-12-19,38,0,12,Dec,Winter,36-45,225.52999999999997,Medium
+1481,Clothing,4.92,Debit Card,2025-05-13,18,0,5,May,Spring,18-25,244.59,Medium
+1283,Groceries,278.81,Credit Card,2024-05-20,23,0,5,May,Spring,18-25,513.24,High
+1074,Sports,96.77,Credit Card,2024-04-02,44,0,4,Apr,Spring,36-45,226.52999999999997,Medium
+1165,Groceries,291.99,Debit Card,2024-08-26,40,0,8,Aug,Summer,36-45,769.87,High
+1188,Beauty,32.49,Cash,2024-07-23,64,1,7,Jul,Summer,56-65,307.28000000000003,High
+1077,Sports,71.7,Debit Card,2025-07-13,48,0,7,Jul,Summer,46-55,99.28,Low
+1601,Home,20.55,Credit Card,2025-03-08,29,0,3,Mar,Spring,26-35,137.27,Low
+1687,Groceries,127.36,Debit Card,2024-09-01,38,0,9,Sep,Autumn,36-45,207.73000000000002,Medium
+1020,Beauty,83.23,Debit Card,2024-11-12,69,1,11,Nov,Autumn,66+,295.3,Medium
+1565,Clothing,53.9,Credit Card,2024-10-21,19,0,10,Oct,Autumn,18-25,166.44,Medium
+1183,Clothing,18.68,Credit Card,2024-10-08,22,1,10,Oct,Autumn,18-25,147.95,Low
+1221,Sports,92.96,Cash,2024-01-17,26,0,1,Jan,Winter,26-35,251.97,Medium
+1327,Groceries,203.86,Netbanking,2024-03-11,37,0,3,Mar,Spring,36-45,339.04,High
+1178,Clothing,114.88,Credit Card,2024-09-25,63,0,9,Sep,Autumn,56-65,408.34,High
+1787,Home,198.14,UPI,2024-11-20,35,1,11,Nov,Autumn,26-35,478.60999999999996,High
+1111,Groceries,245.17,Credit Card,2024-10-31,39,0,10,Oct,Autumn,36-45,453.52,High
+1735,Home,87.55,Debit Card,2025-03-26,25,1,3,Mar,Spring,18-25,169.81,Medium
+1725,Groceries,48.52,Debit Card,2024-01-07,51,1,1,Jan,Winter,46-55,358.05,High
+1058,Groceries,132.72,Credit Card,2024-11-09,26,0,11,Nov,Autumn,26-35,191.71,Medium
+1326,Groceries,130.02,Debit Card,2024-04-12,24,0,4,Apr,Spring,18-25,580.88,High
+1620,Home,108.45,UPI,2024-07-11,47,0,7,Jul,Summer,46-55,411.18,High
+1668,Groceries,142.56,UPI,2025-07-27,35,0,7,Jul,Summer,26-35,281.84000000000003,Medium
+1190,Groceries,49.9,Credit Card,2025-06-12,44,1,6,Jun,Summer,36-45,452.84000000000003,High
+1199,Groceries,46.97,Credit Card,2024-06-19,33,1,6,Jun,Summer,26-35,268.56,Medium
+1311,Clothing,177.65,Netbanking,2025-06-20,38,0,6,Jun,Summer,36-45,177.65,Medium
+1707,Home,61.44,Credit Card,2024-09-07,22,0,9,Sep,Autumn,18-25,111.72,Low
+1034,Sports,119.11,Cash,2025-01-21,46,1,1,Jan,Winter,46-55,545.13,High
+1378,Electronics,91.05,Credit Card,2024-07-25,64,0,7,Jul,Summer,56-65,91.05,Low
+1757,Home,136.72,Credit Card,2025-09-20,60,0,9,Sep,Autumn,56-65,508.69,High
+1236,Beauty,112.28,UPI,2025-02-19,39,0,2,Feb,Winter,36-45,753.09,High
+1615,Electronics,65.06,UPI,2025-01-14,31,0,1,Jan,Winter,26-35,97.91,Low
+1518,Clothing,172.68,Credit Card,2024-05-23,36,0,5,May,Spring,36-45,435.48,High
+1000,Groceries,119.83,Debit Card,2024-03-13,41,0,3,Mar,Spring,36-45,625.81,High
+1730,Clothing,30.19,Credit Card,2025-09-23,59,0,9,Sep,Autumn,56-65,372.43,High
+1463,Home,28.28,UPI,2024-04-02,23,1,4,Apr,Spring,18-25,226.62,Medium
+1229,Home,19.62,Debit Card,2025-05-19,20,1,5,May,Spring,18-25,140.82999999999998,Low
+1171,Beauty,81.55,Credit Card,2025-08-20,51,0,8,Aug,Summer,46-55,414.48,High
+1086,Home,31.48,Credit Card,2024-12-01,62,0,12,Dec,Winter,56-65,166.95,Medium
+1552,Electronics,77.52,Netbanking,2025-02-28,67,0,2,Feb,Winter,66+,115.03999999999999,Low
+1122,Home,218.85,UPI,2025-05-13,19,0,5,May,Spring,18-25,414.96,High
+1297,Sports,39.52,UPI,2024-12-29,32,0,12,Dec,Winter,26-35,507.03999999999996,High
+1689,Groceries,92.45,Credit Card,2025-09-21,54,0,9,Sep,Autumn,46-55,92.45,Low
+1574,Sports,83.71,UPI,2024-07-17,32,0,7,Jul,Summer,26-35,189.51,Medium
+1483,Beauty,17.27,Credit Card,2025-02-16,49,0,2,Feb,Winter,46-55,17.27,Low
+1164,Electronics,37.69,Netbanking,2024-12-04,38,0,12,Dec,Winter,36-45,208.16,Medium
+1698,Groceries,22.54,Credit Card,2025-03-04,34,0,3,Mar,Spring,26-35,178.41,Medium
+1382,Clothing,72.34,Debit Card,2024-05-18,51,1,5,May,Spring,46-55,376.38,High
+1738,Clothing,47.1,UPI,2024-02-26,67,0,2,Feb,Winter,66+,286.75,Medium
+1431,Clothing,57.71,UPI,2024-08-19,64,0,8,Aug,Summer,56-65,430.87,High
+1388,Beauty,28.46,Debit Card,2025-03-10,69,0,3,Mar,Spring,66+,28.46,Low
+1559,Clothing,67.77,Debit Card,2025-01-18,40,1,1,Jan,Winter,36-45,67.77,Low
+1223,Beauty,291.87,UPI,2025-07-13,52,0,7,Jul,Summer,46-55,560.12,High
+1002,Electronics,113.51,Credit Card,2024-07-12,54,1,7,Jul,Summer,46-55,113.51,Low
+1371,Electronics,65.11,UPI,2025-06-17,60,0,6,Jun,Summer,56-65,66.98,Low
+1686,Beauty,252.82,UPI,2025-06-01,58,0,6,Jun,Summer,56-65,380.99,High
+1445,Groceries,183.25,Credit Card,2024-07-03,54,1,7,Jul,Summer,46-55,250.96,Medium
+1610,Groceries,32.97,Credit Card,2024-10-18,50,0,10,Oct,Autumn,46-55,572.8,High
+1115,Clothing,53.19,Credit Card,2024-11-30,42,0,11,Nov,Autumn,36-45,546.14,High
+1269,Home,21.36,Credit Card,2024-04-25,63,0,4,Apr,Spring,56-65,239.79,Medium
+1446,Groceries,105.1,Debit Card,2024-02-18,54,0,2,Feb,Winter,46-55,332.82,High
+1367,Groceries,123.89,Cash,2024-03-22,57,1,3,Mar,Spring,56-65,821.62,High
+1252,Home,69.58,Debit Card,2024-11-28,38,0,11,Nov,Autumn,36-45,282.99,Medium
+1316,Sports,141.13,Credit Card,2025-07-10,63,0,7,Jul,Summer,56-65,411.81,High
+1414,Groceries,105.45,Cash,2024-11-30,65,0,11,Nov,Autumn,56-65,228.67000000000002,Medium
+1094,Beauty,198.08,Cash,2025-06-15,55,0,6,Jun,Summer,46-55,316.31,High
+1784,Groceries,112.32,UPI,2024-08-08,57,0,8,Aug,Summer,56-65,544.5,High
+1023,Groceries,69.43,Credit Card,2024-11-18,51,0,11,Nov,Autumn,46-55,69.43,Low
+1627,Electronics,83.26,Cash,2024-01-03,36,0,1,Jan,Winter,36-45,151.0,Low
+1049,Beauty,64.66,Debit Card,2024-02-09,26,0,2,Feb,Winter,26-35,149.81,Low
+1501,Clothing,82.22,Debit Card,2024-02-28,22,0,2,Feb,Winter,18-25,254.03,Medium
+1717,Electronics,46.46,Credit Card,2025-07-27,22,1,7,Jul,Summer,18-25,236.36,Medium
+1497,Clothing,15.92,UPI,2025-05-21,42,0,5,May,Spring,36-45,488.90999999999997,High
+1334,Clothing,41.78,Debit Card,2025-07-25,43,0,7,Jul,Summer,36-45,187.76000000000002,Medium
+1078,Beauty,113.96,UPI,2024-05-01,36,0,5,May,Spring,36-45,575.07,High
+1581,Beauty,96.27,UPI,2025-04-23,47,0,4,Apr,Spring,46-55,681.0300000000001,High
+1270,Electronics,27.42,Debit Card,2024-04-05,65,1,4,Apr,Spring,56-65,427.41999999999996,High
+1561,Groceries,12.05,Credit Card,2025-02-17,65,0,2,Feb,Winter,56-65,12.05,Low
+1246,Groceries,100.61,Credit Card,2024-08-22,33,0,8,Aug,Summer,26-35,341.69,High
+1775,Sports,107.5,Cash,2024-03-02,24,1,3,Mar,Spring,18-25,273.35,Medium
+1590,Home,81.46,Cash,2024-09-12,35,0,9,Sep,Autumn,26-35,140.16,Low
+1386,Clothing,135.51,Debit Card,2025-07-14,38,0,7,Jul,Summer,36-45,150.57,Low
+1701,Home,64.71,UPI,2024-12-13,48,0,12,Dec,Winter,46-55,431.51,High
+1558,Sports,94.72,Credit Card,2024-05-03,18,1,5,May,Spring,18-25,167.91,Medium
+1360,Groceries,23.96,Debit Card,2025-04-26,20,0,4,Apr,Spring,18-25,124.63999999999999,Low
+1487,Groceries,121.97,Debit Card,2024-11-12,48,0,11,Nov,Autumn,46-55,154.44,Low
+1351,Clothing,147.49,Credit Card,2025-05-18,42,0,5,May,Spring,36-45,718.1600000000001,High
+1700,Groceries,49.8,Netbanking,2024-02-17,25,0,2,Feb,Winter,18-25,97.05,Low
+1255,Groceries,245.03,Cash,2025-02-12,18,0,2,Feb,Winter,18-25,375.77,High
+1221,Clothing,74.47,Debit Card,2024-05-15,24,0,5,May,Spring,18-25,251.97,Medium
+1752,Home,45.47,Debit Card,2024-07-19,24,1,7,Jul,Summer,18-25,191.3,Medium
+1780,Clothing,64.13,Credit Card,2024-09-06,25,0,9,Sep,Autumn,18-25,202.57999999999998,Medium
+1000,Clothing,95.0,Debit Card,2024-11-09,36,0,11,Nov,Autumn,36-45,625.81,High
+1545,Electronics,256.15,Cash,2025-01-02,34,1,1,Jan,Winter,26-35,370.73999999999995,High
+1445,Clothing,53.18,UPI,2025-03-04,28,1,3,Mar,Spring,26-35,250.96,Medium
+1078,Home,71.15,UPI,2025-04-24,64,0,4,Apr,Spring,56-65,575.07,High
+1333,Clothing,23.32,Debit Card,2025-05-14,66,0,5,May,Spring,66+,635.84,High
+1348,Beauty,52.67,Credit Card,2024-12-20,28,1,12,Dec,Winter,26-35,65.51,Low
+1097,Groceries,63.69,Credit Card,2025-04-29,55,1,4,Apr,Spring,46-55,205.63,Medium
+1081,Groceries,57.63,Debit Card,2024-07-29,58,0,7,Jul,Summer,56-65,269.51,Medium
+1501,Home,50.71,Debit Card,2024-02-13,67,1,2,Feb,Winter,66+,254.03,Medium
+1476,Groceries,111.46,Credit Card,2025-06-24,69,0,6,Jun,Summer,66+,263.61,Medium
+1703,Clothing,72.33,Cash,2025-07-24,19,0,7,Jul,Summer,18-25,227.59,Medium
+1764,Beauty,50.63,Cash,2025-08-05,21,0,8,Aug,Summer,18-25,235.57999999999998,Medium
+1549,Electronics,56.76,Credit Card,2024-04-01,67,1,4,Apr,Spring,66+,321.45,High
+1391,Clothing,51.08,Credit Card,2024-08-07,50,1,8,Aug,Summer,46-55,51.08,Low
+1346,Groceries,111.93,Debit Card,2025-03-17,28,1,3,Mar,Spring,26-35,305.99,Medium
+1309,Home,115.36,UPI,2025-02-04,20,1,2,Feb,Winter,18-25,197.79,Medium
+1385,Home,74.34,Debit Card,2025-02-03,57,0,2,Feb,Winter,56-65,301.19,Medium
+1356,Groceries,109.42,Credit Card,2025-05-04,69,0,5,May,Spring,66+,312.31,High
+1600,Sports,136.43,Debit Card,2025-04-29,38,0,4,Apr,Spring,36-45,860.02,High
+1567,Beauty,57.17,Debit Card,2025-04-14,39,0,4,Apr,Spring,36-45,197.73000000000002,Medium
+1093,Electronics,110.94,Cash,2025-07-27,54,1,7,Jul,Summer,46-55,266.29999999999995,Medium
+1092,Home,84.61,UPI,2025-03-20,28,0,3,Mar,Spring,26-35,525.63,High
+1339,Beauty,32.09,Cash,2024-09-25,61,0,9,Sep,Autumn,56-65,200.86,Medium
+1596,Home,104.92,UPI,2024-09-23,39,0,9,Sep,Autumn,36-45,260.8,Medium
+1444,Groceries,222.77,Credit Card,2024-02-23,58,0,2,Feb,Winter,56-65,355.48,High
+1756,Beauty,77.35,Debit Card,2025-06-11,30,0,6,Jun,Summer,26-35,77.35,Low
+1021,Beauty,231.62,Cash,2025-06-03,69,0,6,Jun,Summer,66+,698.42,High
+1290,Home,19.21,Debit Card,2025-09-07,20,1,9,Sep,Autumn,18-25,158.12,Low
+1484,Home,98.97,Netbanking,2024-02-28,30,0,2,Feb,Winter,26-35,120.44,Low
+1783,Clothing,49.62,Credit Card,2024-02-09,45,1,2,Feb,Winter,36-45,261.03,Medium
+1305,Groceries,87.42,Debit Card,2024-08-24,28,1,8,Aug,Summer,26-35,548.36,High
+1633,Clothing,24.21,Debit Card,2025-01-20,28,0,1,Jan,Winter,26-35,356.13,High
+1127,Clothing,183.56,UPI,2025-08-28,38,1,8,Aug,Summer,36-45,391.81,High
+1272,Electronics,49.62,Credit Card,2025-01-29,38,1,1,Jan,Winter,36-45,1043.89,High
+1441,Groceries,83.21,Credit Card,2024-07-25,24,0,7,Jul,Summer,18-25,178.4,Medium
+1502,Groceries,39.71,Debit Card,2024-12-01,34,1,12,Dec,Winter,26-35,500.3,High
+1129,Home,38.56,Debit Card,2025-08-15,65,1,8,Aug,Summer,56-65,629.23,High
+1131,Home,83.3,Netbanking,2025-05-28,31,1,5,May,Spring,26-35,523.3199999999999,High
+1596,Beauty,86.78,Debit Card,2024-06-26,50,1,6,Jun,Summer,46-55,260.8,Medium
+1481,Electronics,64.09,Credit Card,2025-01-30,28,0,1,Jan,Winter,26-35,244.59,Medium
+1389,Groceries,124.01,Debit Card,2025-01-05,30,0,1,Jan,Winter,26-35,346.94,High
+1592,Beauty,70.56,Debit Card,2024-11-13,18,0,11,Nov,Autumn,18-25,70.56,Low
+1324,Home,26.76,UPI,2025-01-03,51,0,1,Jan,Winter,46-55,186.89999999999998,Medium
+1068,Home,9.53,Credit Card,2025-01-18,26,0,1,Jan,Winter,26-35,111.91,Low
+1659,Sports,71.12,Credit Card,2024-03-02,30,0,3,Mar,Spring,26-35,394.97999999999996,High
+1447,Clothing,24.83,Netbanking,2025-05-19,54,1,5,May,Spring,46-55,539.03,High
+1616,Home,1.74,Cash,2024-07-13,58,1,7,Jul,Summer,56-65,193.65,Medium
+1164,Clothing,110.49,Debit Card,2024-08-09,62,0,8,Aug,Summer,56-65,208.16,Medium
+1487,Beauty,32.47,Debit Card,2024-03-01,54,1,3,Mar,Spring,46-55,154.44,Low
+1712,Beauty,127.52,Credit Card,2024-05-08,64,1,5,May,Spring,56-65,127.52,Low
+1708,Groceries,30.94,Credit Card,2024-06-04,24,0,6,Jun,Summer,18-25,255.94,Medium
+1425,Clothing,257.54,Debit Card,2025-01-12,31,0,1,Jan,Winter,26-35,411.68,High
+1696,Electronics,249.72,Credit Card,2025-09-13,65,1,9,Sep,Autumn,56-65,326.42,High
+1264,Groceries,169.23,Debit Card,2025-08-08,23,0,8,Aug,Summer,18-25,240.31,Medium
+1611,Electronics,109.46,Credit Card,2025-03-12,51,0,3,Mar,Spring,46-55,400.19,High
+1341,Groceries,11.64,Cash,2024-07-25,33,0,7,Jul,Summer,26-35,96.89,Low
+1725,Home,24.43,UPI,2025-01-22,68,0,1,Jan,Winter,66+,358.05,High
+1277,Groceries,43.03,Credit Card,2025-04-24,54,0,4,Apr,Spring,46-55,470.06000000000006,High
+1673,Groceries,33.24,Credit Card,2024-12-05,53,0,12,Dec,Winter,46-55,218.45999999999998,Medium
+1438,Home,112.1,UPI,2024-12-05,63,0,12,Dec,Winter,56-65,1020.01,High
+1156,Clothing,39.52,Cash,2024-07-22,23,0,7,Jul,Summer,18-25,133.8,Low
+1421,Clothing,111.02,Credit Card,2024-06-09,25,1,6,Jun,Summer,18-25,331.04,High
+1250,Home,121.62,Debit Card,2025-06-23,41,0,6,Jun,Summer,36-45,420.67,High
+1608,Groceries,172.34,Credit Card,2025-01-26,20,1,1,Jan,Winter,18-25,553.55,High
+1529,Groceries,211.18,Credit Card,2025-07-28,21,0,7,Jul,Summer,18-25,885.73,High
+1326,Groceries,99.24,UPI,2025-06-17,49,0,6,Jun,Summer,46-55,580.88,High
+1096,Sports,208.01,UPI,2024-03-10,18,0,3,Mar,Spring,18-25,421.74,High
+1512,Clothing,54.23,Cash,2025-02-08,51,0,2,Feb,Winter,46-55,263.74,Medium
+1215,Electronics,90.51,Credit Card,2025-08-30,62,0,8,Aug,Summer,56-65,100.42,Low
+1131,Clothing,213.39,Credit Card,2025-08-13,26,0,8,Aug,Summer,26-35,523.3199999999999,High
+1259,Groceries,111.21,UPI,2025-05-31,29,0,5,May,Spring,26-35,306.32,High
+1124,Home,41.13,Credit Card,2024-04-29,27,0,4,Apr,Spring,26-35,197.78,Medium
+1081,Beauty,79.58,Debit Card,2024-08-04,27,0,8,Aug,Summer,26-35,269.51,Medium
+1282,Home,269.06,Credit Card,2024-02-25,67,0,2,Feb,Winter,66+,660.31,High
+1682,Beauty,13.37,Debit Card,2024-12-31,61,0,12,Dec,Winter,56-65,199.76,Medium
+1058,Sports,58.99,Credit Card,2025-05-18,65,1,5,May,Spring,56-65,191.71,Medium
+1543,Electronics,442.97,Credit Card,2025-03-30,40,0,3,Mar,Spring,36-45,511.79,High
+1160,Home,124.01,UPI,2024-04-13,23,0,4,Apr,Spring,18-25,350.44,High
+1283,Groceries,107.28,Cash,2024-03-17,41,1,3,Mar,Spring,36-45,513.24,High
+1105,Clothing,43.46,Credit Card,2024-08-17,41,0,8,Aug,Summer,36-45,238.42000000000002,Medium
+1104,Home,51.77,Cash,2024-09-14,38,0,9,Sep,Autumn,36-45,252.4,Medium
+1438,Groceries,50.98,Credit Card,2024-09-20,59,1,9,Sep,Autumn,56-65,1020.01,High
+1227,Clothing,70.21,Debit Card,2024-11-26,48,0,11,Nov,Autumn,46-55,326.06,High
+1699,Groceries,152.3,Cash,2024-06-30,64,0,6,Jun,Summer,56-65,876.0500000000001,High
+1581,Groceries,153.96,Credit Card,2025-07-03,58,0,7,Jul,Summer,56-65,681.0300000000001,High
+1317,Electronics,117.78,Debit Card,2024-01-27,47,0,1,Jan,Winter,46-55,284.79,Medium
+1463,Home,77.21,Cash,2024-10-02,51,0,10,Oct,Autumn,46-55,226.62,Medium
+1598,Clothing,7.72,UPI,2024-10-25,35,0,10,Oct,Autumn,26-35,436.03000000000003,High
+1471,Groceries,192.68,Debit Card,2024-03-31,29,0,3,Mar,Spring,26-35,235.9,Medium
+1055,Clothing,138.78,Credit Card,2025-04-24,52,0,4,Apr,Spring,46-55,310.14,High
+1624,Beauty,194.92,Credit Card,2025-07-26,24,1,7,Jul,Summer,18-25,220.97,Medium
+1012,Home,44.45,Debit Card,2025-04-02,58,1,4,Apr,Spring,56-65,342.89,High
+1439,Clothing,52.73,Credit Card,2025-03-26,57,0,3,Mar,Spring,56-65,296.36,Medium
+1017,Home,424.37,Debit Card,2024-12-30,42,0,12,Dec,Winter,36-45,424.37,High
+1693,Home,15.95,Cash,2024-12-16,23,0,12,Dec,Winter,18-25,544.4,High
+1112,Home,128.08,Credit Card,2025-02-03,18,0,2,Feb,Winter,18-25,661.0500000000001,High
+1228,Groceries,172.91,Credit Card,2024-09-09,63,0,9,Sep,Autumn,56-65,571.72,High
+1170,Home,10.8,Debit Card,2025-04-03,33,0,4,Apr,Spring,26-35,691.4,High
+1294,Electronics,80.14,Credit Card,2025-05-13,65,1,5,May,Spring,56-65,80.14,Low
+1188,Electronics,67.37,Netbanking,2025-05-22,21,0,5,May,Spring,18-25,307.28000000000003,High
+1425,Groceries,25.09,Debit Card,2024-10-30,46,0,10,Oct,Autumn,46-55,411.68,High
+1078,Home,135.4,UPI,2025-05-15,55,0,5,May,Spring,46-55,575.07,High
+1657,Clothing,21.82,UPI,2025-08-20,64,0,8,Aug,Summer,56-65,285.56,Medium
+1181,Groceries,98.83,UPI,2024-06-14,45,1,6,Jun,Summer,36-45,321.97,High
+1797,Groceries,3.13,UPI,2025-04-06,25,1,4,Apr,Spring,18-25,80.0,Low
+1761,Clothing,51.61,Credit Card,2024-04-23,49,0,4,Apr,Spring,46-55,51.61,Low
+1707,Electronics,50.28,Credit Card,2025-03-08,50,0,3,Mar,Spring,46-55,111.72,Low
+1070,Sports,135.23,Debit Card,2024-12-21,30,0,12,Dec,Winter,26-35,405.85,High
+1247,Home,136.82,Credit Card,2024-07-25,44,0,7,Jul,Summer,36-45,269.03,Medium
+1145,Groceries,91.76,Credit Card,2024-08-22,35,0,8,Aug,Summer,26-35,390.32,High
+1617,Clothing,49.66,Credit Card,2025-03-17,35,1,3,Mar,Spring,26-35,850.11,High
+1774,Groceries,90.79,Credit Card,2024-12-20,30,0,12,Dec,Winter,26-35,90.79,Low
+1581,Electronics,56.07,Credit Card,2024-07-26,31,0,7,Jul,Summer,26-35,681.0300000000001,High
+1469,Beauty,171.38,Debit Card,2024-05-04,28,0,5,May,Spring,26-35,171.38,Medium
+1505,Groceries,24.99,Netbanking,2024-05-17,56,0,5,May,Spring,56-65,162.85999999999999,Medium
+1192,Groceries,41.55,Debit Card,2024-12-04,67,1,12,Dec,Winter,66+,423.15,High
+1067,Home,185.04,Cash,2025-06-20,39,1,6,Jun,Summer,36-45,453.91999999999996,High
+1493,Beauty,63.86,Netbanking,2024-03-08,53,1,3,Mar,Spring,46-55,571.49,High
+1051,Electronics,115.99,Credit Card,2025-07-26,34,0,7,Jul,Summer,26-35,387.33,High
+1362,Clothing,102.56,Debit Card,2025-06-24,68,0,6,Jun,Summer,66+,258.82,Medium
+1796,Beauty,101.4,UPI,2025-01-17,49,0,1,Jan,Winter,46-55,271.34000000000003,Medium
+1473,Groceries,55.97,UPI,2024-01-19,31,0,1,Jan,Winter,26-35,276.64,Medium
+1520,Electronics,29.13,Cash,2025-03-25,59,1,3,Mar,Spring,56-65,103.06,Low
+1762,Home,65.61,Credit Card,2024-03-14,46,0,3,Mar,Spring,46-55,328.6,High
+1430,Home,182.25,UPI,2025-07-26,23,0,7,Jul,Summer,18-25,314.26,High
+1297,Home,32.82,Credit Card,2024-10-02,67,0,10,Oct,Autumn,66+,507.03999999999996,High
+1434,Clothing,13.03,Debit Card,2024-02-17,21,0,2,Feb,Winter,18-25,219.18,Medium
+1695,Groceries,123.83,Debit Card,2024-07-29,28,1,7,Jul,Summer,26-35,370.91,High
+1690,Clothing,17.52,Debit Card,2025-09-13,62,0,9,Sep,Autumn,56-65,133.06,Low
+1197,Groceries,116.28,UPI,2025-06-23,57,0,6,Jun,Summer,56-65,233.15,Medium
+1127,Groceries,36.82,UPI,2024-07-09,27,0,7,Jul,Summer,26-35,391.81,High
+1531,Home,123.0,Cash,2024-11-10,45,0,11,Nov,Autumn,36-45,198.79000000000002,Medium
+1410,Clothing,147.29,Credit Card,2025-07-16,28,1,7,Jul,Summer,26-35,176.62,Medium
+1064,Clothing,147.94,Debit Card,2025-07-15,52,1,7,Jul,Summer,46-55,553.64,High
+1693,Home,144.42,Cash,2024-04-22,32,1,4,Apr,Spring,26-35,544.4,High
+1240,Groceries,94.4,Debit Card,2024-06-18,25,1,6,Jun,Summer,18-25,241.23,Medium
+1368,Clothing,99.92,UPI,2025-04-12,37,0,4,Apr,Spring,36-45,313.46,High
+1535,Groceries,19.22,UPI,2024-01-14,67,0,1,Jan,Winter,66+,19.22,Low
+1383,Home,71.23,Cash,2024-10-14,38,0,10,Oct,Autumn,36-45,392.65,High
+1430,Clothing,64.85,Credit Card,2024-07-07,18,0,7,Jul,Summer,18-25,314.26,High
+1082,Electronics,179.69,Cash,2024-06-03,46,1,6,Jun,Summer,46-55,437.88,High
+1696,Electronics,76.7,UPI,2025-07-20,41,0,7,Jul,Summer,36-45,326.42,High
+1610,Clothing,52.95,Debit Card,2025-04-15,47,1,4,Apr,Spring,46-55,572.8,High
+1573,Home,97.67,UPI,2024-03-15,57,0,3,Mar,Spring,56-65,202.92000000000002,Medium
+1285,Beauty,75.77,Credit Card,2024-10-03,52,0,10,Oct,Autumn,46-55,145.83999999999997,Low
+1533,Groceries,189.09,Debit Card,2024-12-08,50,0,12,Dec,Winter,46-55,589.04,High
+1458,Clothing,22.08,Cash,2025-02-28,37,1,2,Feb,Winter,36-45,86.00999999999999,Low
+1211,Clothing,80.27,Cash,2025-07-24,33,0,7,Jul,Summer,26-35,223.81,Medium
+1125,Clothing,144.07,UPI,2025-05-25,26,0,5,May,Spring,26-35,672.89,High
+1412,Clothing,22.15,Credit Card,2024-06-30,48,0,6,Jun,Summer,46-55,271.39,Medium
+1498,Home,52.18,Credit Card,2025-04-02,34,0,4,Apr,Spring,26-35,200.2,Medium
+1424,Home,62.36,Cash,2024-03-04,48,0,3,Mar,Spring,46-55,136.12,Low
+1553,Clothing,77.01,Credit Card,2024-09-16,65,1,9,Sep,Autumn,56-65,473.76,High
+1609,Electronics,9.89,Debit Card,2024-07-11,40,0,7,Jul,Summer,36-45,624.48,High
+1542,Electronics,142.89,Credit Card,2025-09-07,23,0,9,Sep,Autumn,18-25,225.73999999999998,Medium
+1157,Electronics,148.06,Credit Card,2025-02-09,47,0,2,Feb,Winter,46-55,257.06,Medium
+1401,Clothing,33.52,Cash,2025-03-05,65,1,3,Mar,Spring,56-65,206.82000000000002,Medium
+1758,Home,45.74,Credit Card,2025-03-09,57,0,3,Mar,Spring,56-65,158.18,Low
+1121,Groceries,22.77,Credit Card,2025-02-07,59,0,2,Feb,Winter,56-65,207.46,Medium
+1272,Beauty,159.71,Credit Card,2025-03-09,63,0,3,Mar,Spring,56-65,1043.89,High
+1293,Beauty,35.12,Debit Card,2024-04-21,28,1,4,Apr,Spring,26-35,197.01999999999998,Medium
+1397,Groceries,33.78,Credit Card,2025-01-09,51,1,1,Jan,Winter,46-55,124.88,Low
+1206,Groceries,210.58,Cash,2024-02-12,69,0,2,Feb,Winter,66+,256.23,Medium
+1109,Groceries,67.23,Cash,2024-07-25,69,0,7,Jul,Summer,66+,297.19,Medium
+1439,Electronics,40.81,Credit Card,2024-10-22,62,1,10,Oct,Autumn,56-65,296.36,Medium
+1277,Home,137.62,Cash,2024-04-27,64,0,4,Apr,Spring,56-65,470.06000000000006,High
+1567,Beauty,105.67,UPI,2025-06-15,44,0,6,Jun,Summer,36-45,197.73000000000002,Medium
+1568,Home,229.45,Credit Card,2024-08-09,29,0,8,Aug,Summer,26-35,267.86,Medium
+1481,Electronics,72.73,Credit Card,2024-06-14,30,0,6,Jun,Summer,26-35,244.59,Medium
+1113,Electronics,176.7,Debit Card,2024-06-04,25,0,6,Jun,Summer,18-25,385.39,High
+1476,Home,152.15,Credit Card,2024-07-02,33,1,7,Jul,Summer,26-35,263.61,Medium
+1709,Electronics,95.88,Cash,2024-03-30,46,0,3,Mar,Spring,46-55,154.85,Low
+1320,Groceries,20.15,UPI,2024-04-03,52,0,4,Apr,Spring,46-55,378.39,High
+1178,Groceries,75.03,Debit Card,2024-01-13,46,0,1,Jan,Winter,46-55,408.34,High
+1218,Electronics,59.49,Cash,2025-03-13,48,1,3,Mar,Spring,46-55,346.68,High
+1788,Beauty,256.98,Cash,2025-06-21,30,0,6,Jun,Summer,26-35,335.79,High
+1527,Home,27.83,Credit Card,2025-08-09,29,1,8,Aug,Summer,26-35,303.79,Medium
+1491,Electronics,237.62,Credit Card,2024-05-29,68,0,5,May,Spring,66+,419.97,High
+1060,Groceries,26.6,UPI,2024-01-08,19,0,1,Jan,Winter,18-25,26.6,Low
+1053,Groceries,66.17,UPI,2024-01-29,50,0,1,Jan,Winter,46-55,298.56,Medium
+1679,Groceries,214.5,UPI,2024-10-22,25,0,10,Oct,Autumn,18-25,335.17,High
+1537,Beauty,24.65,UPI,2024-12-05,58,0,12,Dec,Winter,56-65,348.40999999999997,High
+1064,Groceries,205.19,Credit Card,2025-09-19,57,1,9,Sep,Autumn,56-65,553.64,High
+1585,Home,169.36,Debit Card,2024-05-23,58,0,5,May,Spring,56-65,349.34000000000003,High
+1703,Groceries,68.08,Credit Card,2025-06-02,49,0,6,Jun,Summer,46-55,227.59,Medium
+1170,Sports,73.57,UPI,2024-02-14,55,1,2,Feb,Winter,46-55,691.4,High
+1272,Groceries,127.46,Netbanking,2024-08-26,45,1,8,Aug,Summer,36-45,1043.89,High
+1534,Home,213.14,Debit Card,2024-06-29,40,1,6,Jun,Summer,36-45,267.51,Medium
+1390,Groceries,70.02,Credit Card,2024-08-02,41,0,8,Aug,Summer,36-45,204.18,Medium
+1692,Electronics,66.34,Credit Card,2024-03-28,30,0,3,Mar,Spring,26-35,320.46,High
+1326,Sports,71.17,Debit Card,2024-09-12,38,1,9,Sep,Autumn,36-45,580.88,High
+1107,Electronics,70.74,Cash,2025-05-25,29,1,5,May,Spring,26-35,324.37,High
+1161,Electronics,58.89,Debit Card,2024-03-13,30,0,3,Mar,Spring,26-35,146.7,Low
+1451,Beauty,111.21,UPI,2024-06-27,56,0,6,Jun,Summer,56-65,299.9,Medium
+1205,Home,130.88,UPI,2024-07-30,40,0,7,Jul,Summer,36-45,361.02,High
+1589,Electronics,23.06,Credit Card,2024-08-21,67,1,8,Aug,Summer,66+,183.56,Medium
+1015,Groceries,92.4,Credit Card,2025-04-09,63,0,4,Apr,Spring,56-65,375.79,High
+1326,Groceries,44.48,Cash,2024-08-10,60,0,8,Aug,Summer,56-65,580.88,High
+1607,Electronics,6.78,Credit Card,2025-09-22,45,0,9,Sep,Autumn,36-45,370.13,High
+1658,Sports,81.94,UPI,2024-09-20,31,0,9,Sep,Autumn,26-35,81.94,Low
+1001,Home,95.13,Debit Card,2024-07-25,34,0,7,Jul,Summer,26-35,261.06,Medium
+1009,Home,50.11,Credit Card,2025-08-29,41,1,8,Aug,Summer,36-45,212.94,Medium
+1433,Home,49.18,Debit Card,2024-12-31,51,0,12,Dec,Winter,46-55,296.36,Medium
+1124,Groceries,29.91,Debit Card,2024-10-02,68,0,10,Oct,Autumn,66+,197.78,Medium
+1080,Clothing,21.12,UPI,2025-01-14,65,0,1,Jan,Winter,56-65,21.12,Low
+1651,Home,32.52,UPI,2025-09-22,27,0,9,Sep,Autumn,26-35,181.59,Medium
+1149,Groceries,50.03,Cash,2024-09-24,25,0,9,Sep,Autumn,18-25,476.88,High
+1799,Electronics,18.11,Cash,2024-03-04,38,1,3,Mar,Spring,36-45,300.33,Medium
+1339,Groceries,32.58,Credit Card,2024-12-15,54,1,12,Dec,Winter,46-55,200.86,Medium
+1128,Groceries,99.76,Cash,2025-05-08,24,1,5,May,Spring,18-25,581.66,High
+1437,Electronics,123.28,Debit Card,2025-06-06,43,1,6,Jun,Summer,36-45,351.83000000000004,High
+1750,Electronics,53.34,Debit Card,2024-04-07,30,0,4,Apr,Spring,26-35,537.39,High
+1500,Clothing,72.15,UPI,2024-03-11,33,1,3,Mar,Spring,26-35,72.15,Low
+1057,Groceries,235.59,Debit Card,2024-12-29,47,0,12,Dec,Winter,46-55,583.9399999999999,High
+1197,Electronics,116.87,UPI,2025-07-23,48,1,7,Jul,Summer,46-55,233.15,Medium
+1210,Home,348.3,Credit Card,2024-10-02,22,1,10,Oct,Autumn,18-25,693.2,High
+1044,Home,100.03,UPI,2024-02-19,49,1,2,Feb,Winter,46-55,522.38,High
+1096,Groceries,16.75,Credit Card,2024-12-23,33,0,12,Dec,Winter,26-35,421.74,High
+1278,Clothing,59.51,UPI,2025-07-17,64,0,7,Jul,Summer,56-65,59.51,Low
+1534,Home,54.37,UPI,2025-04-29,26,0,4,Apr,Spring,26-35,267.51,Medium
+1409,Groceries,149.68,Credit Card,2024-03-24,39,1,3,Mar,Spring,36-45,535.0699999999999,High
+1460,Sports,138.84,Debit Card,2025-08-06,61,1,8,Aug,Summer,56-65,365.46000000000004,High
+1390,Beauty,75.78,Cash,2024-10-22,57,0,10,Oct,Autumn,56-65,204.18,Medium
+1043,Groceries,82.34,Credit Card,2024-08-23,62,0,8,Aug,Summer,56-65,229.42000000000002,Medium
+1026,Home,35.66,Debit Card,2024-02-25,54,0,2,Feb,Winter,46-55,174.76,Medium
+1793,Clothing,148.44,Debit Card,2024-12-25,31,1,12,Dec,Winter,26-35,169.91,Medium
+1096,Electronics,55.61,UPI,2024-04-19,33,1,4,Apr,Spring,26-35,421.74,High
+1547,Electronics,17.54,UPI,2024-07-10,60,0,7,Jul,Summer,56-65,60.01,Low
+1620,Groceries,40.59,Cash,2024-04-02,37,0,4,Apr,Spring,36-45,411.18,High
+1703,Clothing,87.18,Cash,2024-02-29,32,1,2,Feb,Winter,26-35,227.59,Medium
+1218,Sports,287.19,Debit Card,2024-02-08,61,0,2,Feb,Winter,56-65,346.68,High
+1184,Clothing,120.49,Debit Card,2025-06-23,43,0,6,Jun,Summer,36-45,239.48,Medium
+1068,Electronics,13.5,Debit Card,2024-02-18,26,0,2,Feb,Winter,26-35,111.91,Low
+1129,Electronics,165.29,UPI,2025-02-23,18,0,2,Feb,Winter,18-25,629.23,High
+1566,Groceries,92.15,Cash,2024-01-13,52,0,1,Jan,Winter,46-55,422.63,High
+1608,Groceries,80.02,Debit Card,2024-02-05,61,0,2,Feb,Winter,56-65,553.55,High
+1598,Home,111.12,UPI,2024-04-10,37,1,4,Apr,Spring,36-45,436.03000000000003,High
+1630,Home,88.55,Debit Card,2024-03-26,62,0,3,Mar,Spring,56-65,181.04,Medium
+1719,Groceries,10.41,Cash,2025-05-30,23,1,5,May,Spring,18-25,918.44,High
+1333,Beauty,167.54,Debit Card,2024-08-10,59,0,8,Aug,Summer,56-65,635.84,High
+1153,Sports,9.3,Credit Card,2024-12-03,27,0,12,Dec,Winter,26-35,213.89000000000001,Medium
+1546,Beauty,125.72,Cash,2024-06-14,65,0,6,Jun,Summer,56-65,451.03999999999996,High
+1078,Groceries,48.51,Cash,2025-01-17,50,0,1,Jan,Winter,46-55,575.07,High
+1578,Electronics,31.95,Debit Card,2025-01-10,33,1,1,Jan,Winter,26-35,72.54,Low
+1412,Electronics,235.01,Debit Card,2025-04-15,53,1,4,Apr,Spring,46-55,271.39,Medium
+1545,Electronics,97.13,Cash,2024-01-31,23,0,1,Jan,Winter,18-25,370.73999999999995,High
+1608,Groceries,124.49,UPI,2025-01-09,36,0,1,Jan,Winter,36-45,553.55,High
+1168,Groceries,60.91,UPI,2024-01-11,48,1,1,Jan,Winter,46-55,132.25,Low
+1680,Home,146.05,Debit Card,2024-10-28,19,0,10,Oct,Autumn,18-25,261.28000000000003,Medium
+1662,Electronics,43.02,Netbanking,2024-04-05,35,0,4,Apr,Spring,26-35,622.22,High
+1582,Home,132.92,Cash,2024-07-08,59,1,7,Jul,Summer,56-65,489.72,High
+1514,Sports,105.94,UPI,2025-03-28,45,0,3,Mar,Spring,36-45,243.12,Medium
+1313,Groceries,92.83,Cash,2024-07-10,21,0,7,Jul,Summer,18-25,162.95,Medium
+1031,Groceries,52.61,Credit Card,2025-04-30,18,0,4,Apr,Spring,18-25,93.19,Low
+1286,Groceries,100.36,Credit Card,2024-09-22,64,1,9,Sep,Autumn,56-65,555.04,High
+1593,Sports,72.95,Cash,2025-02-27,59,0,2,Feb,Winter,56-65,95.83,Low
+1042,Groceries,57.9,Debit Card,2024-05-07,67,0,5,May,Spring,66+,287.33,Medium
+1616,Groceries,131.46,Cash,2024-08-25,33,1,8,Aug,Summer,26-35,193.65,Medium
+1000,Clothing,42.06,Debit Card,2024-12-20,62,0,12,Dec,Winter,56-65,625.81,High
+1572,Electronics,15.13,Credit Card,2024-04-21,64,1,4,Apr,Spring,56-65,123.38,Low
+1269,Home,23.33,Credit Card,2025-03-21,19,0,3,Mar,Spring,18-25,239.79,Medium
+1179,Electronics,155.3,Cash,2024-12-08,69,1,12,Dec,Winter,66+,275.07000000000005,Medium
+1735,Sports,82.26,Credit Card,2024-05-24,53,0,5,May,Spring,46-55,169.81,Medium
+1517,Clothing,104.69,Cash,2024-03-05,18,0,3,Mar,Spring,18-25,633.1,High
+1102,Beauty,64.93,Debit Card,2024-09-03,56,0,9,Sep,Autumn,56-65,98.77000000000001,Low
+1009,Home,74.5,UPI,2025-05-04,40,0,5,May,Spring,36-45,212.94,Medium
+1582,Clothing,153.28,Credit Card,2025-03-14,43,1,3,Mar,Spring,36-45,489.72,High
+1089,Sports,190.31,Credit Card,2024-04-15,28,1,4,Apr,Spring,26-35,651.62,High
+1225,Home,120.65,Cash,2024-06-29,59,0,6,Jun,Summer,56-65,275.65999999999997,Medium
+1669,Home,110.64,Debit Card,2024-07-02,18,0,7,Jul,Summer,18-25,316.99,High
+1739,Electronics,34.3,Credit Card,2024-08-13,28,1,8,Aug,Summer,26-35,34.3,Low
+1125,Groceries,110.55,UPI,2024-03-29,41,1,3,Mar,Spring,36-45,672.89,High
+1208,Clothing,52.91,Credit Card,2025-06-13,27,0,6,Jun,Summer,26-35,230.70999999999998,Medium
+1096,Groceries,141.37,Debit Card,2025-01-05,31,0,1,Jan,Winter,26-35,421.74,High
+1073,Groceries,85.85,Credit Card,2025-02-02,31,0,2,Feb,Winter,26-35,513.8,High
+1626,Groceries,7.55,Debit Card,2024-04-15,24,0,4,Apr,Spring,18-25,123.19,Low
+1190,Groceries,224.92,Debit Card,2024-09-27,40,0,9,Sep,Autumn,36-45,452.84000000000003,High
+1681,Home,125.36,Credit Card,2025-05-17,60,0,5,May,Spring,56-65,254.36,Medium
+1715,Clothing,263.84,UPI,2025-06-08,39,0,6,Jun,Summer,36-45,263.84,Medium
+1055,Beauty,88.81,Debit Card,2024-02-01,53,1,2,Feb,Winter,46-55,310.14,High
+1719,Clothing,73.47,Cash,2025-01-27,44,0,1,Jan,Winter,36-45,918.44,High
+1552,Home,34.5,Credit Card,2024-02-09,19,0,2,Feb,Winter,18-25,115.03999999999999,Low
+1031,Home,40.58,Debit Card,2024-08-05,56,0,8,Aug,Summer,56-65,93.19,Low
+1526,Beauty,127.43,Credit Card,2024-03-22,68,0,3,Mar,Spring,66+,261.12,Medium
+1573,Home,105.25,UPI,2024-07-19,63,0,7,Jul,Summer,56-65,202.92000000000002,Medium
+1666,Home,59.35,Cash,2025-03-22,36,0,3,Mar,Spring,36-45,90.07,Low
+1283,Groceries,76.67,UPI,2025-03-03,24,0,3,Mar,Spring,18-25,513.24,High
+1720,Groceries,62.55,Debit Card,2024-02-07,29,0,2,Feb,Winter,26-35,227.14,Medium
+1493,Electronics,91.24,UPI,2024-07-29,20,0,7,Jul,Summer,18-25,571.49,High
+1186,Home,39.78,Cash,2025-03-19,64,0,3,Mar,Spring,56-65,366.55,High
+1497,Groceries,111.26,Credit Card,2024-11-22,22,1,11,Nov,Autumn,18-25,488.90999999999997,High
+1441,Sports,21.29,Credit Card,2024-08-14,25,0,8,Aug,Summer,18-25,178.4,Medium
+1129,Groceries,59.5,Debit Card,2024-02-17,31,1,2,Feb,Winter,26-35,629.23,High
+1638,Home,47.57,Cash,2024-01-18,53,0,1,Jan,Winter,46-55,261.84999999999997,Medium
+1291,Clothing,138.22,Credit Card,2025-03-14,24,0,3,Mar,Spring,18-25,180.88,Medium
+1113,Beauty,112.05,Cash,2024-07-05,24,0,7,Jul,Summer,18-25,385.39,High
+1198,Beauty,72.65,Debit Card,2024-12-10,67,0,12,Dec,Winter,66+,171.56,Medium
+1012,Clothing,80.59,Debit Card,2024-08-11,63,1,8,Aug,Summer,56-65,342.89,High
+1270,Clothing,152.54,Credit Card,2025-05-02,49,1,5,May,Spring,46-55,427.41999999999996,High
+1600,Groceries,192.17,Debit Card,2024-08-16,25,1,8,Aug,Summer,18-25,860.02,High
+1214,Clothing,299.55,Credit Card,2025-01-24,29,0,1,Jan,Winter,26-35,436.37,High
+1443,Clothing,39.9,Credit Card,2025-08-11,27,0,8,Aug,Summer,26-35,261.87,Medium
+1789,Electronics,61.33,Cash,2024-07-06,31,0,7,Jul,Summer,26-35,188.96,Medium
+1511,Clothing,186.93,Credit Card,2024-09-26,26,0,9,Sep,Autumn,26-35,186.93,Medium
+1446,Home,67.11,Credit Card,2025-08-29,55,0,8,Aug,Summer,46-55,332.82,High
+1714,Groceries,70.98,Credit Card,2024-11-05,47,0,11,Nov,Autumn,46-55,217.23000000000002,Medium
+1073,Clothing,339.47,Debit Card,2024-05-11,22,0,5,May,Spring,18-25,513.8,High
+1536,Clothing,161.87,Credit Card,2025-07-04,18,0,7,Jul,Summer,18-25,535.8,High
+1100,Clothing,47.21,Credit Card,2024-03-12,18,1,3,Mar,Spring,18-25,455.70000000000005,High
+1175,Home,49.82,Debit Card,2024-07-05,37,1,7,Jul,Summer,36-45,49.82,Low
+1426,Clothing,101.25,Debit Card,2025-04-30,66,1,4,Apr,Spring,66+,367.47,High
+1116,Home,16.67,Netbanking,2024-07-09,28,0,7,Jul,Summer,26-35,102.94,Low
+1165,Groceries,139.62,Debit Card,2025-02-25,43,0,2,Feb,Winter,36-45,769.87,High
+1428,Electronics,16.18,Debit Card,2024-08-07,20,1,8,Aug,Summer,18-25,740.72,High
+1343,Electronics,234.4,Credit Card,2024-02-22,23,0,2,Feb,Winter,18-25,406.73,High
+1423,Home,246.46,UPI,2025-03-26,60,0,3,Mar,Spring,56-65,534.35,High
+1365,Beauty,10.21,Debit Card,2025-02-15,62,1,2,Feb,Winter,56-65,214.52,Medium
+1608,Sports,90.4,UPI,2025-02-09,25,0,2,Feb,Winter,18-25,553.55,High
+1656,Electronics,109.24,Credit Card,2025-08-30,46,0,8,Aug,Summer,46-55,262.49,Medium
+1727,Beauty,136.44,Netbanking,2025-02-25,27,0,2,Feb,Winter,26-35,323.34000000000003,High
+1228,Home,66.0,UPI,2024-09-03,51,0,9,Sep,Autumn,46-55,571.72,High
+1129,Groceries,150.39,Debit Card,2024-03-12,41,0,3,Mar,Spring,36-45,629.23,High
+1351,Home,300.85,Credit Card,2024-07-03,63,0,7,Jul,Summer,56-65,718.1600000000001,High
+1317,Home,51.06,Credit Card,2024-01-06,65,0,1,Jan,Winter,56-65,284.79,Medium
+1648,Beauty,211.54,Credit Card,2024-07-24,34,1,7,Jul,Summer,26-35,713.6,High
+1336,Groceries,95.47,Credit Card,2025-06-27,49,0,6,Jun,Summer,46-55,145.88,Low
+1272,Home,13.05,Debit Card,2025-09-02,28,0,9,Sep,Autumn,26-35,1043.89,High
+1116,Electronics,25.31,UPI,2025-01-21,51,0,1,Jan,Winter,46-55,102.94,Low
+1367,Electronics,48.5,Debit Card,2024-03-16,41,1,3,Mar,Spring,36-45,821.62,High
+1093,Groceries,95.38,Cash,2024-06-25,22,0,6,Jun,Summer,18-25,266.29999999999995,Medium
+1167,Home,29.83,Cash,2024-12-14,46,0,12,Dec,Winter,46-55,278.65,Medium
+1714,Home,105.38,UPI,2024-09-11,65,1,9,Sep,Autumn,56-65,217.23000000000002,Medium
+1340,Groceries,73.35,Credit Card,2024-11-03,65,1,11,Nov,Autumn,56-65,229.51999999999998,Medium
+1660,Beauty,163.82,Debit Card,2024-12-10,51,0,12,Dec,Winter,46-55,684.1,High
+1694,Groceries,112.48,UPI,2024-05-06,33,1,5,May,Spring,26-35,112.48,Low
+1151,Groceries,105.92,UPI,2024-10-13,42,0,10,Oct,Autumn,36-45,282.26,Medium
+1585,Groceries,62.98,UPI,2025-08-18,54,0,8,Aug,Summer,46-55,349.34000000000003,High
+1273,Clothing,94.0,Cash,2025-05-01,25,0,5,May,Spring,18-25,144.0,Low
+1553,Clothing,81.4,Credit Card,2025-01-17,46,0,1,Jan,Winter,46-55,473.76,High
+1495,Groceries,70.82,Debit Card,2025-02-09,69,1,2,Feb,Winter,66+,410.79999999999995,High
+1723,Home,35.56,Credit Card,2025-01-22,63,0,1,Jan,Winter,56-65,285.23,Medium
+1100,Beauty,164.31,Cash,2025-06-08,42,0,6,Jun,Summer,36-45,455.70000000000005,High
+1556,Electronics,90.41,Debit Card,2025-07-10,59,1,7,Jul,Summer,56-65,343.33,High
+1081,Electronics,132.3,Cash,2025-09-17,40,1,9,Sep,Autumn,36-45,269.51,Medium
+1528,Beauty,90.44,UPI,2024-10-02,51,0,10,Oct,Autumn,46-55,333.95,High
+1072,Groceries,61.27,Cash,2025-05-14,20,0,5,May,Spring,18-25,431.39,High
+1013,Home,37.69,Credit Card,2024-12-02,47,0,12,Dec,Winter,46-55,115.92,Low
+1432,Groceries,76.72,Credit Card,2025-04-25,67,1,4,Apr,Spring,66+,119.13,Low
+1156,Groceries,94.28,UPI,2024-09-29,51,0,9,Sep,Autumn,46-55,133.8,Low
+1131,Electronics,156.51,Credit Card,2024-11-23,46,0,11,Nov,Autumn,46-55,523.3199999999999,High
+1337,Beauty,71.51,Credit Card,2024-04-18,26,0,4,Apr,Spring,26-35,101.93,Low
+1403,Beauty,128.31,Debit Card,2024-10-05,19,0,10,Oct,Autumn,18-25,128.31,Low
